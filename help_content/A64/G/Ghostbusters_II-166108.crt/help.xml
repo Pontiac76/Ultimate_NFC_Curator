@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<help title="Ghostbusters II" source="/A64/G/Ghostbusters_II-166108.crt">
+  <include file="../../../palette-c64-vice-ntsc.xml" />
+  <include file="../../../_global.xml" />
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Ghostbusters II" />
+    <loadregion name="SubTitle" regionid="about-title" regiontext="About this game" />
+    <loadregion name="StandardPage" RegionID="about"><textarea><![CDATA[Ghostbusters II is a short action game based on the film.
+
+It is not a sequel to the original Ghostbusters business-and-city game. Instead, it presents three separate action scenes built around moments from the movie.
+
+Each scene has its own controls and objective.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Ghostbusters II" />
+    <loadregion name="SubTitle" regionid="shaft-title" regiontext="Van Hoorne's air shaft" />
+    <loadregion name="StandardPage" RegionID="shaft"><textarea><![CDATA[Guide a Ghostbuster down the air shaft to collect slime samples.
+
+Climb, descend, and swing from the cable. Swing sideways to collect items with your feet.
+
+Ghosts reduce courage, while elixir bottles restore it. Saw monsters attack the cable, so destroy them with PKR bombs before the cable snaps.
+
+Collect three shovel parts before you can take the slime sample. SPACE cycles between the proton radiator, PKR bomb, and PKR shield.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Ghostbusters II" />
+    <loadregion name="SubTitle" regionid="broadway-title" regiontext="Broadway" />
+    <loadregion name="StandardPage" RegionID="broadway"><textarea><![CDATA[The Ghostbusters ride in the crown of the Statue of Liberty as it moves down Broadway.
+
+Steer the fireball and shoot the attacking ghosts. Each hit on the statue reduces its slime supply.
+
+Destroyed ghosts leave slime drops on the street. The people below collect the drops and restore the statue's supply.
+
+Ammunition is limited, so protect the statue while helping it reach the Museum of Art.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Ghostbusters II" />
+    <loadregion name="SubTitle" regionid="museum-title" regiontext="The Museum" />
+    <loadregion name="StandardPage" RegionID="museum"><textarea><![CDATA[In the final scene, the Ghostbusters must rescue Oscar and defeat Vigo of the Karpatians.
+
+Control the Ghostbusters as they descend from the roof and position the necessary equipment.
+
+Open and close the hands to pick up objects. Move a weapon into position, then release it where it is needed.
+
+Use all three Ghostbusters to save Oscar and destroy Vigo.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Ghostbusters II" />
+    <loadregion name="SubTitle" regionid="controls-title" regiontext="Controls vary by scene" />
+    <loadregion name="StandardPage" RegionID="controls"><textarea><![CDATA[The controls change between the three scenes.
+
+Use the joystick to move or steer. SPACE changes weapons in the air shaft and assists with the Ghostbusters' position on Broadway.
+
+In the museum, use the joystick to steer and fire to select, move, and release equipment. RETURN changes the selected Ghostbuster or opens the weapon screen.
+
+Watch the on-screen prompts and learn the current scene's controls before acting.]]></textarea></loadregion>
+  </page>
+</help>

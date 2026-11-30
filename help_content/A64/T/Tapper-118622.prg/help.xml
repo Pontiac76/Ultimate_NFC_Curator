@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<help title="Tapper" source="/A64/T/Tapper-118622.prg">
+  <include file="../../../palette-c64-vice-ntsc.xml" />
+  <include file="../../../_global.xml" />
+  <extern>
+    <resource id="tapper-title" save="300px-Tapper_titel.gif" />
+    <resource id="tapper-menu" save="Tapper_title.Gif" />
+    <resource id="tapper-bar" save="Tapper_Barsequenz.Gif" />
+    <resource id="tapper-game" save="Tapper_game2.png" />
+    <resource id="tapper-bonus" save="Tapper_Bonusrunde.Gif" />
+  </extern>
+
+  <page seconds="5">
+    <loadregion name="C64Title" regionid="title" regiontext="Tapper" />
+    <loadregion name="SubTitle" regionid="cover-title" regiontext="The Wild West awaits" />
+    <loadregion name="OneScreenPage" ImageID="tapper-title" />
+  </page>
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Tapper" />
+    <loadregion name="SubTitle" regionid="about-title" regiontext="Keep the customers happy" />
+    <loadregion name="StandardPage" RegionID="about">
+      <textarea><![CDATA[Step behind the bar as a quick-thinking bartender. Send drinks sliding to thirsty customers before they reach you. When they finish, they send the empty glasses back!
+
+The pace gets faster as more customers arrive. Later rounds move from the Wild West to a fairground, a pub, and a futuristic bar.]]></textarea>
+    </loadregion>
+  </page>
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Tapper" />
+    <loadregion name="SubTitle" regionid="controls-title" regiontext="Pour and serve" />
+    <loadregion name="StandardPage" RegionID="controls">
+      <textarea><![CDATA[Use the joystick to move along the bar and between bars. Hold the fire button to fill a glass; release it to send the drink sliding toward a customer. You can move while filling.
+
+Watch for empty glasses rolling back. Move toward them to catch them before they reach the end of the bar. Shift Lock pauses play (but not the bonus round).]]></textarea>
+    </loadregion>
+  </page>
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Tapper" />
+    <loadregion name="SubTitle" regionid="bonus-title" regiontext="Watch closely!" />
+    <loadregion name="StandardPage" RegionID="bonus">
+      <textarea><![CDATA[In the bonus round, watch a group of cans being shaken and shuffled. Keep track of the can that was not shaken. Move to it and press fire to open it. Pick correctly for a 3,000-point bonus!]]></textarea>
+    </loadregion>
+  </page>
+
+  <page seconds="8">
+    <loadregion name="C64Title" regionid="title" regiontext="Tapper" />
+    <loadregion name="SubTitle" regionid="bar-title" regiontext="Behind the bar" />
+    <loadregion name="TwoScreenPage" LeftImageID="tapper-menu" RightImageID="tapper-game" />
+  </page>
+
+</help>

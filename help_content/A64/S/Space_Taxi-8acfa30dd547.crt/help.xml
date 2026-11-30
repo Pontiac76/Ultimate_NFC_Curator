@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<help title="Space Taxi" source="/A64/S/Space_Taxi-8acfa30dd547.crt">
+  <include file="../../../palette-c64-vice-ntsc.xml" />
+  <include file="../../../_global.xml" />
+
+  <extern>
+    <resource id="space-taxi-title" save="350px-Spacetaxi-1.jpg" />
+    <resource id="space-taxi-level" save="350px-Spacetaxi-2.jpg" />
+    <resource id="space-taxi-hazard" save="350px-Spacetaxi-13.jpg" />
+    <resource id="space-taxi-animation" save="SpaceTaxi_Animation.gif" />
+  </extern>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Space Taxi" />
+    <loadregion name="SubTitle" regionid="about-title" regiontext="About this game" />
+    <loadregion name="StandardPage" RegionID="about"><textarea><![CDATA[Welcome to the busiest cab in the galaxy! Pilot a small space taxi through a city of floating landing pads, pick up passengers, and take them where they want to go.
+
+This 1984 game by Muse Software rewards careful flying, quick service, and a gentle landing. Your fares and tips build your earnings—but a crash costs you one of your taxis.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Space Taxi" />
+    <loadregion name="SubTitle" regionid="gameplay-title" regiontext="Pick up and deliver" />
+    <loadregion name="StandardPage" RegionID="gameplay"><textarea><![CDATA[When a passenger calls “Hey, Taxi!”, land on their numbered pad. Avoid landing on the passenger. Once aboard, follow their request to the destination pad and stay there while they get out.
+
+Passengers may request a ride to another pad in the same scene—or ask to go up to the next one. When the final passenger says “Up, Please!”, fly through the opening at the top.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Space Taxi" />
+    <loadregion name="SubTitle" regionid="controls-title" regiontext="Flying your taxi" />
+    <loadregion name="StandardPage" RegionID="controls"><textarea><![CDATA[Move the joystick in any direction to thrust that way. Your taxi sinks when you are not thrusting, so you will often need to push up to stay aloft.
+
+Press the fire button to extend the landing gear before touching down. Thrust upward to take off; the gear retracts automatically.
+
+Land gently on a flat pad. Watch the speed and landing indicators: red means a landing attempt will crash. Avoid flying hazards, and keep an eye on your fuel.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Space Taxi" />
+    <loadregion name="SubTitle" regionid="tips-title" regiontext="Fares, tips, and fuel" />
+    <loadregion name="StandardPage" RegionID="tips"><textarea><![CDATA[Same-scene deliveries earn $5 plus any tip; rides between scenes earn $10 plus tip. The tip meter counts down while you work, so a quick, smooth ride can pay more. Hitting a passenger—or staying parked where a new passenger appears—costs $10.
+
+Fuel runs down while the taxi is moving, but not while parked on a landing pad. Refuel at a fuel pad when needed; the cost comes out of your earnings. A warning tone signals low fuel. Earn $300 to receive an extra taxi.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Space Taxi" />
+    <loadregion name="SubTitle" regionid="shifts-title" regiontext="Choose your shift" />
+    <loadregion name="StandardPage" RegionID="shifts"><textarea><![CDATA[Up to four players can take turns sharing the joystick. Choose a short shift to practice, or take on all 24 screens in order or in a random sequence. The Morning, Day, and Night shifts each cover eight screens at different difficulty levels.
+
+Complete a full 24-screen shift to reach the Mystery Screen. Your goal is to finish with taxis still in your fleet and as much money as you can earn.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Space Taxi" />
+    <loadregion name="SubTitle" regionid="screens-title" regiontext="On the job" />
+    <loadregion name="TwoScreenPage" LeftImageID="space-taxi-level" RightImageID="space-taxi-hazard" />
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Space Taxi" />
+    <loadregion name="SubTitle" regionid="title-screen-title" regiontext="Taxi in flight" />
+    <loadregion name="OneScreenPage" ImageID="space-taxi-animation" />
+  </page>
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Space Taxi" />
+    <loadregion name="SubTitle" regionid="art-title" regiontext="The title screen" />
+    <loadregion name="OneScreenPage" ImageID="space-taxi-title" />
+  </page>
+</help>

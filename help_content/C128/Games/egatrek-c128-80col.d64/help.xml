@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<help title="EGA Trek" source="/C128/Games/egatrek-c128-80col.d64">
+  <!-- EGA Trek was written by Nels Anderson and released as shareware. -->
+  <qr id="egatrek-reference" data="https://archive.org/details/EGATrek" />
+  <include file="../../../palette-c64-vice-ntsc.xml" />
+  <include file="../../../_global.xml" />
+
+  <regionset name="ReferenceQR">
+    <region x="16" y="80" w="-16" h="-60" hpos="center">
+      <qr id="{QRID}" x="0" y="0" w="0" h="0" hpos="center" scale="fit" />
+    </region>
+    <region x="16" y="400" w="-16" h="0" hpos="center" vpos="center" font_size="23" fg="LTGREEN">
+      <text>{QRCaption}</text>
+    </region>
+  </regionset>
+
+  <page seconds="10">
+    <loadregion name="C128Title" regionid="title" regiontext="EGA Trek" />
+    <loadregion name="ReferenceQR" QRID="egatrek-reference" QRCaption="Scan to read about the original EGA Trek." />
+  </page>
+
+
+  <page seconds="10">
+    <loadregion name="C128Title" regionid="title" regiontext="EGA Trek" />
+    <loadregion name="SubTitle" regionid="about-title" regiontext="About this game" />
+    <loadregion name="StandardPage" RegionID="about">
+      <textarea><![CDATA[EGA Trek is a command-console space strategy game originally written by Nels Anderson.
+
+You command a starship from a detailed operations display containing scanners, status panels, damage reports, and incoming messages.
+
+The game is about navigation, information, tactical decisions, and managing a ship under pressure.]]></textarea>
+    </loadregion>
+  </page>
+
+  <page seconds="10">
+    <loadregion name="C128Title" regionid="title" regiontext="EGA Trek" />
+    <loadregion name="SubTitle" regionid="play-title" regiontext="Game Play" />
+    <loadregion name="StandardPage" RegionID="play">
+      <textarea><![CDATA[Explore the galaxy, locate hostile ships, and decide how to respond from the command console.
+
+Use the available commands to navigate, scan nearby space, manage shields and weapons, and engage threats.
+
+Read the reports carefully. The console communicates the state of your ship and the situation around it through its panels and messages.]]></textarea>
+    </loadregion>
+  </page>
+
+  <page seconds="10">
+    <loadregion name="C128Title" regionid="title" regiontext="EGA Trek" />
+    <loadregion name="SubTitle" regionid="strategy-title" regiontext="Strategy for game play" />
+    <loadregion name="StandardPage" RegionID="strategy">
+      <textarea><![CDATA[Information is your most important resource. Scan before committing to a battle and keep track of where you are in the galaxy.
+
+Choose your commands deliberately. Weapons, shields, repairs, and movement all consume resources or create new risks.
+
+A good position can matter more than an immediate attack. Watch for changing conditions and adapt when the situation develops.]]></textarea>
+    </loadregion>
+  </page>
+
+  <page seconds="10">
+    <loadregion name="C128Title" regionid="title" regiontext="EGA Trek" />
+    <loadregion name="SubTitle" regionid="systems-title" regiontext="Ship Systems and Events" />
+    <loadregion name="StandardPage" RegionID="systems">
+      <textarea><![CDATA[Your ship can suffer damage, and damaged systems may continue to cause trouble if they are ignored.
+
+Repairs, reinforcements, boarding actions, tractor beams, black holes, supernovae, and other events can change the situation quickly.
+
+Keep an eye on the status panels and decide which problem needs attention first.]]></textarea>
+    </loadregion>
+  </page>
+
+  <page seconds="10">
+    <loadregion name="C128Title" regionid="title" regiontext="EGA Trek" />
+    <loadregion name="ReferenceQR" QRID="egatrek-reference" QRCaption="Scan to read about the original EGA Trek." />
+  </page>
+</help>

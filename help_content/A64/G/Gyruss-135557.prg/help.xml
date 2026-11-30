@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<help title="Gyruss" source="/A64/G/Gyruss-135557.prg">
+  <include file="../../../palette-c64-vice-ntsc.xml" />
+  <include file="../../../_global.xml" />
+
+  <extern>
+    <resource id="gyruss-screen-01" href="https://www.c64-wiki.com/images/thumb/f/f7/Gyruss01.jpg/300px-Gyruss01.jpg" save="gyruss-screen-01.jpg" />
+    <resource id="gyruss-screen-02" href="https://www.c64-wiki.com/images/thumb/8/8d/Gyruss04.jpg/300px-Gyruss04.jpg" save="gyruss-screen-02.jpg" />
+  </extern>
+
+  <regionset name="TwoScreenPage">
+    <region x="16" y="130" w="380" h="-16">
+      <photo id="{LeftImageID}" x="0" y="0" w="0" h="0" scale="fit" hpos="center" vpos="center" />
+    </region>
+    <region x="404" y="130" w="-16" h="-16">
+      <photo id="{RightImageID}" x="0" y="0" w="0" h="0" scale="fit" hpos="center" vpos="center" />
+    </region>
+  </regionset>
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Gyruss" />
+    <loadregion name="SubTitle" regionid="about-title" regiontext="About this game" />
+    <loadregion name="StandardPage" RegionID="about"><textarea><![CDATA[Gyruss is a circular-perspective space shooter.
+
+Your ship flies toward the center of the screen while you move around the outside edge, firing at enemy formations and avoiding hazards.
+
+The goal is to survive the journey from planet to planet.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Gyruss" />
+    <loadregion name="SubTitle" regionid="start-title" regiontext="How to begin" />
+    <loadregion name="StandardPage" RegionID="start"><textarea><![CDATA[Use the joystick to move your ship around the circular flight path and fire at incoming enemies.
+
+F1 starts a game with five lives. F5 selects one- or two-player mode.
+
+Each level has two attack phases: enemies first enter and form around the center, then the survivors move outward in rotating formations.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Gyruss" />
+    <loadregion name="SubTitle" regionid="strategy-title" regiontext="Strategy for game play" />
+    <loadregion name="StandardPage" RegionID="strategy"><textarea><![CDATA[Keep moving around the edge and watch for enemies that leave formation to dive toward you.
+
+Space debris and meteors can appear unexpectedly, including near the end of a level. Do not relax when the main formation is almost gone.
+
+Satellites are valuable targets: destroying one earns a large score and can upgrade your weapon to double shot.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Gyruss" />
+    <loadregion name="SubTitle" regionid="screens-title" regiontext="The action" />
+    <loadregion name="TwoScreenPage" LeftImageID="gyruss-screen-01" RightImageID="gyruss-screen-02" />
+  </page>
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Gyruss" />
+    <loadregion name="SubTitle" regionid="score-title" regiontext="Levels and scoring" />
+    <loadregion name="StandardPage" RegionID="score"><textarea><![CDATA[Stationary ships are worth 50 points. Moving ships are worth 100 points. Satellites are worth 1,000 points plus a squadron bonus.
+
+After each level, warp toward the next planet and play a safe bonus stage. Destroy as many formations as possible: each ship is worth 100 points, and a perfect bonus stage awards 10,000 points.
+
+Complete Earth at level 24. After that, the game starts the journey again from level 1.]]></textarea></loadregion>
+  </page>
+</help>

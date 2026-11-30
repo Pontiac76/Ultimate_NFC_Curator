@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<help title="Fort Apocalypse" source="/A64/F/Fort_Apocalypse-8ca10413783e.crt">
+  <!-- Developed by Steve Hales; the Commodore 64 version was ported by Joe Vierra. -->
+  <include file="../../../palette-c64-vice-ntsc.xml" />
+  <include file="../../../_global.xml" />
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Fort Apocalypse" />
+    <loadregion name="SubTitle" regionid="about-title" regiontext="About this game" />
+    <loadregion name="StandardPage" RegionID="about">
+      <textarea><![CDATA[Fort Apocalypse is a multi-directional action game set inside a vast underground fortress.
+
+Pilot a Rocket-Copter through tunnels and caverns while rescuing prisoners and dealing with enemy defenses.
+
+The game combines precise flight, combat, route planning, and fast reactions.]]></textarea>
+    </loadregion>
+  </page>
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Fort Apocalypse" />
+    <loadregion name="SubTitle" regionid="play-title" regiontext="Game Play" />
+    <loadregion name="StandardPage" RegionID="play">
+      <textarea><![CDATA[Fly the Rocket-Copter through the fortress and search for prisoners who need to be rescued.
+
+The caves scroll in every direction, and threats can approach through narrow passages or from outside the visible area.
+
+Enemy turrets, mines, and other defenses make movement as important as firing.]]></textarea>
+    </loadregion>
+  </page>
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Fort Apocalypse" />
+    <loadregion name="SubTitle" regionid="strategy-title" regiontext="Strategy for game play" />
+    <loadregion name="StandardPage" RegionID="strategy">
+      <textarea><![CDATA[Use the Navatron to preview threats and plan your route before entering dangerous areas.
+
+The Rocket-Copter is fragile, so avoid charging into unfamiliar chambers. Position yourself carefully before engaging defenses.
+
+Learn the shape of the fortress and treat each successful rescue as progress toward the larger mission.]]></textarea>
+    </loadregion>
+  </page>
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Fort Apocalypse" />
+    <loadregion name="SubTitle" regionid="mission-title" regiontext="Mission Objectives" />
+    <loadregion name="StandardPage" RegionID="mission">
+      <textarea><![CDATA[Rescue the prisoners hidden throughout the fortress.
+
+Reach the reactor and destroy it, then make your way back out of the underground complex.
+
+The mission is not complete until the Rocket-Copter and its rescued passengers escape alive.]]></textarea>
+    </loadregion>
+  </page>
+</help>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<help title="Ghostbusters 40th Anniversary" source="/A64/G/Ghostbusters_-_40th_Anniversary-242861.crt">
+  <include file="../../../palette-c64-vice-ntsc.xml" />
+  <include file="../../../_global.xml" />
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Ghostbusters 40th" />
+    <loadregion name="SubTitle" regionid="about-title" regiontext="About this release" />
+    <loadregion name="StandardPage" RegionID="about"><textarea><![CDATA[This is a 2024 Commodore 64 anniversary cartridge celebrating the original Ghostbusters game.
+
+It is presented as a modern C64 scene release rather than a new game with a different story or campaign.
+
+If the cartridge behaves differently from the original software, follow its on-screen prompts and treat it as an anniversary presentation of the classic.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Ghostbusters 40th" />
+    <loadregion name="SubTitle" regionid="play-title" regiontext="What to expect" />
+    <loadregion name="StandardPage" RegionID="play"><textarea><![CDATA[The underlying Ghostbusters experience is the familiar operation: choose your starting account, select a vehicle, buy equipment, respond to ghost activity, and manage your money.
+
+The original game is a small but repeatable loop built around city navigation, ghost capture, equipment choices, and the final Zuul mission.
+
+This cartridge may be best enjoyed as a compact anniversary version of that experience rather than a long modern campaign.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Ghostbusters 40th" />
+    <loadregion name="SubTitle" regionid="original-title" regiontext="Playing the classic" />
+    <loadregion name="StandardPage" RegionID="original"><textarea><![CDATA[For the full gameplay explanation, see the Ghostbusters help pages for the original version.
+
+The important ideas are simple: spend carefully, carry traps, use the city map efficiently, keep PK Energy under control, and reach Zuul with more money than you started with.
+
+The 40th Anniversary cartridge is a compact celebration of a classic rather than a separate large adventure.]]></textarea></loadregion>
+  </page>
+</help>

@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<help title="Raid over Moscow" source="/A64/R/Raid_over_Moscowp-69dcd54d0df8.crt">
+  <include file="../../../palette-c64-vice-ntsc.xml" />
+  <include file="../../../_global.xml" />
+
+  <extern>
+    <resource id="raid-cover" save="raid-moscow-1.jpg" />
+    <resource id="raid-silos" save="raid-moscow-2.gif" />
+    <resource id="raid-kremlin" save="raid-moscow-3.gif" />
+    <resource id="raid-reactor" save="raid-moscow-4.gif" />
+  </extern>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Raid over Moscow" />
+    <loadregion name="SubTitle" regionid="about-title" regiontext="A multi-stage action game" />
+    <loadregion name="StandardPage" RegionID="about"><textarea><![CDATA[Released in 1984, Raid over Moscow takes you through a series of action challenges as you respond to a nuclear attack.
+
+Watch the world map for launches, fly fighters to enemy bases, destroy missile silos, fight through the Kremlin, then disable the reactor.
+
+Each stage plays differently, so be ready to switch tactics.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="15">
+    <loadregion name="C64Title" regionid="title" regiontext="Raid over Moscow" />
+    <loadregion name="SubTitle" regionid="start-title" regiontext="Getting started" />
+    <loadregion name="StandardPage" RegionID="start"><textarea><![CDATA[On the world map, press SPACE to enter the hangar.
+
+In the hangar, steer your fighter with the joystick. Push forward for thrust; press fire to gain altitude. Press F7 to open the hangar door, then fly through before it closes.
+
+At the headquarters, choose whether to launch an attack now or prepare additional fighters.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="15">
+    <loadregion name="C64Title" regionid="title" regiontext="Raid over Moscow" />
+    <loadregion name="SubTitle" regionid="flight-title" regiontext="Flying and attacking" />
+    <loadregion name="StandardPage" RegionID="flight"><textarea><![CDATA[During flight, joystick left/right steers. Pull back to climb; push forward to descend.
+
+Fly low through enemy territory and avoid ground contact, missiles, and pursuing aircraft. Difficulty affects whether a crash ends your flight.
+
+At a missile base, watch the control panel for the impact countdown. Aim for the firing slit in the central silo and destroy it before time runs out. Other silos can earn points and extra lives if time allows.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="15">
+    <loadregion name="C64Title" regionid="title" regiontext="Raid over Moscow" />
+    <loadregion name="SubTitle" regionid="kremlin-title" regiontext="The Kremlin" />
+    <loadregion name="StandardPage" RegionID="kremlin"><textarea><![CDATA[Destroy the peripheral bases before attacking Moscow.
+
+In the Kremlin, use your weapon against defenders and buildings. Keep moving to avoid snipers, tanks, and defense towers.
+
+Doors change color when hit. The reactor entrance is marked white; its position can change between attempts.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="15">
+    <loadregion name="C64Title" regionid="title" regiontext="Raid over Moscow" />
+    <loadregion name="SubTitle" regionid="reactor-title" regiontext="Inside the reactor" />
+    <loadregion name="StandardPage" RegionID="reactor"><textarea><![CDATA[Disrupt the service robot's cooling work by throwing disks. A disk can rebound from the back wall, so catch it and use it again.
+
+Keep moving and recover your disks. The robot speeds up and becomes more aggressive as it takes hits. The number of robots you must defeat depends on the difficulty setting.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Raid over Moscow" />
+    <loadregion name="SubTitle" regionid="other-title" regiontext="Useful keys" />
+    <loadregion name="StandardPage" RegionID="other"><textarea><![CDATA[C — pause
+CTRL — quit the game
+
+The game enters a demo if left unattended for about a minute. Stage-practice shortcuts vary by version and may crash, so they are not listed here.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Raid over Moscow" />
+    <loadregion name="SubTitle" regionid="screens-title" regiontext="Game screens" />
+    <loadregion name="TwoScreenPage" LeftImageID="raid-cover" RightImageID="raid-silos" />
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Raid over Moscow" />
+    <loadregion name="SubTitle" regionid="screens2-title" regiontext="Kremlin and reactor" />
+    <loadregion name="TwoScreenPage" LeftImageID="raid-kremlin" RightImageID="raid-reactor" />
+  </page>
+</help>

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<help title="Donald Duck's Playground" source="/d64/d/donaldtheduck.d64">
+  <!-- Based on the Commodore 64/128 instruction manual. -->
+  <include file="../../../palette-c64-vice-ntsc.xml" />
+    <include file="../../../_global.xml" />
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Donald Duck's Playground" />
+    <loadregion name="SubTitle" regionid="about-title" regiontext="About this game" />
+    <loadregion name="StandardPage" RegionID="about"><textarea><![CDATA[Donald Duck's Playground is an educational game about work, money, shopping, and creativity.
+
+Donald works different jobs to earn money. He can then spend those earnings on equipment for a playground for Huey, Dewey, and Louie.
+
+All of the shops and their items are available from the beginning. Donald simply needs enough money saved to afford each purchase.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="8">
+    <loadregion name="C64Title" regionid="title" regiontext="Donald Duck's Playground" />
+    <loadregion name="SubTitle" regionid="airlines-title" regiontext="Job - McDuck Airlines" />
+    <loadregion name="StandardPage" RegionID="airlines"><textarea><![CDATA[Sort packages by their three-letter airport codes and throw each package into the matching tram car.
+
+Donald is paid for every package correctly loaded.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="8">
+    <loadregion name="C64Title" regionid="title" regiontext="Donald Duck's Playground" />
+    <loadregion name="SubTitle" regionid="market-title" regiontext="Job - The Produce Market" />
+    <loadregion name="StandardPage" RegionID="market"><textarea><![CDATA[Catch produce thrown from the market truck and sort it into the correct bins.
+
+Products include potatoes, grapefruit, strawberries, broccoli, melons, apples, and pumpkins. Correctly caught and sorted produce earns money.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="8">
+    <loadregion name="C64Title" regionid="title" regiontext="Donald Duck's Playground" />
+    <loadregion name="SubTitle" regionid="toy-title" regiontext="Job - The Toy Store" />
+    <loadregion name="StandardPage" RegionID="toy"><textarea><![CDATA[Place toys in their matching shelf compartments using the ladder.
+
+Protect the toys from the AMQUACK Special train, which can make toys fall and break.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="8">
+    <loadregion name="C64Title" regionid="title" regiontext="Donald Duck's Playground" />
+    <loadregion name="SubTitle" regionid="railroad-title" regiontext="Job - AMQUACK Railroad" />
+    <loadregion name="StandardPage" RegionID="railroad"><textarea><![CDATA[Operate the junction switches to route the AMQUACK Special between towns.
+
+Collect a package in one town and deliver it to another to earn money.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Donald Duck's Playground" />
+    <loadregion name="SubTitle" regionid="money-title" regiontext="Build Wealth" />
+    <loadregion name="StandardPage" RegionID="money"><textarea><![CDATA[Each job pays Donald for successful work.
+
+Work a shift, collect the money earned, and decide what to purchase next. The Beginner, Intermediate, and Advanced skill levels change the speed and difficulty of the jobs.
+
+Better performance and higher skill levels can help Donald earn more money, but the important lesson is to save enough for the things he wants to buy.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Donald Duck's Playground" />
+    <loadregion name="SubTitle" regionid="shopping-title" regiontext="Shopping and Building" />
+    <loadregion name="StandardPage" RegionID="shopping"><textarea><![CDATA[After a shift, Donald can visit the Hardware Store, Goofy's Junk Shop, or the 5 & 10.
+
+Choose playground parts such as toys, slides, wheels, boxes, ships' wheels, and cargo nets. Pay for the items with Donald's saved money.
+
+The purchased equipment is delivered to the playground, where it can be arranged and enjoyed with one of Donald's nephews.]]></textarea></loadregion>
+  </page>
+</help>

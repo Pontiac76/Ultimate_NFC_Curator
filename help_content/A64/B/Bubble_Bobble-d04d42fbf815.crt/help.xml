@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<help title="Bubble Bobble" source="/A64/B/Bubble_Bobble-d04d42fbf815.crt">
+  <include file="../../../palette-c64-vice-ntsc.xml" />
+  <include file="../../../_global.xml" />
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Bubble Bobble" />
+    <loadregion name="SubTitle" regionid="about-title" regiontext="About this game" />
+    <loadregion name="StandardPage" RegionID="about"><textarea><![CDATA[Bubble Bobble is a cheerful arcade game about two bubble-blowing dragons.
+
+Clear each single-screen stage by trapping enemies in bubbles, then popping the bubbles before the enemies escape.
+
+The game can be enjoyed alone or cooperatively when two players are available.]]></textarea></loadregion>
+  </page>
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Bubble Bobble" />
+    <loadregion name="SubTitle" regionid="play-title" regiontext="Game Play" />
+    <loadregion name="StandardPage" RegionID="play"><textarea><![CDATA[Move around the platforms with the joystick.
+
+Use the fire button to blow bubbles. Trap an enemy, then touch or attack its bubble to pop it.
+
+Collect the fruit and other bonuses that appear after enemies are defeated. Clear all enemies to advance.]]></textarea></loadregion>
+  </page>
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Bubble Bobble" />
+    <loadregion name="SubTitle" regionid="strategy-title" regiontext="Strategy for game play" />
+    <loadregion name="StandardPage" RegionID="strategy"><textarea><![CDATA[Use bubbles to control the space around you, not just to attack immediately.
+
+Watch the platforms and enemy paths. A trapped enemy can become dangerous again if its bubble is left alone too long.
+
+Bonuses can help, but staying alive and clearing the screen is the first priority.]]></textarea></loadregion>
+  </page>
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Bubble Bobble" />
+    <loadregion name="SubTitle" regionid="controls-title" regiontext="Keyboard and Joystick" />
+    <loadregion name="StandardPage" RegionID="controls"><textarea><![CDATA[The joystick moves your dragon. The fire button blows bubbles.
+
+If two-player mode is available, each player uses a joystick and works with the other player to trap and pop enemies.
+
+Choose one- or two-player play from the title/menu screen before the action begins.]]></textarea></loadregion>
+  </page>
+</help>

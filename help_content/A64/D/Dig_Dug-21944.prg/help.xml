@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<help title="Dig Dug" source="/A64/D/Dig_Dug-21944.prg">
+  <include file="../../../palette-c64-vice-ntsc.xml" />
+  <include file="../../../_global.xml" />
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Dig Dug" />
+    <loadregion name="SubTitle" regionid="about-title" regiontext="About this game" />
+    <loadregion name="StandardPage" RegionID="about">
+      <textarea><![CDATA[Dig Dug is an underground arcade game about clearing the earth of monsters.
+
+Dig tunnels through the dirt while dealing with Pookas, Fygars, and the spaces they occupy.
+
+Clear the stage by defeating the monsters or forcing them out of the tunnels.]]></textarea>
+    </loadregion>
+  </page>
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Dig Dug" />
+    <loadregion name="SubTitle" regionid="play-title" regiontext="Game Play" />
+    <loadregion name="StandardPage" RegionID="play">
+      <textarea><![CDATA[Dig Dug can pump air into enemies until they burst.
+
+Rocks can be loosened and dropped to crush several enemies at once.
+
+Keep moving through the tunnels, but remember that enemies can follow the paths you create.]]></textarea>
+    </loadregion>
+  </page>
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Dig Dug" />
+    <loadregion name="SubTitle" regionid="strategy-title" regiontext="Strategy for game play" />
+    <loadregion name="StandardPage" RegionID="strategy">
+      <textarea><![CDATA[Use tunnels to control the direction from which enemies can approach.
+
+Rocks are powerful but require planning: release them when enemies are beneath them, and avoid being caught in the collapse.
+
+A fast attack is useful, but a safe route through the dirt is often more important than chasing one monster.]]></textarea>
+    </loadregion>
+  </page>
+</help>

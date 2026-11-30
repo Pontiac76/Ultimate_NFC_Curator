@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<help title="Bruce Lee Trilogy" source="/A64/B/Bruce_Lee_Trilogy-234068.crt">
+  <include file="../../../palette-c64-vice-ntsc.xml" />
+  <include file="../../../_global.xml" />
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Bruce Lee Trilogy" />
+    <loadregion name="SubTitle" regionid="about-title" regiontext="About this game" />
+    <loadregion name="StandardPage" RegionID="about"><textarea><![CDATA[This collection brings together Bruce Lee-themed action across three different games.
+
+Expect martial-arts combat, hazards, enemies, and platforming challenges. Each title has its own rules, so begin by observing how the current game responds to movement and attack.
+
+The joystick is the main way to move and fight.]]></textarea></loadregion>
+  </page>
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Bruce Lee Trilogy" />
+    <loadregion name="SubTitle" regionid="play-title" regiontext="Game Play" />
+    <loadregion name="StandardPage" RegionID="play"><textarea><![CDATA[Guide Bruce through the current scene using the joystick.
+
+Move, jump, and attack as the game allows. Avoid hazards and learn the timing of each opponent.
+
+If the collection presents a choice of games, select the entry you want to play.]]></textarea></loadregion>
+  </page>
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Bruce Lee Trilogy" />
+    <loadregion name="SubTitle" regionid="strategy-title" regiontext="Strategy for game play" />
+    <loadregion name="StandardPage" RegionID="strategy"><textarea><![CDATA[Do not treat every encounter as a race. Watch enemy movement before committing to an attack.
+
+Use jumps, spacing, and the layout of the screen to avoid taking unnecessary damage.
+
+The exact controls may differ between the three entries; start with the joystick and learn each entry's response to movement and attack.]]></textarea></loadregion>
+  </page>
+</help>

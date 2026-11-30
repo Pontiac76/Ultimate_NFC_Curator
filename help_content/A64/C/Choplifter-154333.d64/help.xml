@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<help title="Choplifter" source="/A64/C/Choplifter-154333.d64">
+  <include file="../../../palette-c64-vice-ntsc.xml" />
+  <include file="../../../_global.xml" />
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Choplifter" />
+    <loadregion name="SubTitle" regionid="about-title" regiontext="About this game" />
+    <loadregion name="StandardPage" RegionID="about">
+      <textarea><![CDATA[You are piloting a small helicopter into hostile territory to rescue civilians held in buildings.
+
+Fly into danger, collect the waiting hostages, and return them safely to your base.
+
+The game combines navigation, rescue work, and combat.]]></textarea>
+    </loadregion>
+  </page>
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Choplifter" />
+    <loadregion name="SubTitle" regionid="play-title" regiontext="Game Play" />
+    <loadregion name="StandardPage" RegionID="play">
+      <textarea><![CDATA[Approach a building carefully and land or hover close enough for the hostages to board.
+
+Once people are aboard, carry them back to safety. The helicopter's position and movement affect how safely they can enter and leave.
+
+Enemy tanks, aircraft, and gun emplacements make each trip dangerous.]]></textarea>
+    </loadregion>
+  </page>
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Choplifter" />
+    <loadregion name="SubTitle" regionid="strategy-title" regiontext="Strategy for game play" />
+    <loadregion name="StandardPage" RegionID="strategy">
+      <textarea><![CDATA[Rescue missions are more important than unnecessary combat.
+
+Plan a safe approach and leave room to turn around. Do not stay exposed longer than necessary.
+
+Keep track of how many people are aboard and return to base before the helicopter becomes too damaged.]]></textarea>
+    </loadregion>
+  </page>
+</help>

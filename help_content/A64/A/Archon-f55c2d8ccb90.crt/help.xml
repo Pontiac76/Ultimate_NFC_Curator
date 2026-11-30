@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<help title="Archon: The Light and the Dark" source="/A64/A/Archon-f55c2d8ccb90.crt">
+  <include file="../../../palette-c64-vice-ntsc.xml" />
+  <include file="../../../_global.xml" />
+  <!-- Archon was created by Free Fall Associates for Electronic Arts. -->
+  <qr id="archon-reference" data="https://en.wikipedia.org/wiki/Archon:_The_Light_and_the_Dark" />
+
+  <regionset name="ReferenceQR">
+    <region x="0" y="100" w="-16" h="-64">
+      <qr id="{QRID}" x="0" y="0" w="0" h="0" scale="fit" hpos="center" />
+    </region>
+    <region x="16" y="400" w="-16" h="0" hpos="center" vpos="center" font_size="24" fg="WHITE">
+      <text>{QRCaption}</text>
+    </region>
+  </regionset>
+
+    <!-- Optional reference page. -->
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="startup-title" regiontext="Archon: The Light and the Dark" />
+    <loadregion name="ReferenceQR" QRID="archon-reference" QRCaption="Scan to read more about Archon." />
+  </page>
+
+  <!-- Title and orientation for a first-time player. -->
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="startup-title" regiontext="Archon: The Light and the Dark" />
+    <loadregion name="SubTitle" regionid="about-title" regiontext="About this game" />
+    <loadregion name="StandardPage" RegionID="about">
+      <textarea><![CDATA[Archon is a chess style battle between Light and Dark forces on a board where the pieces come alive.
+
+Move your champions across the board, capture strategic squares, and enter real-time combat when opposing pieces meet.
+
+The goal is to defeat the opposing side's forces and control the battlefield.]]></textarea>
+    </loadregion>
+  </page>
+
+  <!-- Basic play instructions. -->
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="startup-title" regiontext="Archon: The Light and the Dark" />
+    <loadregion name="SubTitle" regionid="play-title" regiontext="Game Play" />
+    <loadregion name="StandardPage" RegionID="play">
+      <textarea><![CDATA[Choose Light or Dark, then move your pieces across the board with the joystick.
+
+When two opposing pieces meet, the game changes to a combat arena. Use the joystick to move your creature and the fire button to attack.
+
+A piece that reaches the opponent's side may be able to capture or control an important square.]]></textarea>
+    </loadregion>
+  </page>
+
+  <!-- Strategy and board awareness. -->
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="startup-title" regiontext="Archon: The Light and the Dark" />
+    <loadregion name="SubTitle" regionid="strategy-title" regiontext="Strategy for game play" />
+    <loadregion name="StandardPage" RegionID="strategy">
+      <textarea><![CDATA[Do not treat every piece as equally strong. Each creature has different abilities in combat.
+
+Use the board's changing power squares to your advantage. Some locations favor Light, some favor Dark, and their effects can change during the game.
+
+Protect valuable pieces, force unfavorable battles when you can, and watch for opportunities to attack a weakened opponent.]]></textarea>
+    </loadregion>
+  </page>
+
+  <!-- Controls are kept simple for visitors unfamiliar with Commodore games. -->
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="startup-title" regiontext="Archon: The Light and the Dark" />
+    <loadregion name="SubTitle" regionid="controls-title" regiontext="Keyboard and Joystick" />
+    <loadregion name="StandardPage" RegionID="controls">
+      <textarea><![CDATA[The joystick is the primary control. Move the stick to select a direction or board square, and press the fire button to confirm or attack.
+
+During combat, movement and the fire button control your creature directly.
+
+If the title screen offers keyboard choices, follow its on-screen prompt. The exact key assignments may vary between versions.]]></textarea>
+    </loadregion>
+  </page>
+
+  <!-- Optional reference page. -->
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="startup-title" regiontext="Archon: The Light and the Dark" />
+    <loadregion name="ReferenceQR" QRID="archon-reference" QRCaption="Scan to read more about Archon." />
+  </page>
+</help>

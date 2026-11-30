@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<help title="Zaxxon" source="/A64/Z/Zaxxon-b726e41b432c.crt">
+  <include file="../../../palette-c64-vice-ntsc.xml" />
+  <include file="../../../_global.xml" />
+  <extern>
+    <resource id="zaxxon-title" save="300px-Zaxxon_Titelbild.png" />
+    <resource id="zaxxon-city1" save="Zaxxon1.png" />
+    <resource id="zaxxon-city2" save="Zaxxon2.png" />
+    <resource id="zaxxon-space" save="Zaxxon3.png" />
+    <resource id="zaxxon-boss" save="Zaxxon.jpg" />
+  </extern>
+  <page seconds="10"><loadregion name="C64Title" regionid="title" regiontext="Zaxxon" /><loadregion name="SubTitle" regionid="cover-title" regiontext="A fighter pilot's mission" /><loadregion name="OneScreenPage" ImageID="zaxxon-title" /></page>
+  <page seconds="12"><loadregion name="C64Title" regionid="title" regiontext="Zaxxon" /><loadregion name="SubTitle" regionid="mission-title" regiontext="Fly the fortress" /><loadregion name="StandardPage" RegionID="mission"><textarea><![CDATA[Pilot your fighter through enemy asteroid cities. Destroy fuel tanks, gun emplacements, missiles, and enemy fighters while dodging fire and navigating walls and energy barriers.
+
+Survive each city, fight through open space, and face the robot ZAXXON. Beat the final encounter and the game loops back to the first city at a higher difficulty.]]></textarea></loadregion></page>
+  <page seconds="12"><loadregion name="C64Title" regionid="title" regiontext="Zaxxon" /><loadregion name="SubTitle" regionid="controls-title" regiontext="Climb, dive, and shoot" /><loadregion name="StandardPage" RegionID="controls"><textarea><![CDATA[At the title screen, press F5 to switch between one and two players. Players take turns sharing one joystick. Press F7 to start.
+
+During play, move the joystick left or right to fly sideways. Pull back to climb; push forward to descend. Press fire to shoot. Press F7 to pause; move the joystick in any direction to resume.
+
+Watch the altitude gauge at the left of the screen to line up with gaps and clear barriers. The fuel gauge shows how much fuel remains.]]></textarea></loadregion></page>
+  <page seconds="12"><loadregion name="C64Title" regionid="title" regiontext="Zaxxon" /><loadregion name="SubTitle" regionid="fuel-title" regiontext="Stay fueled" /><loadregion name="StandardPage" RegionID="fuel"><textarea><![CDATA[Destroy fuel tanks in the asteroid cities to refill your ship. Use the altitude gauge to line up your shots and to pass through narrow openings without crashing.
+
+The view is isometric: your fighter's apparent position can be deceptive. Check its height against the gauge as you approach walls, targets, and electric barriers.]]></textarea></loadregion></page>
+  <page seconds="12"><loadregion name="C64Title" regionid="title" regiontext="Zaxxon" /><loadregion name="SubTitle" regionid="boss-title" regiontext="Face ZAXXON" /><loadregion name="StandardPage" RegionID="boss"><textarea><![CDATA[After the asteroid city, survive the enemy fighters in open space. The next city is ZAXXON's fortress. The robot's missile launcher takes three hits to destroy.
+
+Targets score points, and enemy fighters become worth more as rounds progress. Keep moving, manage your altitude and fuel, and watch for incoming missiles.]]></textarea></loadregion></page>
+  <page seconds="12"><loadregion name="C64Title" regionid="title" regiontext="Zaxxon" /><loadregion name="SubTitle" regionid="screens-title" regiontext="Asteroid cities" /><loadregion name="TwoScreenPage" LeftImageID="zaxxon-city1" RightImageID="zaxxon-city2" /></page>
+  <page seconds="12"><loadregion name="C64Title" regionid="title" regiontext="Zaxxon" /><loadregion name="SubTitle" regionid="space-title" regiontext="Open space and the final fight" /><loadregion name="TwoScreenPage" LeftImageID="zaxxon-space" RightImageID="zaxxon-boss" /></page>
+</help>

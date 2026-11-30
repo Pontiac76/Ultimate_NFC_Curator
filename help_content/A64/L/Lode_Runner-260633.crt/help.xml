@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<help title="Lode Runner" source="/A64/L/Lode_Runner-260633.crt">
+  <include file="../../../palette-c64-vice-ntsc.xml" />
+  <include file="../../../_global.xml" />
+
+  <extern>
+    <resource id="lode-runner-title" href="https://www.c64-wiki.de/images/thumb/1/15/LodeRunner_Startscreen.gif/300px-LodeRunner_Startscreen.gif" save="lode-runner-title.gif" />
+    <resource id="lode-runner-gameplay" href="https://www.c64-wiki.de/images/a/a5/Loderunner_Animation.GIF" save="lode-runner-gameplay.gif" />
+  </extern>
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Lode Runner" />
+    <loadregion name="SubTitle" regionid="about-title" regiontext="About this game" />
+    <loadregion name="StandardPage" RegionID="about"><textarea><![CDATA[Lode Runner is a 150-level platform puzzle game.
+
+Collect every gold piece on each level while avoiding the pursuing enemies, then reach the exit route that appears when the gold is gone.
+
+The game is not timed. The pressure comes from the enemies and from planning a safe route through the level.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Lode Runner" />
+    <loadregion name="SubTitle" regionid="screens-title" regiontext="The maze in motion" />
+    <loadregion name="TwoScreenPage" LeftImageID="lode-runner-title" RightImageID="lode-runner-gameplay" />
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Lode Runner" />
+    <loadregion name="SubTitle" regionid="movement-title" regiontext="Movement and routes" />
+    <loadregion name="StandardPage" RegionID="movement"><textarea><![CDATA[Run across platforms, climb ladders, and move along poles.
+
+Jumping is not part of the normal movement. You can fall through open space, which may help you reach a lower route.
+
+Look for a path that lets you collect the gold without giving the enemies an easy route to you.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Lode Runner" />
+    <loadregion name="SubTitle" regionid="dig-title" regiontext="Dig and escape" />
+    <loadregion name="StandardPage" RegionID="dig"><textarea><![CDATA[Your digging tool temporarily removes sections of wall.
+
+Dig holes to create a route, trap an enemy, or reach gold that would otherwise be inaccessible. The wall eventually returns, so do not assume a hole will remain open.
+
+Enemies can fall into holes and later return from above. Use the delay to change your route rather than waiting beside the trap.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Lode Runner" />
+    <loadregion name="SubTitle" regionid="enemies-title" regiontext="Enemies and treasure" />
+    <loadregion name="StandardPage" RegionID="enemies"><textarea><![CDATA[Up to five enemies can chase you through a level.
+
+They return after being defeated, so clearing a path is usually temporary. Use ladders, poles, falling routes, and dug holes to keep distance.
+
+When the last gold piece is collected, a route to the next level appears. Reach the top or the revealed exit before the enemies close in.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Lode Runner" />
+    <loadregion name="SubTitle" regionid="editor-title" regiontext="Level editor" />
+    <loadregion name="StandardPage" RegionID="editor"><textarea><![CDATA[The C64 version also includes a level editor.
+
+Create and save your own levels, and copy or move complete levels when building a custom set.
+
+The original 150 levels are the main challenge; the editor is an optional way to experiment with new layouts.]]></textarea></loadregion>
+  </page>
+</help>

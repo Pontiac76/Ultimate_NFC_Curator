@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<help title="Hot Wheels" source="/C64/Games/Hot Wheels/Hot Wheels (Epyx)[7786].d71">
+  <include file="../../../../palette-c64-vice-ntsc.xml" />
+  <include file="../../../../_global.xml" />
+
+  <extern>
+    <resource id="hotwheels-new-cars" href="https://www.c64-wiki.de/images/7/75/Hotwheels_NewCars.png" save="hotwheels-new-cars.png" />
+    <resource id="hotwheels-fire" href="https://www.c64-wiki.de/images/e/e3/Hotwheels_fire.png" save="hotwheels-fire.png" />
+  </extern>
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Hot Wheels" />
+    <loadregion name="SubTitle" regionid="about-title" regiontext="About this program" />
+    <loadregion name="StandardPage" RegionID="about"><textarea><![CDATA[Hot Wheels is a toy-car activity program from Epyx, released in 1985.
+
+Explore a small toy city, choose different cars, and try the activities offered by its buildings.
+
+There is no final race, score, or win condition. The fun is in exploring the cars and trying the different activities.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Hot Wheels" />
+    <loadregion name="SubTitle" regionid="start-title" regiontext="Choose and customize a car" />
+    <loadregion name="TwoScreenPage" LeftImageID="hotwheels-new-cars" RightImageID="hotwheels-fire" />
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Hot Wheels" />
+    <loadregion name="SubTitle" regionid="city-title" regiontext="Explore the toy city" />
+    <loadregion name="StandardPage" RegionID="city"><textarea><![CDATA[The city has two streets connected by an Expressway.
+
+Drive to the buildings and press the fire button when you want to try their activity.
+
+Visit the car park to change cars, take the Expressway to travel between streets, and explore the other buildings at your own pace.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Hot Wheels" />
+    <loadregion name="SubTitle" regionid="activities-title" regiontext="Car activities" />
+    <loadregion name="StandardPage" RegionID="activities"><textarea><![CDATA[Try the Crash Race, where two cars can compete and collide.
+
+Visit the Car Wash, even though it is mainly a visual activity rather than a requirement.
+
+At Bob's, refuel and check the tyre pressure. The Super Tuner lets you adjust the car's cylinders.
+
+An Oil Change takes you through a hands-on service sequence.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Hot Wheels" />
+    <loadregion name="SubTitle" regionid="fire-title" regiontext="The Fire Department" />
+    <loadregion name="StandardPage" RegionID="fire"><textarea><![CDATA[The Fire Department leads to the most involved activity in the program.
+
+Enter the fire truck, drive to the burning building, and use the water cannon to hit the burning windows.
+
+The water supply is limited, so aim carefully. When the fire is out, return the truck and leave the fire station.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Hot Wheels" />
+    <loadregion name="SubTitle" regionid="tips-title" regiontext="What to expect" />
+    <loadregion name="StandardPage" RegionID="tips"><textarea><![CDATA[Hot Wheels is best approached as a colorful toy-car playground rather than a conventional game.
+
+You cannot really win or lose. Choose a car, try an activity, and explore another building when you are ready.
+
+The Crash Race and the fire-fighting sequence provide the most active challenges; the other locations are there for experimentation and discovery.]]></textarea></loadregion>
+  </page>
+</help>

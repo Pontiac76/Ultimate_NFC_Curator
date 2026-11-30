@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<help title="Jouste" source="/A64/J/Jouste-8df023a090d0.crt">
+  <include file="../../../palette-c64-vice-ntsc.xml" />
+  <include file="../../../_global.xml" />
+
+  <extern>
+    <!-- The Archive screenshots are loader/menu screens, not useful gameplay views. -->
+    <resource id="jouste-screen-01" href="https://i.ytimg.com/vi/pSzVihs53I4/hqdefault.jpg" save="jouste-screen-01.jpg" />
+    <resource id="jouste-screen-02" href="https://i.ytimg.com/vi/kNqH131DmA0/hqdefault.jpg" save="jouste-screen-02.jpg" />
+  </extern>
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Jouste" />
+    <loadregion name="SubTitle" regionid="about-title" regiontext="About this game" />
+    <loadregion name="StandardPage" RegionID="about"><textarea><![CDATA[Jouste is a 1984 Commodore 64 action game from IJK Software, inspired by the arcade classic Joust.
+
+Ride a flying ostrich through single-screen arenas and defeat enemy knights in the air.
+
+The title is spelled Jouste on this C64 release, but the central idea will feel familiar to players who know Joust.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Jouste" />
+    <loadregion name="SubTitle" regionid="play-title" regiontext="Game Play" />
+    <loadregion name="StandardPage" RegionID="play"><textarea><![CDATA[Flap the ostrich to move through the arena and line up attacks against the enemy riders.
+
+Strike an enemy from above with your lance. A defeated rider becomes an egg.
+
+Collect the egg before it hatches into a new knight. Clear every enemy from the screen to advance.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Jouste" />
+    <loadregion name="SubTitle" regionid="strategy-title" regiontext="Strategy for game play" />
+    <loadregion name="StandardPage" RegionID="strategy"><textarea><![CDATA[Altitude is the key to combat. Try to meet an enemy while your ostrich is above the opposing rider.
+
+Do not leave defeated eggs unattended. A hatching egg creates another enemy and can turn a nearly cleared screen into a new fight.
+
+You begin with five lives. If a screen takes too long, a dangerous pterodactyl appears, so keep the battle moving.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Jouste" />
+    <loadregion name="SubTitle" regionid="hazards-title" regiontext="Later arenas" />
+    <loadregion name="StandardPage" RegionID="hazards"><textarea><![CDATA[Later screens add more danger to the arena.
+
+Some floors disappear, and lava trolls can grab you if you fly too close to the lower edges.
+
+Watch the arena as well as the enemy riders. A safe attack position can become dangerous when the floor changes beneath you.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Jouste" />
+    <loadregion name="SubTitle" regionid="screens-title" regiontext="Title and gameplay" />
+    <loadregion name="TwoScreenPage" LeftImageID="jouste-screen-01" RightImageID="jouste-screen-02" />
+  </page>
+
+</help>

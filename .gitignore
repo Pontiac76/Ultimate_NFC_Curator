@@ -43,6 +43,13 @@ Thumbs.db
 **/*.7z
 **/*.rar
 
+# Help content lives inside directories named after the source image, whose
+# final suffix may look like a media filename (e.g. Game-123.prg/help.xml).
+# Re-include directories under help_content so Git can see the selected help
+# files; the media-file ignore rules above still exclude the actual images.
+!help_content/**/
+!help_content/**/help.xml
+
 # Generated inventory/export/reference files
 all_key_candidates.*
 all_key_game_titles*.txt

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<help title="Wizard of Wor" source="/A64/W/Wizard_of_Wor-112739.d64">
+  <include file="../../../palette-c64-vice-ntsc.xml" />
+  <include file="../../../_global.xml" />
+  <extern>
+    <resource id="wow-title" save="300px-Wizard_of_wor.gif" />
+    <resource id="wow-arena" save="Wizard_of_wor_1.gif" />
+    <resource id="wow-pit" save="Wizard_of_wor_the_pit.gif" />
+    <resource id="wow-burwor" save="WizardOfWor_Figur_Burwor.gif" />
+    <resource id="wow-garwor" save="WizardOfWor_Figur_Garwor.gif" />
+    <resource id="wow-thorwor" save="WizardOfWor_Figur_Thorwor.gif" />
+    <resource id="wow-worluk" save="WizardOfWor_Figur_Worluk.gif" />
+    <resource id="wow-wizard" save="WizardOfWor_Figur_WizardOfWor.gif" />
+  </extern>
+  <page seconds="10"><loadregion name="C64Title" regionid="title" regiontext="Wizard of Wor" /><loadregion name="SubTitle" regionid="art-title" regiontext="Enter the dungeon" /><loadregion name="OneScreenPage" ImageID="wow-title" /></page>
+  <page seconds="12"><loadregion name="C64Title" regionid="title" regiontext="Wizard of Wor" /><loadregion name="SubTitle" regionid="about-title" regiontext="Monsters in the maze" /><loadregion name="StandardPage" RegionID="about"><textarea><![CDATA[Take the role of a Worrior and battle monsters in a series of dungeons. Move through the maze and fire magical shots to defeat the creatures before they get you.
+
+Some monsters become invisible, but you can still track them on the radar. Later, face Worluk and the teleporting Wizard of Wor. Play alone or challenge a friend while both of you fight the monsters.]]></textarea></loadregion></page>
+  <page seconds="12"><loadregion name="C64Title" regionid="title" regiontext="Wizard of Wor" /><loadregion name="SubTitle" regionid="controls-title" regiontext="Move and shoot" /><loadregion name="StandardPage" RegionID="controls"><textarea><![CDATA[Move the joystick in a direction to move your Worrior that way. Press the fire button to shoot.
+
+Player 1 uses the joystick in Port 1. To start a two-player game, press fire on the joystick in Port 2; player 2 then uses Port 2. Work together—or compete—against the dungeon's monsters.
+
+RUN/STOP pauses the game; move a joystick or press fire to continue. RESTORE restarts without clearing the high-score table.]]></textarea></loadregion></page>
+  <page seconds="12"><loadregion name="C64Title" regionid="title" regiontext="Wizard of Wor" /><loadregion name="SubTitle" regionid="enemies-title" regiontext="Know your foes" /><loadregion name="StandardPage" RegionID="enemies"><textarea><![CDATA[Burwors are the first, slower enemies. Defeating one releases a Garwor; defeating that releases a faster Thorwor. Garwors and Thorwors can turn invisible, but the radar still reveals them.
+
+Worluk can escape through a side exit. The Wizard of Wor may appear in later dungeons and can teleport. Keep moving, watch the radar, and aim before enemies close in.]]></textarea></loadregion></page>
+  <page seconds="12"><loadregion name="C64Title" regionid="title" regiontext="Wizard of Wor" /><loadregion name="SubTitle" regionid="dungeons-title" regiontext="Dungeons and bonuses" /><loadregion name="StandardPage" RegionID="dungeons"><textarea><![CDATA[There are many dungeon layouts, including the open Arena and the dangerous Pit. The Pit has no interior walls for cover, so quick movement is essential. Extra lives are awarded before the Arena and the first Pit.
+
+Defeating Worluk earns Double Score in the next dungeon. The Wizard of Wor is worth a large score, and every 10,000 points earns an extra Worrior.]]></textarea></loadregion></page>
+  <page seconds="12"><loadregion name="C64Title" regionid="title" regiontext="Wizard of Wor" /><loadregion name="SubTitle" regionid="screens-title" regiontext="Inside the maze" /><loadregion name="TwoScreenPage" LeftImageID="wow-arena" RightImageID="wow-pit" /></page>
+  <page seconds="12"><loadregion name="C64Title" regionid="title" regiontext="Wizard of Wor" /><loadregion name="SubTitle" regionid="monsters-title" regiontext="The dungeon's creatures" /><loadregion name="TwoScreenPage" LeftImageID="wow-burwor" RightImageID="wow-garwor" /></page>
+  <page seconds="12"><loadregion name="C64Title" regionid="title" regiontext="Wizard of Wor" /><loadregion name="SubTitle" regionid="bosses-title" regiontext="Worluk and the Wizard" /><loadregion name="TwoScreenPage" LeftImageID="wow-worluk" RightImageID="wow-wizard" /></page>
+</help>

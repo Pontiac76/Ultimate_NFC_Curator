@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<help title="Frogger" source="/A64/F/Frogger-d209950cc08a.crt">
+  <!-- The classic arcade game: guide the frog safely home. -->
+  <include file="../../../palette-c64-vice-ntsc.xml" />
+  <include file="../../../_global.xml" />
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Frogger" />
+    <loadregion name="SubTitle" regionid="about-title" regiontext="About this game" />
+    <loadregion name="StandardPage" RegionID="about">
+      <textarea><![CDATA[Frogger is the classic arcade game about guiding a frog safely home.
+
+Cross the road, cross the river, and reach the safe home spaces at the top of the screen.
+
+Fill all of the home spaces to complete the round.]]></textarea>
+    </loadregion>
+  </page>
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Frogger" />
+    <loadregion name="SubTitle" regionid="play-title" regiontext="Game Play" />
+    <loadregion name="StandardPage" RegionID="play">
+      <textarea><![CDATA[Move the frog across the road without being hit by traffic.
+
+Then cross the river by jumping onto logs, turtles, and other floating objects. Do not fall into the water.
+
+Reach an empty home space at the top to secure it, then make the journey again.]]></textarea>
+    </loadregion>
+  </page>
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Frogger" />
+    <loadregion name="SubTitle" regionid="strategy-title" regiontext="Strategy for game play" />
+    <loadregion name="StandardPage" RegionID="strategy">
+      <textarea><![CDATA[Move one safe step at a time and watch the direction and speed of everything around you.
+
+Traffic moves across the road while logs and turtles carry the frog along the river. Use their movement instead of fighting against it.
+
+Plan the final jump into a home space carefully. Reaching the top is not enough if the space is already occupied or unsafe.]]></textarea>
+    </loadregion>
+  </page>
+</help>

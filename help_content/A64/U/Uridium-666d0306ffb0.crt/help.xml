@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<help title="Uridium" source="/A64/U/Uridium-666d0306ffb0.crt">
+  <include file="../../../palette-c64-vice-ntsc.xml" />
+  <include file="../../../_global.xml" />
+  <extern>
+    <resource id="uridium-title" save="300px-Uridium_Titelbild.png" />
+    <resource id="uridium-manta" save="Uridium_Animation1.gif" />
+    <resource id="uridium-carrier" save="Uridium_Animation2.gif" />
+  </extern>
+  <page seconds="10"><loadregion name="C64Title" regionid="title" regiontext="Uridium" /><loadregion name="SubTitle" regionid="cover-title" regiontext="Manta fighter" /><loadregion name="OneScreenPage" ImageID="uridium-title" /></page>
+  <page seconds="12"><loadregion name="C64Title" regionid="title" regiontext="Uridium" /><loadregion name="SubTitle" regionid="mission-title" regiontext="Your mission" /><loadregion name="StandardPage" RegionID="mission"><textarea><![CDATA[Fifteen enemy carriers are stealing valuable metals from your galaxy. Fly your Manta fighter over each carrier, destroy its defenses and the enemy craft parked on its surface, then land to complete your mission.
+
+Attackers and defensive guns will keep coming. Survive, score points, and escape before each carrier explodes.]]></textarea></loadregion></page>
+  <page seconds="12"><loadregion name="C64Title" regionid="title" regiontext="Uridium" /><loadregion name="SubTitle" regionid="controls-title" regiontext="Fly and fire" /><loadregion name="StandardPage" RegionID="controls"><textarea><![CDATA[Press fire to start. Move the joystick up or down to move vertically. Move left or right to slow down or speed up. Fire launches your laser at ground targets and enemy fighters.
+
+Hold fire while moving up or down to roll the Manta onto its side. This makes it a smaller target and helps it pass through narrow gaps.
+
+To turn around, hold the joystick opposite your flight direction until your speed drops below its minimum. The Manta loops backward and flies the other way. The maneuver briefly lifts you, which can help evade pursuing drones.]]></textarea></loadregion></page>
+  <page seconds="12"><loadregion name="C64Title" regionid="title" regiontext="Uridium" /><loadregion name="SubTitle" regionid="land-title" regiontext="Land to finish the mission" /><loadregion name="StandardPage" RegionID="land"><textarea><![CDATA[When a carrier's defenses are destroyed, “Land Now” flashes at the top of the screen. Fly to the carrier's right end, then make a left-to-right pass over the runway to land.
+
+In the reactor chamber, press fire at the right moments to complete the mission. Finish before the countdown reaches zero. You can earn extra points during the carrier's destruction sequence by shooting remaining structures.]]></textarea></loadregion></page>
+  <page seconds="12"><loadregion name="C64Title" regionid="title" regiontext="Uridium" /><loadregion name="SubTitle" regionid="options-title" regiontext="Options and scoring" /><loadregion name="StandardPage" RegionID="options"><textarea><![CDATA[At the title screen: F1 selects one player; F2 selects two players sharing one joystick; F3 selects two players with two joysticks. F5/F6 change music volume; F7 selects color; F8 selects monochrome.
+
+Destroy small structures for 10 points and large ones for 25. Enemy fighters are worth 100–1,000 points; destroying a formation earns a 100-point bonus. An extra Manta is awarded every 10,000 points.]]></textarea></loadregion></page>
+  <page seconds="12"><loadregion name="C64Title" regionid="title" regiontext="Uridium" /><loadregion name="SubTitle" regionid="screens-title" regiontext="Across the carrier" /><loadregion name="TwoScreenPage" LeftImageID="uridium-manta" RightImageID="uridium-carrier" /></page>
+</help>

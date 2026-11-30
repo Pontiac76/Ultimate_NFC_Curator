@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<help title="Summer Games" source="/A64/S/Summer_Games__Totosoft-210860.d64">
+  <include file="../../../palette-c64-vice-ntsc.xml" />
+  <include file="../../../_global.xml" />
+  <extern>
+    <resource id="sg-title" save="300px-Summergames-titelbild.png" />
+    <resource id="sg-pole" save="SummerGames_Stab_Animation.gif" />
+    <resource id="sg-dive" save="SummerGames_Turm_Animation.gif" />
+    <resource id="sg-relay" save="SummerGames_Staffel_Animation.gif" />
+    <resource id="sg-sprint" save="SummerGames_Sprint_Animation.gif" />
+    <resource id="sg-swimrelay" save="SummerGames_Schwimmstaffel_Animation.gif" />
+    <resource id="sg-swim" save="SummerGames_Schwimmen_Animation.gif" />
+    <resource id="sg-skeet" save="SummerGames_Schuss_Animation.gif" />
+    <resource id="sg-menu" save="SummerGames_Menue.png" />
+  </extern>
+  <page seconds="10"><loadregion name="C64Title" regionid="title" regiontext="Summer Games" /><loadregion name="SubTitle" regionid="cover-title" regiontext="Welcome to the games" /><loadregion name="OneScreenPage" ImageID="sg-title" /></page>
+  <page seconds="12"><loadregion name="C64Title" regionid="title" regiontext="Summer Games" /><loadregion name="SubTitle" regionid="about-title" regiontext="Compete for gold" /><loadregion name="StandardPage" RegionID="about"><textarea><![CDATA[Welcome to the international sports competition! Choose a country and take part in classic track-and-field, swimming, diving, gymnastics, and shooting events.
+
+Compete alone or share the challenge with friends. Each event tests timing, rhythm, or aim. Earn points and medals, then see how your country ranks.]]></textarea></loadregion></page>
+  <page seconds="12"><loadregion name="C64Title" regionid="title" regiontext="Summer Games" /><loadregion name="SubTitle" regionid="events-title" regiontext="Eight events" /><loadregion name="StandardPage" RegionID="events"><textarea><![CDATA[Pole Vault • Platform Diving • 4×400m Relay • 100m Dash
+
+Gymnastics • 4×100m Freestyle Relay • 100m Freestyle • Skeet Shooting
+
+Choose an event from the competition menu. The C64-Wiki article documents all eight events, but does not provide dependable event-by-event button instructions for this particular image.]]></textarea></loadregion></page>
+  <page seconds="12"><loadregion name="C64Title" regionid="title" regiontext="Summer Games" /><loadregion name="SubTitle" regionid="track-title" regiontext="Track and field" /><loadregion name="TwoScreenPage" LeftImageID="sg-pole" RightImageID="sg-sprint" /></page>
+  <page seconds="12"><loadregion name="C64Title" regionid="title" regiontext="Summer Games" /><loadregion name="SubTitle" regionid="relay-title" regiontext="Relay races" /><loadregion name="TwoScreenPage" LeftImageID="sg-relay" RightImageID="sg-swimrelay" /></page>
+  <page seconds="12"><loadregion name="C64Title" regionid="title" regiontext="Summer Games" /><loadregion name="SubTitle" regionid="water-title" regiontext="Dive and swim" /><loadregion name="TwoScreenPage" LeftImageID="sg-dive" RightImageID="sg-swim" /></page>
+  <page seconds="12"><loadregion name="C64Title" regionid="title" regiontext="Summer Games" /><loadregion name="SubTitle" regionid="shoot-title" regiontext="Skeet shooting" /><loadregion name="OneScreenPage" ImageID="sg-skeet" /></page>
+  <page seconds="10"><loadregion name="C64Title" regionid="title" regiontext="Summer Games" /><loadregion name="SubTitle" regionid="menu-title" regiontext="The event menu" /><loadregion name="OneScreenPage" ImageID="sg-menu" /></page>
+</help>

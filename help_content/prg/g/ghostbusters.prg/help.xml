@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<help title="Ghostbusters" source="/prg/g/ghostbusters.prg">
+  <include file="../../../palette-c64-vice-ntsc.xml" />
+  <include file="../../../_global.xml" />
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Ghostbusters" />
+    <loadregion name="SubTitle" regionid="about-title" regiontext="About this game" />
+    <loadregion name="StandardPage" RegionID="about">
+      <textarea><![CDATA[Ghostbusters is an Activision game by David Crane about running a ghost-catching business based on the classic movie of the same name.
+
+Respond to ghost activity around the city, capture ghosts, earn money to later upgrade your equipment.
+
+The city's PK Energy rises as the game continues. Work efficiently before the supernatural activity becomes overwhelming.]]></textarea>
+    </loadregion>
+  </page>
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Ghostbusters" />
+    <loadregion name="SubTitle" regionid="start-title" regiontext="Starting the game" />
+    <loadregion name="StandardPage" RegionID="start">
+      <textarea><![CDATA[At the title screen, press SPACE to hear the the computer yell "Ghostbusters" again while the music is playing, then press F1 to begin.
+
+After some intro text, if you want to start a brand new business, type in your name, hit RETURN, then answer NO to that you do not have an account.  You'll be brought to the vehicle selection screen with $10,000 as starting capital.]]></textarea>
+    </loadregion>
+  </page>
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Ghostbusters" />
+    <loadregion name="SubTitle" regionid="account-title" regiontext="Optional account boosts" />
+    <loadregion name="StandardPage" RegionID="accounts">
+      <textarea><![CDATA[If you would like to start with some additional cash, enter your name as "GOO", answer YES that you do have an account, then the following account numbers for the amount of money you'd like to start with.]]></textarea>
+    </loadregion>
+  </page>
+
+  <page seconds="30">
+    <loadregion name="C64Title" regionid="title" regiontext="Ghostbusters" />
+    <loadregion name="SubTitle" regionid="account-title" regiontext="Optional account boosts" />
+    <loadregion name="StandardPage" RegionID="accounts">
+      <textarea><![CDATA[
+Amount . . . . Account #
+$ 50,000 . . . . . 43001
+
+$100,000 . . . . .341004
+
+$200,000 . . . . . . 710
+
+$500,000 . . . . .400124]]></textarea>
+    </loadregion>
+    <region x="450" y="130" w="-16" h="0" vpos="top" font_size="15" fg="LTGRAY">
+      <text>######
+Waiting here for 30 seconds to allow you to enter these values into the game
+######</text>
+    </region>
+    <region x="450" y="330" w="-16" h="0" justify="center" vpos="top" font_size="15" fg="LTGRAY">
+      <text>The account name is spelled
+Golf - Oscar - Oscar
+      </text>
+    </region>
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Ghostbusters" />
+    <loadregion name="SubTitle" regionid="car-title" regiontext="Choose your vehicle" />
+    <loadregion name="StandardPage" RegionID="cars">
+      <textarea><![CDATA[The vehicle screen offers four choices:
+
+$2,000 - VW Beetle - 75 mph; holds 5 items. 
+Cheap, slow, and a good first choice.
+
+$4,800 - 1963 Hearse - 90 mph; holds 9 items.
+A balanced upgrade. Akin to the movie.
+
+$6,000 - Station Wagon - 110 mph; holds 11 items.
+Fast with the most space.
+
+$15,000 - High-Performance - 160 mph; holds 7 items.
+Very fast, and expensive.]]></textarea>
+    </loadregion>
+  </page>
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Ghostbusters" />
+    <loadregion name="SubTitle" regionid="loadout-title" regiontext="Suggested VW Bug load-out" />
+    <loadregion name="StandardPage" RegionID="loadout">
+      <textarea><![CDATA[To purchase items for your car, go to the different pages by pressing 1, 2 or 3 on the keyboard.
+        
+To buy a part for the car, using the joystick go up and down to go to the part, press the button to select the part, press right to move the part to the car, click the button to finalize the part (No undo).]]></textarea>
+    </loadregion>
+  </page>
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Ghostbusters" />
+    <loadregion name="SubTitle" regionid="loadout-title" regiontext="Suggested VW Bug load-out" />
+    <loadregion name="StandardPage" RegionID="loadout">
+      <textarea><![CDATA[For a first attempt with the VW Beetle, go to page 2, buy the Ghost Bait, then the Ghost Vacuum, then fill the bug up with traps.
+
+Add a Marshmallow Sensor if you can afford it. It gives earlier warning when Stay Puft is about to appear. (Buildings will turn purple)
+
+Leave room for the equipment you expect to use. The Bug holds only 5 items, so do not fill it with expensive extras before learning the basic capture routine.
+
+One regular trap is mandatory. The game will not let you start without one.]]></textarea>
+    </loadregion>
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Ghostbusters" />
+    <loadregion name="SubTitle" regionid="equipment-title" regiontext="Equipment guide" />
+    <loadregion name="StandardPage" RegionID="equipment">
+      <textarea><![CDATA[Ghost Trap — required for capturing ghosts. Carry several if your vehicle has room.
+
+Ghost Bait — stops the ghosts from forming Mr. Stay Puft. Save it for the Marshmallow threat.
+
+Ghost Vacuum — sucks in stray ghosts encountered while driving around the city and slows PK Energy growth.
+
+Marshmallow Sensor — warns that Stay Puft is approaching and gives you more time to use bait.
+
+Portable Laser Confinement System — provides the equivalent of ten additional traps. You still need one regular trap to start.]]></textarea>
+    </loadregion>
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Ghostbusters" />
+    <loadregion name="SubTitle" regionid="map-title" regiontext="Driving through the city" />
+    <loadregion name="StandardPage" RegionID="map">
+      <textarea><![CDATA[The city map is an active part of the game. Drive the car to the flashing building where a ghost is causing trouble.
+
+While driving in the top-down map view, press SPACE to use the Ghost Vacuum on ghosts touched by the car.
+
+A captured street ghost is removed from its current route and its position resets. This also slows the growth of the developing threat, so vacuuming ghosts can buy valuable time.]]></textarea>
+    </loadregion>
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Ghostbusters" />
+    <loadregion name="SubTitle" regionid="capture-title" regiontext="Catching ghosts" />
+    <loadregion name="StandardPage" RegionID="capture">
+      <textarea><![CDATA[At the haunted building, use the joystick to place the trap near the middle of the screen.
+
+Move one Ghostbuster to the left and aim the beam toward the trap. Move the second to the right and aim toward the same trap.
+
+Guide the ghost between the two beams, then move it over the trap and press fire to activate it.
+
+Never let the two beams cross. Crossing them disables both Ghostbusters and can ruin the attempt.]]></textarea>
+    </loadregion>
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Ghostbusters" />
+    <loadregion name="SubTitle" regionid="energy-title" regiontext="PK Energy and Stay Puft" />
+    <loadregion name="StandardPage" RegionID="energy">
+      <textarea><![CDATA[PK Energy starts at zero and rises faster as the game continues. The final sequence begins at 9999.
+
+Mr. Stay Puft begins appearing after PK Energy reaches 5000, once during each 1,000-point band.
+
+When the Marshmallow Alert appears, press B quickly to release bait. Successfully baiting Mr. Stay Puft earns $2,000.
+
+If you let him roam free and he destroys a city block, the damage costs $4,000. The Marshmallow Sensor makes this warning easier to catch.]]></textarea>
+    </loadregion>
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Ghostbusters" />
+    <loadregion name="SubTitle" regionid="final-title" regiontext="Zuul and the final mission" />
+    <loadregion name="StandardPage" RegionID="final">
+      <textarea><![CDATA[When PK Energy reaches 9999, you can reach the final sequence if your account is worth more than when you started.
+
+Drive to the Zuul building. Three Ghostbusters face Mr. Stay Puft at the entrance, and two must reach the door without being crushed.
+
+A successful clean-up awards a $5,000 bonus. If the final attempt fails, the game ends without the bonus.]]></textarea>
+    </loadregion>
+  </page>
+</help>

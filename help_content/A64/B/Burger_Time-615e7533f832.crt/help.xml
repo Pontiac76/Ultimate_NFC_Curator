@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<help title="BurgerTime" source="/A64/B/Burger_Time-615e7533f832.crt">
+  <include file="../../../palette-c64-vice-ntsc.xml" />
+  <include file="../../../_global.xml" />
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="BurgerTime" />
+    <loadregion name="SubTitle" regionid="about-title" regiontext="About this game" />
+    <loadregion name="StandardPage" RegionID="about">
+      <textarea><![CDATA[Build giant burgers by walking across the layers of each sandwich.
+
+Your chef must work above the platforms while avoiding enemies such as pickles and sausages.
+
+The goal is to complete every burger on the stage.]]></textarea>
+    </loadregion>
+  </page>
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="BurgerTime" />
+    <loadregion name="SubTitle" regionid="play-title" regiontext="Game Play" />
+    <loadregion name="StandardPage" RegionID="play">
+      <textarea><![CDATA[Walk across a bun, patty, or topping to make it drop to the level below.
+
+Use ladders to move between platforms. Dropped ingredients can crush enemies as they fall.
+
+Pepper can temporarily stun an enemy when you need an escape route.]]></textarea>
+    </loadregion>
+  </page>
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="BurgerTime" />
+    <loadregion name="SubTitle" regionid="strategy-title" regiontext="Strategy for game play" />
+    <loadregion name="StandardPage" RegionID="strategy">
+      <textarea><![CDATA[Plan a route across each ingredient instead of wandering between platforms.
+
+Dropping one layer onto another can be more useful than simply reaching the next ladder.
+
+Use falling ingredients and narrow platforms to control where enemies can follow you.]]></textarea>
+    </loadregion>
+  </page>
+</help>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<help title="Donkey Kong Jr." source="/A64/D/Donkey_Kong_Jr-136730.crt">
+  <include file="../../../palette-c64-vice-ntsc.xml" />
+  <include file="../../../_global.xml" />
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Donkey Kong Jr." />
+    <loadregion name="SubTitle" regionid="about-title" regiontext="About this game" />
+    <loadregion name="StandardPage" RegionID="about">
+      <textarea><![CDATA[Donkey Kong Jr. must rescue Donkey Kong, who is locked in a cage at the top of the screen.
+
+Climb through a series of platforms and vines while avoiding enemies and moving hazards.
+
+This is a fast arcade game about route planning, timing, and persistence.]]></textarea>
+    </loadregion>
+  </page>
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Donkey Kong Jr." />
+    <loadregion name="SubTitle" regionid="play-title" regiontext="Game Play" />
+    <loadregion name="StandardPage" RegionID="play">
+      <textarea><![CDATA[Climb vines and chains to reach the keys that unlock Donkey Kong's cage.
+
+Move between the platforms while avoiding birds, sparks, and other hazards.
+
+Fruit can be used to defeat enemies when the opportunity appears.]]></textarea>
+    </loadregion>
+  </page>
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Donkey Kong Jr." />
+    <loadregion name="SubTitle" regionid="strategy-title" regiontext="Strategy for game play" />
+    <loadregion name="StandardPage" RegionID="strategy">
+      <textarea><![CDATA[Choose the safest climbing route rather than the shortest-looking one.
+
+Watch moving hazards before leaving a platform. A pause at the right moment can be safer than a fast climb.
+
+Collect the keys efficiently, then reach the cage before the remaining hazards close the route.]]></textarea>
+    </loadregion>
+  </page>
+</help>

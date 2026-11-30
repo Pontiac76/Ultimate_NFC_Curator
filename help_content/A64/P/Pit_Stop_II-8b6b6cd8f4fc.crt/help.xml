@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<help title="Pit Stop II" source="/A64/P/Pit_Stop_II-8b6b6cd8f4fc.crt">
+  <include file="../../../palette-c64-vice-ntsc.xml" />
+  <include file="../../../_global.xml" />
+
+  <extern>
+    <resource id="pitstop2-cover" href="https://www.c64-wiki.de/images/thumb/b/ba/Pitstopp_II_Cover_Disk.jpg/800px-Pitstopp_II_Cover_Disk.jpg" save="pitstop2-cover.jpg" />
+    <resource id="pitstop2-screen1" href="https://www.c64-wiki.de/images/thumb/9/90/Pitstop2-1.gif/300px-Pitstop2-1.gif" save="pitstop2-screen1.gif" />
+    <resource id="pitstop2-screen2" href="https://www.c64-wiki.de/images/thumb/6/64/Pitstop2-2.gif/300px-Pitstop2-2.gif" save="pitstop2-screen2.gif" />
+    <resource id="pitstop2-screen3" href="https://www.c64-wiki.de/images/thumb/4/46/Pitstop2-3.gif/300px-Pitstop2-3.gif" save="pitstop2-screen3.gif" />
+  </extern>
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Pit Stop II" />
+    <loadregion name="SubTitle" regionid="about-title" regiontext="About this game" />
+    <loadregion name="StandardPage" RegionID="about"><textarea><![CDATA[Pit Stop II is the sequel to Epyx's 1983 racing game Pit Stop, released in 1984.
+
+It introduces split-screen multiplayer — race against a friend or the computer in real time.
+
+Like the original, it features pioneering fuel consumption and individual tire wear mechanics. Each of the four tires degrades separately, shown by color: black → dark blue → light blue → green → red → blow out.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Pit Stop II" />
+    <loadregion name="SubTitle" regionid="screen-title" regiontext="On the track" />
+    <loadregion name="TwoScreenPage" LeftImageID="pitstop2-cover" RightImageID="pitstop2-screen1" />
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Pit Stop II" />
+    <loadregion name="SubTitle" regionid="control-title" regiontext="Controls" />
+    <loadregion name="StandardPage" RegionID="controls"><textarea><![CDATA[Racing:
+  Joystick left/right — steer
+  Joystick up — accelerate
+  Joystick up + fire — boost
+  Joystick down — brake
+
+In the pit garage:
+  Move cursor to a crew member with the joystick, press fire to take control
+  Press fire again to switch to another crew member
+  Move the cursor to the driver and press fire to leave the pit
+
+During a race, press RESTORE to restart.
+
+After a race, press fire to start the next one.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Pit Stop II" />
+    <loadregion name="SubTitle" regionid="modes-title" regiontext="Game modes" />
+    <loadregion name="StandardPage" RegionID="modes"><textarea><![CDATA[Pit Stop II is played in split-screen mode.
+
+Setup: choose 1 or 2 players, number of rounds, and difficulty.
+
+Single Race: pick one of six real-world tracks and race.
+
+Grand Circuit: race all six tracks in random order, each with multiple laps.
+
+Six tracks based on real circuits:
+  Hockenheim (Germany)
+  Sebring (USA)
+  Brands Hatch (England)
+  Watkins Glen (USA)
+  Rouen (France)
+  Vallelunga (Italy)
+
+When playing alone, the computer controls the opponent car.
+
+Race times of 8 other drivers are calculated and shown at the end.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Pit Stop II" />
+    <loadregion name="SubTitle" regionid="pit-title" regiontext="The pit crew" />
+    <loadregion name="StandardPage" RegionID="pit-crew"><textarea><![CDATA[The pit crew mechanic returns from the original. You control a mechanic who changes tires and refuels the car.
+
+Change tires by using a crew member to remove the worn tire, carry it to the stack, bring the new tire back, and mount it.
+
+Refuel using the crew member with the fuel hose on the rear of the car. Watch the fuel gauge — overfilling empties the tank completely.
+
+In longer circuits, pit strategy matters more than driving skill. Balance speed in the car with speed in the garage.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="15">
+    <loadregion name="C64Title" regionid="title" regiontext="Pit Stop II" />
+    <loadregion name="SubTitle" regionid="screens-title" regiontext="Screenshots" />
+    <loadregion name="TwoScreenPage" LeftImageID="pitstop2-screen2" RightImageID="pitstop2-screen3" />
+  </page>
+</help>

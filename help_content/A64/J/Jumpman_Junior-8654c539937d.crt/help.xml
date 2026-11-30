@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<help title="Jumpman Junior" source="/A64/J/Jumpman_Junior-8654c539937d.crt">
+  <include file="../../../palette-c64-vice-ntsc.xml" />
+  <include file="../../../_global.xml" />
+
+  <extern>
+    <resource id="jumpman-junior-title" href="https://www.c64-wiki.de/images/f/f2/Jumpman_Junior_Titel.png" save="jumpman-junior-title.png" />
+    <resource id="jumpman-junior-demo" href="https://www.c64-wiki.de/images/e/e6/Jumpman_Animation_Demo.GIF" save="jumpman-junior-demo.gif" />
+  </extern>
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Jumpman Junior" />
+    <loadregion name="SubTitle" regionid="about-title" regiontext="About this game" />
+    <loadregion name="StandardPage" RegionID="about"><textarea><![CDATA[Jumpman Junior is the sequel to Jumpman.
+
+Aliens have hidden bombs throughout Jupiter station, and Junior must collect them before the station is destroyed.
+
+The game keeps the original's platform action while presenting a shorter set of 12 designed levels.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Jumpman Junior" />
+    <loadregion name="SubTitle" regionid="screens-title" regiontext="Jupiter station" />
+    <loadregion name="TwoScreenPage" LeftImageID="jumpman-junior-title" RightImageID="jumpman-junior-demo" />
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Jumpman Junior" />
+    <loadregion name="SubTitle" regionid="play-title" regiontext="Collect the bombs" />
+    <loadregion name="StandardPage" RegionID="play"><textarea><![CDATA[Move through each level and collect every bomb.
+
+Level layouts contain traps, creatures, and changing routes. The level name often hints at what will happen as you play.
+
+Use jumps, ladders, ropes, and careful timing to reach the bombs without losing all your lives.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Jumpman Junior" />
+    <loadregion name="SubTitle" regionid="modes-title" regiontext="Speed and progression" />
+    <loadregion name="StandardPage" RegionID="modes"><textarea><![CDATA[Choose Junior's speed at the title screen before starting. Speed 1 is fastest and speed 8 is slowest; the speed cannot be changed during a level.
+
+Complete the first 12 levels to see the WELL DONE celebration. Afterward, the game continues with randomly selected levels from the original 12.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Jumpman Junior" />
+    <loadregion name="SubTitle" regionid="score-title" regiontext="Lives and scoring" />
+    <loadregion name="StandardPage" RegionID="score"><textarea><![CDATA[Junior begins with four lives.
+
+Each collected bomb is worth 100 points. Completing a level also awards a time bonus and a bonus for lives remaining.
+
+An extra life is awarded at each 7,500 points. Green ropes carry Junior upward; blue ropes carry him downward, and jumping can reach either type.]]></textarea></loadregion>
+  </page>
+</help>

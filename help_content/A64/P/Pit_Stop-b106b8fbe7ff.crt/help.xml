@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<help title="Pit Stop" source="/A64/P/Pit_Stop-b106b8fbe7ff.crt">
+  <include file="../../../palette-c64-vice-ntsc.xml" />
+  <include file="../../../_global.xml" />
+
+  <extern>
+    <resource id="pitstop-cover" href="https://www.c64-wiki.de/images/4/4a/Pitstop_Cover.jpg" save="pitstop-cover.jpg" />
+    <resource id="pitstop-screen1" href="https://www.c64-wiki.de/images/4/4d/Pitstop14.png" save="pitstop-screen1.png" />
+    <resource id="pitstop-screen2" href="https://www.c64-wiki.de/images/thumb/d/d1/Pitstop11.png/300px-Pitstop11.png" save="pitstop-screen2.png" />
+    <resource id="pitstop-motogp" href="https://www.c64-wiki.de/images/c/cc/Pitstop_Strecke_Monaco.gif" save="pitstop-monaco.gif" />
+  </extern>
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Pit Stop" />
+    <loadregion name="SubTitle" regionid="about-title" regiontext="About this game" />
+    <loadregion name="StandardPage" RegionID="about"><textarea><![CDATA[Pit Stop is a racing game by Epyx from 1983, designed and programmed by Jamie Faye Fenton.
+
+What makes Pit Stop special is its attention to detail: your car has fuel consumption and four individually tracked tires.
+
+Each tire wears down separately, shown by a color change: dark blue → light blue → green → red. A red tire blows out after a few more bumps.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Pit Stop" />
+    <loadregion name="SubTitle" regionid="screen-title" regiontext="On the track" />
+    <loadregion name="TwoScreenPage" LeftImageID="pitstop-cover" RightImageID="pitstop-screen1" />
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Pit Stop" />
+    <loadregion name="SubTitle" regionid="pit-title" regiontext="The pit crew" />
+    <loadregion name="StandardPage" RegionID="pit-crew"><textarea><![CDATA[The heart of the game is the pit crew. You control a mechanic who manually changes tires and refuels the car.
+
+In the garage: use the joystick to move the cursor to a crew member, then press the fire button to take control.
+
+To change a tire: use the crew member to remove the worn tire, carry it to the tire stack, bring the new tire back, and mount it.
+
+To refuel: use the crew member with the fuel hose on the rear of the car. Watch the fuel gauge — overfilling empties the tank completely.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Pit Stop" />
+    <loadregion name="SubTitle" regionid="modes-title" regiontext="Game modes" />
+    <loadregion name="StandardPage" RegionID="modes"><textarea><![CDATA[Setup: choose 1-4 players, 3/6/9 rounds, and difficulty (Rookie, Semi-Pro, or Pro).
+
+Single Race: pick one of six tracks and race.
+
+Mini-Circuit: three random tracks in sequence.
+
+Grand-Circuit: race all six tracks in random order.
+
+Tracks include Monaco, Le-Mans, Kyalami, and others. Each track is flat with red-and-white curbs and green grass.
+
+Dummy opponents race alongside you. The race order is fixed — you race against the clock, not directly against other cars.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Pit Stop" />
+    <loadregion name="SubTitle" regionid="strategy-title" regiontext="Strategy tips" />
+    <loadregion name="StandardPage" RegionID="strategy"><textarea><![CDATA[Pit stops can be won or lost here. Plan your tire changes carefully — a blown tire means an explosive stop.
+
+Change tires early, before they turn red. Red tires blow out after just a few more bumps.
+
+Don't overfill the tank. Stop before the gauge is full, or you'll start the next lap with an empty tank.
+
+In longer circuits, pit strategy matters more than driving skill. Balance speed in the car with speed in the garage.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="15">
+    <loadregion name="C64Title" regionid="title" regiontext="Pit Stop" />
+    <loadregion name="SubTitle" regionid="screens-title" regiontext="Screenshots" />
+    <loadregion name="TwoScreenPage" LeftImageID="pitstop-screen2" RightImageID="pitstop-motogp" />
+  </page>
+</help>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<help title="The Complete Computer Fireworks Celebration Kit" source="/A64/F/Fireworks-202151.d64">
+  <!-- Activision, 1985. A creative fireworks construction set rather than a score-based game. -->
+  <include file="../../../palette-c64-vice-ntsc.xml" />
+  <include file="../../../_global.xml" />
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Fireworks Celebration Kit" />
+    <loadregion name="SubTitle" regionid="about-title" regiontext="About this program" />
+    <loadregion name="StandardPage" RegionID="about"><textarea><![CDATA[The Complete Computer Fireworks Celebration Kit is a creative construction set from Activision, released in 1985.
+
+Design your own fireworks display, then watch it play back as a celebration show.
+
+There is no score to chase or enemy to defeat. The fun comes from creating a display and seeing how it looks in motion.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Fireworks Celebration Kit" />
+    <loadregion name="SubTitle" regionid="design-title" regiontext="Designing a Show" />
+    <loadregion name="StandardPage" RegionID="design"><textarea><![CDATA[Use the design screen to plan the fireworks that will appear in your show.
+
+Experiment with the available effects, timing, and positions. Try different arrangements until the display looks the way you want.
+
+The program is intended to reward creativity and experimentation rather than a single correct solution.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Fireworks Celebration Kit" />
+    <loadregion name="SubTitle" regionid="show-title" regiontext="Watching the Show" />
+    <loadregion name="StandardPage" RegionID="show"><textarea><![CDATA[The show screen plays back the fireworks display you designed.
+
+Watch the complete sequence, then return to the design screen to make changes and try again.
+
+A good display is whatever combination of color, timing, and movement you enjoy.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Fireworks Celebration Kit" />
+    <loadregion name="SubTitle" regionid="controls-title" regiontext="Changing Screens" />
+    <loadregion name="StandardPage" RegionID="controls"><textarea><![CDATA[The joystick button or the keyboard CTRL key switches from the show screen to the design screen.
+
+Design a display, switch back to the show, and watch the result. Continue experimenting until you have created a celebration you like.]]></textarea></loadregion>
+  </page>
+</help>

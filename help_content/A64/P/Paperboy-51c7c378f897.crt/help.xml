@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<help title="Paperboy" source="/A64/P/Paperboy-51c7c378f897.crt">
+  <include file="../../../palette-c64-vice-ntsc.xml" />
+  <include file="../../../_global.xml" />
+
+  <extern>
+    <resource id="paperboy-title" href="https://www.c64-wiki.de/images/thumb/7/7c/Paperboy_title.gif/300px-Paperboy_title.gif" save="paperboy-title.gif" />
+    <resource id="paperboy-level1" href="https://www.c64-wiki.de/images/b/b4/Paperboy_level1.gif" save="paperboy-level1.gif" />
+    <resource id="paperboy-bmx" href="https://www.c64-wiki.de/images/0/0f/Paperboy_bmx.GIF" save="paperboy-bmx.gif" />
+    <resource id="paperboy-perfect" href="https://www.c64-wiki.de/images/5/51/Paperboy_perfect.gif" save="paperboy-perfect.gif" />
+  </extern>
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Paperboy" />
+    <loadregion name="SubTitle" regionid="about-title" regiontext="About this game" />
+    <loadregion name="StandardPage" RegionID="about"><textarea><![CDATA[Paperboy is an isometric arcade game where you deliver newspapers on a BMX bicycle through suburban streets.
+
+Originally released as an Atari arcade game in 1985, the C64 version was developed by Elite in 1986.
+
+Your mission: deliver The Sun newspaper to subscribers and collect bonus points by throwing papers at non-subscribers' windows and lawns.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Paperboy" />
+    <loadregion name="SubTitle" regionid="screens-title" regiontext="The daily route" />
+    <loadregion name="TwoScreenPage" LeftImageID="paperboy-title" RightImageID="paperboy-level1" />
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Paperboy" />
+    <loadregion name="SubTitle" regionid="deliver-title" regiontext="Deliver and survive" />
+    <loadregion name="StandardPage" RegionID="deliver"><textarea><![CDATA[The game has seven levels, one for each day of the week.
+
+Yellow-marked houses are your customers. Deliver papers to them by throwing them across the street.
+
+Throwing papers at non-subscribers' windows or lawns earns bonus points. Aim carefully.
+
+Watch for obstacles: dogs, rolling tires, lawnmowers, skateboarders, and more. Curbs and manhole covers are also dangerous.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Paperboy" />
+    <loadregion name="SubTitle" regionid="bonus-title" regiontext="Bonus and scoring" />
+    <loadregion name="StandardPage" RegionID="bonus"><textarea><![CDATA[You start with two reserve lives and eight newspapers.
+
+Paper supply boxes on the sidewalk refill your stack to eight. Collect them when needed.
+
+At the end of each level, a BMX obstacle course bonus awaits. Complete it within the time limit for extra points.
+
+Perfect delivery (all customers received) earns a Re-Subscriber bonus. Failing to deliver to any customer means being fired.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="15">
+    <loadregion name="C64Title" regionid="title" regiontext="Paperboy" />
+    <loadregion name="SubTitle" regionid="screens-title" regiontext="Screenshots" />
+    <loadregion name="TwoScreenPage" LeftImageID="paperboy-bmx" RightImageID="paperboy-perfect" />
+  </page>
+</help>

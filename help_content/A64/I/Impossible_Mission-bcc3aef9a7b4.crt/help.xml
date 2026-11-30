@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<help title="Impossible Mission" source="/A64/I/Impossible_Mission-bcc3aef9a7b4.crt">
+  <include file="../../../palette-c64-vice-ntsc.xml" />
+  <include file="../../../_global.xml" />
+
+  <extern>
+    <resource id="impossible-screen-01" href="https://www.c64-wiki.de/images/d/d0/Impossible_Mission_-_1_piece_solved.png" save="impossible-screen-01.png" />
+    <resource id="impossible-screen-02" href="https://www.c64-wiki.de/images/a/a9/Impossible_Mission_Puzzle_Solution.png" save="impossible-screen-02.png" />
+    <resource id="impossible-screen-03" href="https://www.c64-wiki.de/images/1/15/Impossible_mission_game2.gif" save="impossible-screen-03.gif" />
+  </extern>
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Impossible Mission" />
+    <loadregion name="SubTitle" regionid="about-title" regiontext="About this game" />
+    <loadregion name="StandardPage" RegionID="about"><textarea><![CDATA[Impossible Mission is a timed exploration and puzzle game.
+
+You are Special Agent 4125, infiltrating Professor Elvin Atombender's underground fortress while a missile countdown is running.
+
+Search the complex, outwit the robots, solve the password puzzles, and reach the control room before time runs out.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Impossible Mission" />
+    <loadregion name="SubTitle" regionid="objective-title" regiontext="Your mission" />
+    <loadregion name="StandardPage" RegionID="objective"><textarea><![CDATA[Explore every room, lift, and tunnel you can reach.
+
+Examine objects to find pieces of the hidden password. There are nine puzzles, each made from four pieces.
+
+Use the pocket computer to track explored areas and work with the puzzle pieces. When the password is complete, find the control room and open its door.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Impossible Mission" />
+    <loadregion name="SubTitle" regionid="explore-title" regiontext="Explore carefully" />
+    <loadregion name="StandardPage" RegionID="explore"><textarea><![CDATA[Search methodically. Objects that look ordinary may contain an important puzzle piece.
+
+The pocket computer helps show which rooms and tunnels you have visited and provides tools for arranging the pieces.
+
+Keep moving when necessary, but do not waste time wandering. The countdown is part of the challenge.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Impossible Mission" />
+    <loadregion name="SubTitle" regionid="robots-title" regiontext="The robots" />
+    <loadregion name="StandardPage" RegionID="robots"><textarea><![CDATA[The fortress is guarded by dangerous robots.
+
+Watch their movement and choose your route carefully. A clear path can become unsafe when a robot patrols into it.
+
+Survival is more important than speed in a dangerous room, but remember that every delay uses part of the remaining countdown.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Solve the password" />
+    <loadregion name="SubTitle" regionid="password-title" regiontext="Assemble the solution" />
+    <loadregion name="StandardPage" RegionID="password"><textarea><![CDATA[Each completed four-piece puzzle reveals one letter of the final password.
+
+Use the pocket computer to assemble the pieces correctly. Do not assume that a promising fragment is complete until the matching pieces have been found.
+
+Once the password is assembled, stand at the control-room door in one of the blue rooms and move forward to open it.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Impossible Mission" />
+    <loadregion name="SubTitle" regionid="screens-title" regiontext="Inside the fortress" />
+    <loadregion name="TwoScreenPage" LeftImageID="impossible-screen-01" RightImageID="impossible-screen-03" />
+  </page>
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Impossible Mission" />
+    <loadregion name="SubTitle" regionid="puzzle-screen-title" regiontext="The pocket computer" />
+    <loadregion name="OneScreenPage" ImageID="impossible-screen-02" />
+  </page>
+
+</help>

@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<help title="Attack of the PetSCII Robots" source="/C128/Games/128-Robots.d81">
+  <include file="../../../palette-c64-vice-ntsc.xml" />
+  <include file="../../../_global.xml" />
+
+  <!-- Gameplay guidance based on the Attack of the PetSCII Robots tutorial. -->
+  <qr id="128-robots-tutorial" data="https://www.youtube.com/watch?v=1YZ6bpS2gJc" />
+
+  <extern>
+    <resource id="128-robots-box-front" href="https://i0.wp.com/www.the8bitguy.com/wp-content/uploads/2021/11/128-robots-box-front.png" save="128-robots-box-front.png" />
+    <resource id="youtube-logo" href="https://www.gstatic.com/marketing-cms/52/7d/637fef5a4788a97747e6feabc4aa/youtube-logo.zip" in_zip="YouTube_Logo/Digital/01 Full Color/yt_logo_fullcolor_white_digital.png" save="youtube_logo.png" />
+  </extern>
+
+  <regionset name="QRPage">
+    <region>
+      <image type="png" id="{ImageID}" x="0" y="50" w="300" h="120" scale="fit" />
+      <qr id="{QRID}" x="0" y="140" w="0" h="-80" hpos="center" scale="fit" />
+    </region>
+    <region x="0" y="400" w="0" h="0" hpos="center" vpos="center">
+      <text font_size="24" fg="#ffffff">{QRCaption}</text>
+    </region>
+  </regionset>
+
+  <regionset name="YTQR">
+    <loadregion name="QRPage" QRID="128-robots-tutorial" ImageID="youtube-logo" QRCaption="{QRCaption}" />
+  </regionset>
+
+  <!-- Startup page: box artwork shown for ten seconds. -->
+  <page seconds="10">
+    <loadregion name="C128Title" regionid="startup-title" regiontext="Attack of the PetSCII Robots" />
+    <region id="startup-image" x="513" y="72" w="-16" h="-16">
+      <photo id="128-robots-box-front" x="0" y="0" w="0" h="0" scale="fit" hpos="right" />
+    </region>
+    <region id="writtenby" x="16" y="70" w="-280" h="-16">
+      <textarea><![CDATA[ 
+Original Concept: 
+  David Murray / The 8-Bit Guy
+C64 Release:
+  February 2021
+
+C128 Author:
+  Scott Robison 
+C128 Release:
+  December 2021]]></textarea>
+    </region>
+
+  </page>
+
+  <!-- Page 1: dedicated YouTube tutorial QR page. -->
+  <page seconds="15">
+    <loadregion name="C128Title" regionid="startup-title" regiontext="Attack of the PetSCII Robots" />
+    <loadregion name="QRPage" QRID="128-robots-tutorial" ImageID="youtube-logo" QRCaption="Scan to watch a tutorial on YouTube." />
+  </page>
+
+  <!-- Page 2: what the player is about to experience. -->
+  <page seconds="10">
+    <loadregion name="C128Title" regionid="startup-title" regiontext="Attack of the PetSCII Robots" />
+    <loadregion name="SubTitle" regionid="about" regiontext="About this game" />
+    <loadregion name="StandardPage" RegionID="about">
+      <textarea><![CDATA[Attack of the PetSCII Robots is a top-down sci-fi adventure for the Commodore 128, with versions available for several classic platforms.
+
+Explore strange facilities, search for useful equipment, and outsmart the robots.
+
+This is a single player strategy game presented in a two-dimensional world. It is not an arcade shooter: the safest solution is usually to think first, use the environment, and avoid fighting fair.]]></textarea>
+    </loadregion>
+  </page>
+
+  <!-- Page 3: immediate advice for beginning the first map. -->
+  <page seconds="10">
+    <loadregion name="C128Title" regionid="startup-title" regiontext="Attack of the PetSCII Robots" />
+    <loadregion name="SubTitle" regionid="about" regiontext="Getting Started - Game Play" />
+    <loadregion name="StandardPage" RegionID="about">
+      <textarea><![CDATA[Search your lander first. The opening area contains useful equipment, including a pistol and ammunition.
+
+Search desks, crates, and other objects. Look for key cards, medkits, bombs, ammunition, and special equipment.
+
+Doors may be unlocked with key cards. Explore carefully rather than walking straight toward the first robot you see.]]></textarea>
+    </loadregion>
+  </page>
+
+  <!-- Page 4: the central lesson of the game. -->
+  <page seconds="10">
+    <loadregion name="C128Title" regionid="startup-title" regiontext="Attack of the PetSCII Robots" />
+    <loadregion name="SubTitle" regionid="about" regiontext="Getting Started - Strategy" />
+    <loadregion name="StandardPage" RegionID="about">
+      <textarea><![CDATA[Do not simply shoot every robot. A robot that can reach you may cost a large amount of health.
+
+Use chairs, crates, fences, windows, doors, and other objects as cover. Many robots cannot shoot through obstacles.
+
+Robots can often be lured into traps or made to attack explosive objects. There are usually several solutions to a problem.]]></textarea>
+    </loadregion>
+  </page>
+
+  <!-- Page 5: equipment and hazards. -->
+  <page seconds="10">
+    <loadregion name="C128Title" regionid="startup-title" regiontext="Attack of the PetSCII Robots" />
+    <loadregion name="SubTitle" regionid="about" regiontext="Equipment and Hazards" />
+    <loadregion name="StandardPage" RegionID="about">
+      <textarea><![CDATA[Magnets can disable robots. One magnet wears off after about 20 seconds; two magnets can keep a robot disabled.
+
+Time bombs can destroy robots and obstacles. A roller bot takes two explosions. You can place up to four bombs at once.
+
+The EMP temporarily freezes nearby robots. It can also drop hoverbots into electrified water.
+
+The plasma gun is powerful, but ammunition is limited. Save special equipment for dangerous robots.]]></textarea>
+    </loadregion>
+  </page>
+
+  <!-- Page 6: exploration reminders. -->
+  <page seconds="10">
+    <loadregion name="C128Title" regionid="startup-title" regiontext="Attack of the PetSCII Robots" />
+    <loadregion name="SubTitle" regionid="about" regiontext="Tips and Objectives" />
+    <loadregion name="StandardPage" RegionID="about">
+      <textarea><![CDATA[- Explore and experiment.
+
+- Search thoroughly, but watch your health. Yellow dots on the map may point to things worth investigating.
+
+- Be careful with wooden bridges: explosions can destroy them. 
+
+- Rafts and elevators can open new routes.
+
+- The goal is to solve each map and activate the transporter. 
+
+- Every problem may have more than one answer.]]></textarea>
+    </loadregion>
+  </page>
+
+</help>

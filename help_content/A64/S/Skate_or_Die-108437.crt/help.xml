@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<help title="Skate or Die!" source="/A64/S/Skate_or_Die-108437.crt">
+  <include file="../../../palette-c64-vice-ntsc.xml" />
+  <include file="../../../_global.xml" />
+
+  <extern>
+    <resource id="skate-title" save="skate-or-die-skate_or_die_title.gif" />
+    <resource id="skate-freestyle" save="skate-or-die-skate_or_die_freestyle.gif" />
+    <resource id="skate-highjump" save="skate-or-die-skate_or_die_jump.gif" />
+    <resource id="skate-race" save="skate-or-die-skate_or_die_hill.gif" />
+    <resource id="skate-jam" save="skate-or-die-skate_or_die_jam.gif" />
+    <resource id="skate-joust" save="skate-or-die-skate_or_die_joust.gif" />
+  </extern>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Skate or Die!" />
+    <loadregion name="SubTitle" regionid="about-title" regiontext="Choose your event" />
+    <loadregion name="StandardPage" RegionID="about"><textarea><![CDATA[Electronic Arts' 1987 skateboarding game offers five very different events. Compete against computer skaters or challenge friends.
+
+At the skate shop, choose Go Compete or Go Practice. Sign in to add players, enter names, pick board colors, or check high scores. Then ride out and steer to the event you want.
+
+And turn up the volume: the title screen features a seriously memorable Rob Hubbard track, with lively music and sound throughout the events.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Skate or Die!" />
+    <loadregion name="SubTitle" regionid="events1-title" regiontext="Freestyle and High Jump" />
+    <loadregion name="TwoScreenPage" LeftImageID="skate-freestyle" RightImageID="skate-highjump" />
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Skate or Die!" />
+    <loadregion name="SubTitle" regionid="events2-title" regiontext="Race and Jam" />
+    <loadregion name="TwoScreenPage" LeftImageID="skate-race" RightImageID="skate-jam" />
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Skate or Die!" />
+    <loadregion name="SubTitle" regionid="joust-title" regiontext="Pool Joust" />
+    <loadregion name="OneScreenPage" ImageID="skate-joust" />
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Skate or Die!" />
+    <loadregion name="SubTitle" regionid="controls-title" regiontext="Downhill controls" />
+    <loadregion name="StandardPage" RegionID="controls"><textarea><![CDATA[For Race and Jam, choose Regular or Goofy Foot.
+
+Regular: left/right steer normally; down accelerates and up brakes.
+Goofy: left/right are reversed; up accelerates and down brakes.
+
+With fire held, down ducks and up jumps in either setting. Use Go Practice to learn each event at your own pace.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Skate or Die!" />
+    <loadregion name="SubTitle" regionid="title-screen-title" regiontext="The title screen" />
+    <loadregion name="OneScreenPage" ImageID="skate-title" />
+  </page>
+</help>

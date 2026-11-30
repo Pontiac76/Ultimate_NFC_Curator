@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<help title="Spy Hunter" source="/prg/s/spyhunter.prg">
+  <include file="../../../palette-c64-vice-ntsc.xml" />
+  <include file="../../../_global.xml" />
+
+  <extern>
+    <resource id="spy-hunter-title" save="300px-Spy_Hunter_Titelbild.png" />
+    <resource id="spy-hunter-road" save="SpyHunter_Animation1.gif" />
+    <resource id="spy-hunter-water" save="SpyHunter_Animation2.gif" />
+  </extern>
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Spy Hunter" />
+    <loadregion name="SubTitle" regionid="art-title" regiontext="The title screen" />
+    <loadregion name="OneScreenPage" ImageID="spy-hunter-title" />
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Spy Hunter" />
+    <loadregion name="SubTitle" regionid="about-title" regiontext="Your mission" />
+    <loadregion name="StandardPage" RegionID="about"><textarea><![CDATA[Take the wheel of a high-speed agent car and fight your way along the road. Enemy vehicles will try to stop you on land and water. Avoid hazards, use your weapons, and survive as long as you can.
+
+This C64 version is based on the 1983 arcade game by Bally Midway. The road, terrain, and threats change as your mission continues.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Spy Hunter" />
+    <loadregion name="SubTitle" regionid="controls-title" regiontext="Steer and fire" />
+    <loadregion name="StandardPage" RegionID="controls"><textarea><![CDATA[Joystick: Port 1 steers your car. Press its fire button to use the front weapon. A second joystick in Port 2 fires the rear weapon.
+
+Keyboard: I accelerates; K slows down; J and L steer left and right. A fires the front weapon; Z fires the rear weapon.
+
+At the menu, choose keyboard (K) or joystick (J), then Novice (N) or Expert (E). F7 pauses; F1 restarts; F3 resets.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Spy Hunter" />
+    <loadregion name="SubTitle" regionid="weapons-title" regiontext="Weapons and upgrades" />
+    <loadregion name="StandardPage" RegionID="weapons"><textarea><![CDATA[Your car starts with a machine gun that attacks enemies ahead. When a transporter appears beside the road, let it pass, then drive into its rear to dock and receive a new weapon.
+
+Use Port 1 fire (or A) for the front weapon, such as the machine gun or missiles. Use Port 2 fire (or Z) for rear weapons such as smoke or oil. You can also ram some opponents off the road. Available weapons appear at the lower right.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Spy Hunter" />
+    <loadregion name="SubTitle" regionid="hazards-title" regiontext="Watch the road" />
+    <loadregion name="StandardPage" RegionID="hazards"><textarea><![CDATA[Enemy agents attack in different ways. The bulletproof Road Lord must be rammed off the road. The Switch Blade saws cars; the Enforcer fires a shotgun; the Copter drops bombs. The Barrel Dumper drops barrels, and Doctor Torpedo fires at you on the water.
+
+Leaving the road or hitting an obstacle costs you an agent car. Use rear weapons to protect yourself from pursuers, and save missiles for the Copter.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Spy Hunter" />
+    <loadregion name="SubTitle" regionid="terrain-title" regiontext="Land, water, and score" />
+    <loadregion name="StandardPage" RegionID="terrain"><textarea><![CDATA[The road surface and colors change. Later you reach a river: drive into a boathouse to convert your car automatically into an amphibious vehicle. Bridges and icy roads also lie ahead.
+
+Driving earns points—more on land than on water. Destroying enemy agents earns points, too, and entering a boathouse is worth 1,500 points. Keep moving, avoid collisions, and try to beat the high score.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Spy Hunter" />
+    <loadregion name="SubTitle" regionid="screens-title" regiontext="On the road" />
+    <loadregion name="TwoScreenPage" LeftImageID="spy-hunter-road" RightImageID="spy-hunter-water" />
+  </page>
+</help>

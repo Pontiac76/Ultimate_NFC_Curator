@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<help title="Jumpman" source="/A64/J/Jumpman-250899.d64">
+  <include file="../../../palette-c64-vice-ntsc.xml" />
+  <include file="../../../_global.xml" />
+
+  <extern>
+    <resource id="jumpman-title" href="https://www.c64-wiki.de/images/e/e6/Jumpman_Animation_Titel.GIF" save="jumpman-title.gif" />
+    <resource id="jumpman-demo" href="https://www.c64-wiki.de/images/e/e6/Jumpman_Animation_Demo.GIF" save="jumpman-demo.gif" />
+  </extern>
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Jumpman" />
+    <loadregion name="SubTitle" regionid="about-title" regiontext="About this game" />
+    <loadregion name="StandardPage" RegionID="about"><textarea><![CDATA[Jumpman is a 30-level platform game set in Jupiter's headquarters.
+
+Aliens have hidden bombs throughout the complex, and Jumpman must collect them before the headquarters is destroyed.
+
+Every level is a puzzle of movement, timing, hazards, and changing platforms.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Jumpman" />
+    <loadregion name="SubTitle" regionid="screens-title" regiontext="Inside Jupiter's headquarters" />
+    <loadregion name="TwoScreenPage" LeftImageID="jumpman-title" RightImageID="jumpman-demo" />
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Jumpman" />
+    <loadregion name="SubTitle" regionid="modes-title" regiontext="Game modes" />
+    <loadregion name="StandardPage" RegionID="modes"><textarea><![CDATA[Choose from five ways to play:
+
+Beginner — levels 1–8
+Advanced — levels 9–18
+Professional — levels 19–30
+All Levels — the complete set
+Random Levels — a changing selection of challenges
+
+The first three groups provide a gradual route through the game.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Jumpman" />
+    <loadregion name="SubTitle" regionid="play-title" regiontext="Collect the bombs" />
+    <loadregion name="StandardPage" RegionID="play"><textarea><![CDATA[Move through each level and collect every bomb.
+
+A bomb may trigger a change in the level: ropes, ladders, or platforms can disappear, fall, or appear only after the bomb is collected.
+
+The level name often hints at the trick you are about to encounter. Watch what changes and plan the route before rushing ahead.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Jumpman" />
+    <loadregion name="SubTitle" regionid="movement-title" regiontext="Movement and hazards" />
+    <loadregion name="StandardPage" RegionID="movement"><textarea><![CDATA[Jumpman can run, jump, climb, and use ropes.
+
+Green ropes carry him upward. Blue ropes carry him downward. Jumping can also be used to reach a rope.
+
+Bats, birds, aliens, robots, and projectiles can block the route. The selected speed also affects the movement of the creatures, so choose a pace that lets you control the level.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Jumpman" />
+    <loadregion name="SubTitle" regionid="score-title" regiontext="Lives and scoring" />
+    <loadregion name="StandardPage" RegionID="score"><textarea><![CDATA[Jumpman begins with seven lives.
+
+An extra life is awarded at each 10,000 points.
+
+Most bombs are worth 100 points. Bombs in Grand Puzzle are worth 500 points, and some levels also award points for defeating creatures.
+
+Exact keyboard mappings are version-dependent; use the on-screen prompts or test the controls when the game begins.]]></textarea></loadregion>
+  </page>
+</help>

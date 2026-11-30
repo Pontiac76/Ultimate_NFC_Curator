@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<help title="Qix" source="/A64/Q/Qix-72711bb19253.crt">
+  <include file="../../../palette-c64-vice-ntsc.xml" />
+  <include file="../../../_global.xml" />
+
+  <extern>
+    <resource id="qix-screenshot1" save="qix_(taito)_01.png" />
+    <resource id="qix-screenshot2" save="qix_(taito)_03.png" />
+  </extern>
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Qix" />
+    <loadregion name="SubTitle" regionid="screens-title" regiontext="Screenshots" />
+    <loadregion name="TwoScreenPage" LeftImageID="qix-screenshot1" RightImageID="qix-screenshot2" />
+  </page>
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Qix" />
+    <loadregion name="SubTitle" regionid="about-title" regiontext="About this game" />
+    <loadregion name="StandardPage" RegionID="about"><textarea><![CDATA[Qix is a puzzle game originally developed by Taito in 1981 for arcades.
+
+The Commodore 64 version was released in 1983, with a later re-release in 1989.
+
+Qix plays like Taito's Sticks — a game in which you capture areas of the screen while avoiding lines and bombs that pursue you along the walls.
+
+The game was a commercial hit in arcades, praised for its unique premise and gameplay mechanics that were unlike anything else at the time.
+]]></textarea></loadregion>
+  </page>
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Qix" />
+    <loadregion name="SubTitle" regionid="control-title" regiontext="Controls" />
+    <loadregion name="StandardPage" RegionID="controls"><textarea><![CDATA[Joystick:
+  Move your character around the screen
+
+Fire button:
+  Start the game / select options
+
+RESTORE key:
+  Restart the game during play]]></textarea></loadregion>
+  </page>
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Qix" />
+    <loadregion name="SubTitle" regionid="gameplay-title" regiontext="How to play" />
+    <loadregion name="StandardPage" RegionID="gameplay"><textarea><![CDATA[Your goal is to capture zones of the screen by moving through them.
+
+Each level requires you to capture a certain percentage of the screen to advance.
+
+Watch out for lines and bombs that pursue you along the walls — they'll end your game on contact.
+
+The game gets progressively harder as you advance, with more enemies and faster movement.
+
+It's a simple arcade game that's easy to pick up but challenging to master.]]></textarea></loadregion>
+  </page>
+
+</help>

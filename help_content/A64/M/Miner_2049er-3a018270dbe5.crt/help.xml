@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<help title="Miner 2049er" source="/A64/M/Miner_2049er-3a018270dbe5.crt">
+  <include file="../../../palette-c64-vice-ntsc.xml" />
+  <include file="../../../_global.xml" />
+
+  <extern>
+    <resource id="miner-2049er-screen-01" href="https://www.c64-wiki.de/images/8/89/Miner_Animation1.gif" save="miner-2049er-screen-01.gif" />
+    <resource id="miner-2049er-screen-02" href="https://www.c64-wiki.de/images/9/9f/Miner_Animation2.gif" save="miner-2049er-screen-02.gif" />
+  </extern>
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Miner 2049er" />
+    <loadregion name="SubTitle" regionid="about-title" regiontext="About this game" />
+    <loadregion name="StandardPage" RegionID="about"><textarea><![CDATA[Miner 2049er follows Bounty Bob, a Mountie pursuing the villain Yukon Yohan through an abandoned nuclear mine.
+
+Explore ten dangerous mine screens, cover every section, and survive the mutants and machinery guarding the tunnels.
+
+Each level adds a new platforming or maze-like challenge.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Miner 2049er" />
+    <loadregion name="SubTitle" regionid="screens-title" regiontext="Inside the mine" />
+    <loadregion name="TwoScreenPage" LeftImageID="miner-2049er-screen-01" RightImageID="miner-2049er-screen-02" />
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Miner 2049er" />
+    <loadregion name="SubTitle" regionid="movement-title" regiontext="Movement and hazards" />
+    <loadregion name="StandardPage" RegionID="movement"><textarea><![CDATA[Use the joystick to move Bounty Bob. Press fire to jump in the direction he is moving.
+
+Stand in front of a ladder and push up or down to climb it. Walk onto the beginning of a slide and gravity takes over.
+
+Do not walk beyond the end of a platform. Bob survives only short falls, and the mutants are deadly.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Miner 2049er" />
+    <loadregion name="SubTitle" regionid="levels-title" regiontext="Cover every level" />
+    <loadregion name="StandardPage" RegionID="levels"><textarea><![CDATA[Each mine screen must be searched section by section.
+
+Walk across the mine structures to cover them. Once the final section has been covered, the game advances to the next level.
+
+Look for the item or machine that solves the current screen's special problem. Mutants can sometimes be neutralized briefly, giving Bob a safe chance to pass.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Miner 2049er" />
+    <loadregion name="SubTitle" regionid="machines-title" regiontext="Special machinery" />
+    <loadregion name="StandardPage" RegionID="machines"><textarea><![CDATA[Transmitters appear in levels 3 and 7. Stand completely inside one and press fire when it is ready.
+
+The lift is important in level 8. Jump onto it, press fire to activate it, steer it with the joystick, then press fire again to leave lift control.
+
+Level 10 uses a cannon. Collect the required TNT, climb the ladder, fall into the cannon, and press fire to launch Bounty Bob to the higher level.]]></textarea></loadregion>
+  </page>
+</help>

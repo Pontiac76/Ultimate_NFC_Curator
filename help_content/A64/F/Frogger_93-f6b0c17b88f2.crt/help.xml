@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<help title="Frogger '93" source="/A64/F/Frogger_93-f6b0c17b88f2.crt">
+  <include file="../../../palette-c64-vice-ntsc.xml" />
+  <include file="../../../_global.xml" />
+
+  <!-- A 1993 Commodore 64 Frogger remake published by CP Verlag. -->
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Frogger '93" />
+    <loadregion name="SubTitle" regionid="about-title" regiontext="About this game" />
+    <loadregion name="StandardPage" RegionID="about">
+      <textarea><![CDATA[Frogger '93 is a 1993 Commodore 64 remake published by CP Verlag.
+
+It keeps the central Frogger idea while presenting its own interpretation of the classic challenge.
+
+Guide the frog through dangerous crossings, reach safe destinations, and continue through the stages.]]></textarea>
+    </loadregion>
+  </page>
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Frogger '93" />
+    <loadregion name="SubTitle" regionid="play-title" regiontext="Game Play" />
+    <loadregion name="StandardPage" RegionID="play">
+      <textarea><![CDATA[Move the frog through traffic and across the water without being hit or falling into danger.
+
+Use moving platforms or floating objects to make progress across the river.
+
+Reach the safe destination, then continue with the next crossing.]]></textarea>
+    </loadregion>
+  </page>
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Frogger '93" />
+    <loadregion name="SubTitle" regionid="strategy-title" regiontext="Strategy for game play" />
+    <loadregion name="StandardPage" RegionID="strategy">
+      <textarea><![CDATA[Watch the movement of traffic and river objects before committing to a move.
+
+Advance carefully and use the movement of floating objects to carry the frog toward safety.
+
+This remake is not identical to the original Frogger, so learn the timing and layout of each stage as you play.]]></textarea>
+    </loadregion>
+  </page>
+</help>

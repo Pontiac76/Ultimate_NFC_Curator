@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<help title="Galaga" source="/A64/G/Galaga-529174dc7178.crt">
+  <include file="../../../palette-c64-vice-ntsc.xml" />
+  <include file="../../../_global.xml" />
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Galaga" />
+    <loadregion name="SubTitle" regionid="about-title" regiontext="About this game" />
+    <loadregion name="StandardPage" RegionID="about"><textarea><![CDATA[Galaga is a classic arcade-style space shooter.
+
+Control a fighter at the bottom of the screen and defend yourself against waves of alien formations.
+
+Destroy the attackers, avoid their dives and projectiles, and survive as the stages become more demanding.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Galaga" />
+    <loadregion name="SubTitle" regionid="play-title" regiontext="Game Play" />
+    <loadregion name="StandardPage" RegionID="play"><textarea><![CDATA[Move the fighter horizontally and fire upward at the alien formation.
+
+Enemies may leave formation to dive toward you. Destroy them before they return or attack from an unexpected angle.
+
+Clear the wave to continue, while watching for bonus opportunities and more aggressive formations.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Galaga" />
+    <loadregion name="SubTitle" regionid="strategy-title" regiontext="Strategy for game play" />
+    <loadregion name="StandardPage" RegionID="strategy"><textarea><![CDATA[Keep moving, but avoid drifting directly beneath a diving enemy.
+
+Use short bursts of fire and watch gaps in the formation. Staying near the center gives room to react, while the edges can provide temporary escape space.
+
+Do not focus only on the formation: diving enemies and their shots are the immediate danger.]]></textarea></loadregion>
+  </page>
+</help>

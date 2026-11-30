@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<help title="Montezuma's Revenge" source="/A64/M/Montezumas_Revenge-104518.prg">
+  <include file="../../../palette-c64-vice-ntsc.xml" />
+  <include file="../../../_global.xml" />
+
+  <extern>
+    <resource id="montezuma-title" href="https://www.c64-wiki.de/images/thumb/5/53/MontezumasRevenche_Titelbild.png/300px-MontezumasRevenche_Titelbild.png" save="montezuma-title.png" />
+    <resource id="montezuma-gameplay-01" href="https://www.c64-wiki.de/images/2/2d/MontezumasRevenche_Animation1.gif" save="montezuma-gameplay-01.gif" />
+  </extern>
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Montezuma's Revenge" />
+    <loadregion name="SubTitle" regionid="about-title" regiontext="About this game" />
+    <loadregion name="StandardPage" RegionID="about"><textarea><![CDATA[Montezuma's Revenge follows Panama Joe, a fearless explorer sent to navigate a dangerous fortress and find Montezuma's legendary treasure.
+
+Explore maze-like levels, collect keys and jewels, and avoid deadly creatures and traps.
+
+The game starts with Panama Joe's introduction across the first three screens.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Montezuma's Revenge" />
+    <loadregion name="SubTitle" regionid="screens-title" regiontext="The fortress" />
+    <loadregion name="TwoScreenPage" LeftImageID="montezuma-title" RightImageID="montezuma-gameplay-01" />
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Montezuma's Revenge" />
+    <loadregion name="SubTitle" regionid="movement-title" regiontext="Movement and death" />
+    <loadregion name="StandardPage" RegionID="movement"><textarea><![CDATA[Move through each level and collect every item you can find.
+
+Avoid falling from platforms, and never touch fire. Both will end your life.
+
+Collect keys to unlock doors and amulets to gain protection. These items become essential as the fortress grows more dangerous.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Montezuma's Revenge" />
+    <loadregion name="SubTitle" regionid="enemies-title" regiontext="Enemies and rewards" />
+    <loadregion name="StandardPage" RegionID="enemies"><textarea><![CDATA[Deadly creatures patrol every level.
+
+Skulls are worth 2,000 points when eliminated. Scorpions and torches are worth 3,000 points each. Keys and swords are worth 50 points, amulets 100 points, and jewels 1,000 points.
+
+Opening a door awards 300 points. Collect everything to maximize your score and gain the extra lives.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Montezuma's Revenge" />
+    <loadregion name="SubTitle" regionid="lives-title" regiontext="Lives and progression" />
+    <loadregion name="StandardPage" RegionID="lives"><textarea><![CDATA[Panama Joe begins with six lives.
+
+An extra life is awarded every 10,000 points in levels 1 through 3, and every 20,000 points from level 4 onward.
+
+Navigate the maze carefully, collect every treasure, and eliminate every enemy to reach Montezuma's treasure.]]></textarea></loadregion>
+  </page>
+</help>

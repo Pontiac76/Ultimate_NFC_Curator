@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<help title="Beach Head" source="/A64/B/Beach_Head-259317.d64">
+  <include file="../../../palette-c64-vice-ntsc.xml" />
+  <include file="../../../_global.xml" />
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Beach Head" />
+    <loadregion name="SubTitle" regionid="about-title" regiontext="About this game" />
+    <loadregion name="StandardPage" RegionID="about"><textarea><![CDATA[Beach Head is a military action game built around an assault on a heavily defended island.
+
+Move through several stages of the operation, from open-water combat to the final approach and attack.
+
+The game mixes navigation, aiming, timing, and fast reactions.]]></textarea></loadregion>
+  </page>
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Beach Head" />
+    <loadregion name="SubTitle" regionid="play-title" regiontext="Game Play" />
+    <loadregion name="StandardPage" RegionID="play"><textarea><![CDATA[Use the joystick to control the current vehicle or weapon.
+
+Watch the screen carefully: ships, aircraft, obstacles, and defenses each require a different response.
+
+Advance through the operation and survive long enough to reach the island.]]></textarea></loadregion>
+  </page>
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Beach Head" />
+    <loadregion name="SubTitle" regionid="strategy-title" regiontext="Strategy for game play" />
+    <loadregion name="StandardPage" RegionID="strategy"><textarea><![CDATA[Do not rush the approach. Learn the timing of each stage and avoid wasting opportunities.
+
+Aim carefully and react to threats before they reach you. The later stages reward patience as much as speed.
+
+The joystick is the primary control; the game changes the action as you progress through each stage.]]></textarea></loadregion>
+  </page>
+</help>

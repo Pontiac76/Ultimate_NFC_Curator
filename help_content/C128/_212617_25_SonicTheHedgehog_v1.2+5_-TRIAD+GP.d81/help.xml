@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<help title="Sonic the Hedgehog" source="/C128/_212617_25_SonicTheHedgehog_v1.2+5_-TRIAD+GP.d81">
+  <include file="../../palette-c64-vice-ntsc.xml" />
+  <include file="../../_global.xml" />
+
+  <extern>
+    <resource id="sonic-title" save="sonic-title.png" />
+    <resource id="sonic-stage" save="sonic-gameplay-1.gif" />
+    <resource id="sonic-teleporter" save="sonic-teleporter.gif" />
+    <resource id="sonic-bonus" save="sonic-bonus.gif" />
+  </extern>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Sonic the Hedgehog" />
+    <loadregion name="SubTitle" regionid="about-title" regiontext="A fast-paced platform adventure" />
+    <loadregion name="StandardPage" RegionID="about"><textarea><![CDATA[This recent Commodore port is based on the 8-bit Sega Master System version of Sonic the Hedgehog.
+
+Run and jump across colorful levels, collect golden rings, find power-ups, and free the animals trapped by Dr. Robotnik. Sonic can curl into a spinning attack to deal with enemies.
+
+On a C128, the game runs in C64 mode and can use the computer's additional resources. An REU is required on both C64 and C128; the game needs at least 256 KB of REU memory.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Sonic the Hedgehog" />
+    <loadregion name="SubTitle" regionid="controls-title" regiontext="Controls" />
+    <loadregion name="StandardPage" RegionID="controls"><textarea><![CDATA[Use the joystick to move Sonic left or right. Press up or down to look in that direction.
+
+Press fire to jump and attack with Sonic's spin. While running, briefly tap fire to curl into a ball; the source guide cautions not to hold it.
+
+The exact directional mapping can vary by setup; follow the on-screen instructions if they differ.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Sonic the Hedgehog" />
+    <loadregion name="SubTitle" regionid="adventure-title" regiontext="Rings and power-ups" />
+    <loadregion name="StandardPage" RegionID="adventure"><textarea><![CDATA[Keep moving through each level and collect rings along the way. Rings help protect Sonic from a hit; avoid hazards and gather useful power-ups.
+
+Look out for hidden bonuses and extra lives. Teleporters can move Sonic to another area, and bonus stages offer a different challenge.
+
+Your score is shown at the end of a completed level.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Sonic the Hedgehog" />
+    <loadregion name="SubTitle" regionid="screens-title" regiontext="Sonic in action" />
+    <loadregion name="TwoScreenPage" LeftImageID="sonic-stage" RightImageID="sonic-teleporter" />
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Sonic the Hedgehog" />
+    <loadregion name="SubTitle" regionid="bonus-title" regiontext="Bonus stage" />
+    <loadregion name="OneScreenPage" ImageID="sonic-bonus" />
+  </page>
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Sonic the Hedgehog" />
+    <loadregion name="SubTitle" regionid="title-screen-title" regiontext="Title screen" />
+    <loadregion name="OneScreenPage" ImageID="sonic-title" />
+  </page>
+</help>

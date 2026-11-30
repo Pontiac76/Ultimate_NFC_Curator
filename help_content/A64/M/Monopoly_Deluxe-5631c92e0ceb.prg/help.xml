@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<help title="Monopoly Deluxe" source="/A64/M/Monopoly_Deluxe-5631c92e0ceb.prg">
+  <include file="../../../palette-c64-vice-ntsc.xml" />
+  <include file="../../../_global.xml" />
+
+  <extern>
+    <resource id="monopoly-deluxe-04" href="../../../_assets/monopoly_deluxe_04.png" save="monopoly_deluxe_04.png" />
+    <resource id="monopoly-deluxe-06" href="../../../_assets/monopoly_deluxe_06.png" save="monopoly_deluxe_06.png" />
+    <resource id="monopoly-deluxe-08" href="../../../_assets/monopoly_deluxe_08.png" save="monopoly_deluxe_08.png" />
+  </extern>
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Monopoly Deluxe" />
+    <loadregion name="SubTitle" regionid="about-title" regiontext="About this game" />
+    <loadregion name="StandardPage" RegionID="about"><textarea><![CDATA[Monopoly Deluxe is a graphical board game adaptation of the classic Monopoly board game, released by Leisure Genius in the late 1980s for the Commodore 64.
+
+It faithfully recreates the rules of Waddingtons Deluxe Monopoly, the UK version of the classic board game.
+
+Supports up to 8 players, all human or all computer, or any mix in between.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Monopoly Deluxe" />
+    <loadregion name="SubTitle" regionid="screen-title" regiontext="The game screen" />
+    <loadregion name="StandardPage" RegionID="screen"><textarea><![CDATA[The entire board is displayed at the top of the screen at an elevated angle, so you can see the full layout at a glance.
+
+Below the board, a close-up view shows the squares where the current player is positioned.
+
+Game options appear above the board and can be selected with either the joystick or keyboard.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Monopoly Deluxe" />
+    <loadregion name="SubTitle" regionid="play-title" regiontext="How to play" />
+    <loadregion name="StandardPage" RegionID="play"><textarea><![CDATA[Roll the virtual dice and move your token around the board.
+
+Buy properties, build houses and hotels, and collect rent from other players.
+
+When you land on a property you do not own, you must pay the listed rent. If you cannot pay, you may go bankrupt.
+
+The game ends when all but one player have gone bankrupt, or when the time limit expires in a short game. In the latter case, the richest player wins.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Monopoly Deluxe" />
+    <loadregion name="SubTitle" regionid="controls-title" regiontext="Controls" />
+    <loadregion name="StandardPage" RegionID="controls"><textarea><![CDATA[Both joystick and keyboard controls are available.
+
+Select options displayed above the board with either input method.
+
+The game prompts will guide you through each turn: roll the dice, move your token, and respond to the options that appear.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Monopoly Deluxe" />
+    <loadregion name="SubTitle" regionid="notes-title" regiontext="Notes" />
+    <loadregion name="StandardPage" RegionID="notes"><textarea><![CDATA[This is the late 1980s Leisure Genius version, which enhances the original mid-80s release with more graphics and sounds.
+
+A short game option is available if you prefer a quicker match. Set the duration in hours and minutes before starting.
+
+The game includes a SID soundtrack with music for the main menu, events, passing go, and failure states.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="15">
+    <loadregion name="C64Title" regionid="title" regiontext="Monopoly Deluxe" />
+    <loadregion name="SubTitle" regionid="screens-title" regiontext="Screenshots" />
+    <loadregion name="TwoScreenPage" LeftImageID="monopoly-deluxe-04" RightImageID="monopoly-deluxe-06" />
+  </page>
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Monopoly Deluxe" />
+    <loadregion name="SubTitle" regionid="screens-title" regiontext="Screenshots" />
+    <loadregion name="OneScreenPage" ImageID="monopoly-deluxe-08" />
+  </page>
+</help>

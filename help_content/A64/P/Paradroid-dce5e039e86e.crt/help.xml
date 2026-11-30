@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<help title="Paradroid" source="/A64/P/Paradroid-dce5e039e86e.crt">
+  <include file="../../../palette-c64-vice-ntsc.xml" />
+  <include file="../../../_global.xml" />
+
+  <extern>
+    <resource id="paradroid-title" href="https://www.c64-wiki.de/images/thumb/9/94/Paradroid_titel.gif/300px-Paradroid_titel.gif" save="paradroid-title.gif" />
+    <resource id="paradroid-deck1" href="https://www.c64-wiki.de/images/thumb/6/6b/Paradroid_Deck1.png/325px-Paradroid_Deck1.png" save="paradroid-deck1.png" />
+    <resource id="paradroid-deck2" href="https://www.c64-wiki.de/images/thumb/1/1e/Paradroid_Deck2.png/614px-Paradroid_Deck2.png" save="paradroid-deck2.png" />
+    <resource id="paradroid-deck3" href="https://www.c64-wiki.de/images/thumb/2/28/Paradroid_Deck3.png/549px-Paradroid_Deck3.png" save="paradroid-deck3.png" />
+  </extern>
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Paradroid" />
+    <loadregion name="SubTitle" regionid="about-title" regiontext="About this game" />
+    <loadregion name="StandardPage" RegionID="about"><textarea><![CDATA[Paradroid is an action-strategy hybrid by Andrew Braybrook for the Commodore 64.
+
+You control an influence device (001) sent to clean a fleet of hostile robot ships.
+
+Each ship has 16 decks to clear. Use your weak laser or take control of enemy robots by docking with them.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="10">
+    <loadregion name="C64Title" regionid="title" regiontext="Paradroid" />
+    <loadregion name="SubTitle" regionid="screens-title" regiontext="Inside the ships" />
+    <loadregion name="TwoScreenPage" LeftImageID="paradroid-title" RightImageID="paradroid-deck1" />
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Paradroid" />
+    <loadregion name="SubTitle" regionid="control-title" regiontext="Taking control" />
+    <loadregion name="StandardPage" RegionID="control"><textarea><![CDATA[Dock with enemy robots to take control of them. This is your primary defense, since the (001) has a weak laser and small shield.
+
+Each takeover damages the host robot's circuits. The more advanced the robot, the more damage it takes.
+
+Strategically choose which robots to take over. Stronger robots are more dangerous to fight but more useful to control.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Paradroid" />
+    <loadregion name="SubTitle" regionid="enemies-title" regiontext="Robot types" />
+    <loadregion name="StandardPage" RegionID="enemies"><textarea><![CDATA[There are 24 robot types across 10 classes. Each class has unique abilities.
+
+Cleanup robots try to destroy you. Communications robots move at different speeds. Repair robots are lightning-immune. Combat robots carry lightning disruptors.
+
+The Command Cyborg (999) is the toughest enemy — strong but burns out quickly. Survive long enough and it will defeat itself.]]></textarea></loadregion>
+  </page>
+
+  <page seconds="12">
+    <loadregion name="C64Title" regionid="title" regiontext="Paradroid" />
+    <loadregion name="SubTitle" regionid="ships-title" regiontext="The fleet" />
+    <loadregion name="StandardPage" RegionID="ships"><textarea><![CDATA[Eight ships must be cleared, each increasing in difficulty with more aggressive droids.
+
+Clear all 16 decks on each ship before moving on. At some point you have to transfer-control to multiple robots just to survive.
+
+Each ship presents a different layout and challenge. Study the decks, plan your takeovers, and stay ahead of the enemy.]]></textarea></loadregion>
+  </page>
+
+</help>
