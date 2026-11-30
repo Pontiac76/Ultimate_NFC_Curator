@@ -13,7 +13,7 @@ StandardOutput=journal
 StandardError=journal
 WorkingDirectory=/home/rpilcd/Ultimate_NFC_Curator
 Environment=HOME=/home/rpilcd
-ExecStart=/usr/bin/startx /home/rpilcd/Ultimate_NFC_Curator/scripts/run-pi-display-x11.sh -- :0 vt2 -keeptty -nolisten tcp
+ExecStart=/usr/bin/startx /usr/bin/bash /home/rpilcd/Ultimate_NFC_Curator/scripts/run-pi-display-x11.sh -- :0 vt2 -keeptty -nolisten tcp
 Restart=on-failure
 RestartSec=3
 KillMode=control-group
