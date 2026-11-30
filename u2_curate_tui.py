@@ -3295,9 +3295,11 @@ def main():
     args = ap.parse_args()
     host = None if args.no_ultimate else (discover_ultimate() if args.ultimate == "auto" else args.ultimate)
     while not args.no_ultimate and not host:
-        ans = input("Ultimate-II+ not found. [L]oad without U2, [R]etry scan, or [E]xit? ").strip().lower()
+        ans = input("Ultimate-II+ not found. [R]etry current /24, [F]ull network scan, [L]oad offline, or [E]xit? ").strip().lower()
         if ans in ("", "r", "retry"):
             host = discover_ultimate() if args.ultimate == "auto" else args.ultimate
+        elif ans in ("f", "full", "full-scan"):
+            host = discover_ultimate(full_scan=True) if args.ultimate == "auto" else args.ultimate
         elif ans in ("l", "load", "offline", "no-ultimate"):
             args.no_ultimate = True
             host = None
@@ -3305,7 +3307,7 @@ def main():
         elif ans in ("e", "exit", "q", "quit"):
             raise SystemExit(1)
         else:
-            print("Please enter L, R, or E.")
+            print("Please enter R, F, L, or E.")
     nfc_ok, nfc_info = ensure_nfc_reader_connected()
     startup_nfc_msg = f"NFC reader ready: {nfc_info}" if nfc_ok else f"NFC reader unavailable: {nfc_info}"
     print(startup_nfc_msg)

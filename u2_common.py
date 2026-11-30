@@ -21,7 +21,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path, PurePosixPath
-from concurrent.futures import ThreadPoolExecutor, as_completed
+from concurrent.futures import ThreadPoolExecutor
 
 STATE_FILE = Path(".u2_state.json")
 HOSTS_FILE = Path("u2_hosts.txt")
@@ -32,8 +32,12 @@ def is_ignored_iface(name):
     return name.startswith(("docker", "br-", "veth", "lo"))
 
 
-def get_lan_networks():
-    """Return non-docker IPv4 networks from `ip -j addr`. Prefer /24-capable LANs."""
+def get_lan_networks(as_24=False):
+    """Return non-docker IPv4 networks from `ip -j addr`.
+
+    With as_24=True, project each interface address onto its containing /24.
+    This lets discovery stay bounded when DHCP reports a much wider mask.
+    """
     try:
         data = json.loads(subprocess.check_output(["ip", "-j", "-4", "addr", "show", "scope", "global"]))
     except Exception:
@@ -46,7 +50,11 @@ def get_lan_networks():
             ip = a.get("local")
             prefix = a.get("prefixlen")
             if ip and prefix is not None:
-                nets.append(ipaddress.ip_interface(f"{ip}/{prefix}").network)
+                network = ipaddress.ip_interface(f"{ip}/{prefix}").network
+                if as_24:
+                    network = ipaddress.ip_network(f"{ip}/24", strict=False)
+                if network not in nets:
+                    nets.append(network)
     return nets
 
 
@@ -167,7 +175,13 @@ def resolve_ultimate(host="auto", verbose=True):
     return host
 
 
-def discover_ultimate(verbose=True):
+def discover_ultimate(verbose=True, full_scan=False):
+    """Discover a U2+ on neighbors, the local /24, and configured fallbacks.
+
+    An explicit full_scan retry additionally walks a broader attached network
+    as sequential /24 subnets, stopping after three consecutive subnets have no
+    HTTP/FTP candidates. Networks broader than /16 are never scanned.
+    """
     tried = []
     last = load_state_host()
     if last:
@@ -186,30 +200,68 @@ def discover_ultimate(verbose=True):
             save_state(host)
             return host
 
-    for net in get_lan_networks():
-        if net.prefixlen != 24:
+    scan_nets = get_lan_networks(as_24=True)
+    wide_nets = []
+    if full_scan:
+        for network in get_lan_networks():
+            if 16 <= network.prefixlen < 24:
+                wide_nets.extend(network.subnets(new_prefix=24))
+    scanned = set()
+
+    def scan_networks(networks, wide=False):
+        empty_subnets = 0
+        for net in networks:
+            if net in scanned:
+                continue
+            scanned.add(net)
             if verbose:
-                print(f"Skipping non-/24 network {net}; use u2_hosts.txt fallback if needed")
-            continue
-        if verbose:
-            print(f"Scanning LAN {net} for Ultimate HTTP/FTP...")
-        hosts = [str(ip) for ip in net.hosts()]
-        candidates = []
-        def probe(h):
-            return h if (tcp_open(h, 80, timeout=0.18) or tcp_open(h, 21, timeout=0.18)) else None
-        with ThreadPoolExecutor(max_workers=96) as ex:
-            futs = [ex.submit(probe, h) for h in hosts]
-            for fut in as_completed(futs):
-                h = fut.result()
-                if h:
-                    candidates.append(h)
-        for host in sorted(candidates, key=lambda x: tuple(int(p) for p in x.split('.') if p.isdigit())):
-            tried.append(("scan", host))
-            if looks_like_ultimate(host):
+                label = "full-scan subnet" if wide else "bounded /24"
+                print(f"Scanning {label} {net} for Ultimate HTTP/FTP...")
+            hosts = [str(ip) for ip in net.hosts()]
+            candidates = []
+
+            def probe(host):
+                return host if (tcp_open(host, 80, timeout=0.18) or tcp_open(host, 21, timeout=0.18)) else None
+
+            # /24 batches keep wide scans bounded in memory and make empty
+            # third-octet networks detectable before proceeding to the next.
+            with ThreadPoolExecutor(max_workers=96) as executor:
+                for start in range(0, len(hosts), 1024):
+                    batch = hosts[start:start + 1024]
+                    for host in executor.map(probe, batch):
+                        if host:
+                            candidates.append(host)
+            if candidates:
+                empty_subnets = 0
+            elif wide:
+                empty_subnets += 1
                 if verbose:
-                    print(f"Found Ultimate at {host}")
-                save_state(host)
-                return host
+                    print(f"No HTTP/FTP candidates on {net} ({empty_subnets}/3 consecutive empty /24s)")
+            for host in sorted(candidates, key=lambda value: tuple(int(part) for part in value.split('.'))):
+                tried.append(("scan", host))
+                if looks_like_ultimate(host):
+                    if verbose:
+                        print(f"Found Ultimate at {host}")
+                    save_state(host)
+                    return host
+            if wide and empty_subnets >= 3:
+                if verbose:
+                    next_address = int(net.network_address) + net.num_addresses
+                    try:
+                        next_subnet = f"{ipaddress.ip_address(next_address)}/{net.prefixlen}"
+                    except ValueError:
+                        next_subnet = "past the IPv4 address range"
+                    print(f"Stopping full scan after three empty /24 networks; next would be {next_subnet}")
+                break
+        return None
+
+    found = scan_networks(scan_nets)
+    if found:
+        return found
+    if full_scan:
+        found = scan_networks(wide_nets, wide=True)
+        if found:
+            return found
 
     for host in fallback_hosts():
         tried.append(("fallback", host))

@@ -11,10 +11,10 @@ Usage: scripts/setup-pi.sh
 
 Prepares Raspberry Pi OS / Debian for Ultimate NFC Curator:
   - installs python3, sqlite3, vice/c1541, usbutils, git
-  - installs Python requirements.txt
-  - adds the current user to dialout for /dev/ttyUSB* access
+  - installs non-comment Python requirements when present
+  - adds the application user to dialout for /dev/ttyUSB* access
 
-Safe to rerun.
+Set PI_USER to override automatic application-user selection. Safe to rerun.
 EOF
   exit 0
 fi
@@ -40,16 +40,36 @@ sudo apt-get update
 echo "Installing system packages: ${PACKAGES[*]}"
 sudo apt-get install -y "${PACKAGES[@]}"
 
-if [ -f requirements.txt ]; then
-  echo "Installing Python requirements..."
-  python3 -m pip install --user -r requirements.txt
+if [ -f requirements.txt ] && grep -Eq '^[[:space:]]*[^#[:space:]]' requirements.txt; then
+  echo "Python requirements are present, but this system uses externally-managed Python (PEP 668)."
+  echo "Install runtime packages through apt, or set up a project virtual environment; refusing to use pip --user."
+  exit 1
+else
+  echo "No third-party Python requirements; skipping pip installation."
 fi
 
-if id -nG "$USER" | tr ' ' '\n' | grep -qx dialout; then
-  echo "User $USER is already in dialout."
+# When invoked via su from the appliance account, USER is root. Prefer the
+# dedicated rpilcd account when present; otherwise honor PI_USER/SUDO_USER.
+if [ -n "${PI_USER:-}" ]; then
+  APP_USER="$PI_USER"
+elif id rpilcd >/dev/null 2>&1; then
+  APP_USER="rpilcd"
+elif [ -n "${SUDO_USER:-}" ] && id "$SUDO_USER" >/dev/null 2>&1; then
+  APP_USER="$SUDO_USER"
 else
-  echo "Adding $USER to dialout so NFC serial devices can be opened without sudo..."
-  sudo usermod -aG dialout "$USER"
+  APP_USER="$USER"
+fi
+
+if ! id "$APP_USER" >/dev/null 2>&1; then
+  echo "Application user does not exist: $APP_USER" >&2
+  exit 1
+fi
+
+if id -nG "$APP_USER" | tr ' ' '\n' | grep -qx dialout; then
+  echo "User $APP_USER is already in dialout."
+else
+  echo "Adding $APP_USER to dialout so NFC serial devices can be opened without sudo..."
+  sudo usermod -aG dialout "$APP_USER"
   NEED_RELOGIN=1
 fi
 

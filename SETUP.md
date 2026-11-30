@@ -207,7 +207,7 @@ u2_hosts.txt
 *.log
 ```
 
-`u2_hosts.txt` is local configuration. It can contain fallback Ultimate host/IP values.
+`u2_hosts.txt` is local configuration. It can contain fallback Ultimate host/IP values. Automatic discovery first scans the interface's containing `/24` even when DHCP reports a wider mask. If that fails, the curator offers `R` to retry the current `/24` or `F` to scan a broader attached network in sequential `/24` chunks. A full scan stops after three consecutive `/24` chunks have no hosts responding on the Ultimate HTTP/FTP ports; networks broader than `/16` are not scanned.
 
 Example:
 
