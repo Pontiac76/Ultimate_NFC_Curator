@@ -1,0 +1,28 @@
+# Zaxxon (Synapse) — English translation of useful C64-Wiki article text
+Source: https://www.c64-wiki.de/wiki/Zaxxon_(Synapse)
+
+## Description
+Zaxxon is a classic space arcade shooter with an isometric perspective. You pilot a fighter through a heavily defended enemy asteroid city, destroying fuel tanks, gun emplacements, missiles, and defense fighters. Use the altitude gauge to find a path through narrow wall openings, deadly energy barriers, and missile fire. Successfully crossing the asteroid city takes you into open space, where you must destroy enemy fighters. If you survive, you reach another asteroid city and the final battle against the treacherous robot ZAXXON. If you overcome that challenge, the game continues in the first asteroid city at a higher difficulty.
+
+## Final battle
+If you survive the battle in open space, you reach another asteroid city, the fortress of the deadly robot ZAXXON. Three hits on its missile launcher are required to destroy Zaxxon.
+
+## Controls and display
+At the title screen, F5 toggles between one and two players. Players take turns and share the same joystick. F7 starts the game.
+
+During play, F7 pauses. Move the joystick in any direction to resume. Pull the joystick back to climb; push it forward to descend. Move left/right to fly in that direction. Press fire to shoot.
+
+The altitude gauge on the left helps judge flight height, especially when passing through wall openings and electric barriers. The fuel gauge shows remaining fuel. Destroy fuel tanks in the asteroid cities to replenish it.
+
+## Points
+- Radar tower: 1,000 points.
+- Fuel tank: 300 points.
+- Gun emplacement: 200 or 500 points (random).
+- Missile: 150 points.
+- Enemy fighter: 100 points, increasing by 50 after each round.
+- Satellite: 100 points.
+- Robot missile: 200 points.
+- ZAXXON: 1,000 points.
+
+## Cheats
+The article lists title-screen sequences for invulnerability (RED and ID), but notes that one may not work in every version. These are omitted from visitor help.

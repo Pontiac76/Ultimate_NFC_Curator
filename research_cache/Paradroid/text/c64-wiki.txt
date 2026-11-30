@@ -1,0 +1,52 @@
+
+Bei Paradroid muss man eine Schiffsflotte von feindlichen Robotern säubern. Dazu steuert man eine "Beeinflussungseinheit" (influence device) der Baureihe (001), die sich an andere Roboter ankoppeln kann, um diese nach erfolgreicher Übernahme zu kontrollieren. Dies ist auch nötig, da die (001) Serie nur mit einem schwachen Laser und geringen Schutzschild ausgestattet ist. Leider werden durch die Fremdkontrolle die Schaltkreise des jeweiligen "Wirtsrobot" geschädigt und zwar umso hochentwickelter desto stärker. Aufgabe des Spielers ist also die feindlichen Roboter auf 16 Decks pro Schiff zu eliminieren, sei es durch Übernahme oder durch Waffeneinsatz. Es gibt insgesamt 24 Robotertypen in 10 Klassen.
+Das Spielgeschehen auf den einzelnen Decks wird aus der Vogelperspektive mit flüssigen und schnellen Scrolling dargestellt. Zusätzlich gibt es statische Infobildschirme und die Übernahmesequenz.
+Der Sound beschränkt sich im wesentlichen auf stimmige Effekte.
+In den statischen Bildschirmen mit jeweiliger Richtung auswählen und mit Feuer bestätigen.
+Zu Beginn kann man die Seite (links ist gelb, rechts ist lila) der Schaltung auswählen, dabei sollte man auf durchgehende Leitungen, "Umfärber" und Verstärker achten. Des weiteren gibt es Leitungen, die durch Schaltverzweigungen mit einer Energiekapsel mehrere Felder erreichen oder durch Leitungszusammenführungen mehrere Energiekapseln zur Aktivierung benötigen.
+Nach Ablauf der Zeit oder Bestätigung durch Feuer beginnt dann die eigentliche Übernahme. Ziel ist es, am Ende möglichst mehr als sechs Felder in der eigenen Farbe zu haben. Bei Gleichstand (beide 6) wird die Übernahme mit neuem Schaltbild wiederholt. Bei weniger als sechs Feldern überlastet der gegnerische Roboter die Übernahmeeinheit und der bisherige Wirt geht verloren, der gegnerische Roboter verschwindet aber auch aus dem Spiel. Hatte man vorher keinen Wirtroboter, explodiert das 001-Device und das Spiel ist verloren. Je höher die Seriennummer desto mehr Energiekapseln hat der jeweilige Roboter und die Energiekapseln halten auch nur begrenzte Zeit, es sei denn es wurde eine Leitung mit Verstärker aktiviert. Wenn also beide Seiten dasselbe Feld versuchen zu aktivieren, hat es am Schluss die Farbe der später aktivierten Leitung, bzw. der Leitung mit Verstärker.
+Farbmarkierungen der Roboterklasse entsprechen der Beschreibung von Longplayer.de
+Deck 1, 2, 13 und 14 beinhalten mehrere getrennte Sektionen. Sie gelten erst als geschafft (färben sich grau), wenn alle Sektionen des jeweiligen Decks geräumt sind.
+Auf einigen Decks gibt es mehrere Fahrstühle. Die, die auf der Karte weiter links sind, sind auch auf dem Deck jeweils weiter westlich.
+Deck 10 enthält entgegen der Karte auch Roboter der Klassen 7 und 8. Der 999er kommt immer genau einmal pro Schiff vor, nämlich auf Deck 2.
+Die folgende Galerie illustriert den Aufbau der einzelnen Decks. Bei mehrteiligen Decks ist die Position der beiden Teile so gewählt, dass die Lage der Aufzüge zueinander mit derjenigen im nächsthöheren bzw. nächsttieferen Deck übereinstimmt.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Erstmal auf den Decks 4-6 die Übernahme kleinerer Roboter üben und die Lage der Fahrstühle auf diesen Decks einprägen. Danach kann man mit den Deck 7,9 und 10 weitermachen, um auf relativ sichere Weise an Punkte zu kommen.
+Folgende Taktik bietet sich aus meiner Sicht für die schnelle Competition Edition an:
+Spiel laden wie gewohnt mit LOAD"*",8,1. Dann folgenden POKE eingeben:
+POKE 8410,0 Und Spiel mit RUN starten. Von nun an gewinnt man jedes Übernahmeduell leicht.
+
+Pascal Ciampi: "Wieder ein Spiel, welches so gut ist, dass die Grafik zur Nebensache verkommt. Allein die Spielidee ist brillant. Die Umsetzung bestechend klar und einfach."
+Worf: "Sehe ich anders. Gerade die Grafik mit den schönen Schattierungen hat mich fasziniert. Wenn der letzte Roboter eines Decks eliminiert oder übernommen wurde, das Geräusch von Elektromotoren, die langsam zum Stillstand kommen, das Licht geht aus, nur einige Funktionslampen leuchten noch wie LEDs grell in der Dunkelheit. Die Farben des Designs wechseln von Zeit zu Zeit, alles in schön abgestimmten Farben. Die Spielidee ist auch sehr gut. Dies ist ein rundum gutes Spiel!"
+Borna: "Man darf nicht die fantastische Droiden-Grafik außer Acht lassen, ganz zu schweigen vom exzellenten Spielprinzip. Ein Konsens-Klassiker, den jeder C64-User gekannt haben müsste und der zurecht ganz oben in den Charts ist. Meisterhaft."
+Equinoxe: "Was habe ich an Stunden mit diesem Spiel verbracht. Funktionale Grafik verbunden mit einem genialen Spielprinzip. Nächtelang habe ich mich durch die Gänge des Raumschiffs gespielt. Ein wenig ernüchternd war es nur, als ich dann irgendwann zum ersten Mal das komplette Schiff gesäubert hatte und es auf einem identischen Schiff weiterging. Alle Schiffe zu säubern habe ich leider nie geschafft, auch wenn man mit der Zeit praktisch jeden Roboter (mit etwas Glück) fast problemlos übernehmen konnte (was war das für ein Gefühl, wenn man mit seiner zusammengeschossenen und schon blinkenden 001-Einheit einen 883 übernahm). Ich steuerte fast nur noch mit gedrücktem Feuerknopf im Dauerübernahmemodus durch die Gegend ... was in den Leveln, in den neben 700ern und 800ern auch 200er rumliefen, manchmal echt ärgerlich war, wenn man in den falschen Roboter knallte. 10 Punkte von mir."
+Für alle Paradroid Fans, die auf ein schnelleres, flüssigeres Gameplay stehen gibt es die PARADROID REDUX Version von TNT/Beyond Force, eine aufpolierte Variante des Klassikers.
+Features in Kürze:
+Falls man seinen Roboter in waagrechter Richtung pixelgenau platziert (siehe Animation links mit einer Markierung der Roboter-Spitze als Anhaltspunkt, und die stark vergrößerte Illustration rechts für die genaue horizontale Position) und dann sehr dicht von links an einer senkrecht verlaufenden Wand entlangfährt, die auf eine frei zugängliche Ecke zuläuft, so kann man mit dem Roboter in dieser Ecke die Wand diagonal von links oben nach rechts unten durchqueren (linke Animation der nachfolgenden Galerie). Falls es sich dabei um Außenwand des Raumschiffs handelt, so ist es sogar möglich, das Schiff zu verlassen und frei durch den Weltraum zu vagabundieren (rechte Animation). Allerdings gibt es keine Möglichkeit, mit dem gleichen Trick an anderer Stelle wieder in das Raumschiff zurückzukehren, so dass man sich ausgesperrt hat und das Spiel endet, sobald der Energievorrat des Roboters aufgebraucht ist.
+Der gleiche Bug lässt sich auch reproduzieren, wenn man den Roboter in senkrechter Richtung pixelgenau platziert und dann an einer waagrecht verlaufenden Wand sehr dicht von oben entlangfährt. In der spiegelbildlichen Variante — wenn man den Roboter von rechts oder von unten an der Wand entlangführt — tritt der Fehler dagegen nicht auf.
+
+
+
+Die Kassettenversion von Paradroid (Competition Edition) verwendet einen integrierten Software-Schnelllader, der beim Laden automatisch aktiviert wird und den Ladevorgang um etwa den Faktor 5,5 beschleunigt.
+Der Schnelllader ist in der Lage, nacheinander beliebig viele Programmteile an beliebige Stellen im Speicher nachzuladen. Jedem solchen Programmteil geht eine 4 Byte lange Datenstruktur mit der Start- und Endadresse des nachfolgenden Datenblocks voraus; auf den Block folgt dann noch eine Checksumme, die sich durch Exklusiv-Oder-Verknüpfung aller Datenbytes errechnet. Durch eine optimierte Codierung (kürzere Intervalle für 0- und 1-Bits, keine doppelte Speicherung der Programmdaten) benötigt das Laden von Paradroid weniger als drei Minuten, während die Datassettenroutinen des KERNAL für eine Datei dieser Größe mehr als eine Viertelstunde brauchen würden.
+Der Schnelllader besteht hauptsächlich aus einer Interruptroutine, die starke Ähnlichkeit mit derjenigen von Novaload aufweist: Über einen BCC-Befehl, der dank wechselnder Offsets als zentraler Sprungverteiler fungiert, durchläuft die Routine selbständig alle zum Laden eines Datenblocks notwendigen Teilschritte und teilt dann über ein Flag an Adresse $0002 dem Vordergrundprogramm mit, dass ein Datenblock bereitsteht. Im Fall von Paradroid stellt das Vordergrundprogramm währenddessen einen animierten Ladebildschirm dar (siehe nachfolgende Galerie); basierend auf dem aktuellen Schreibzeiger für die Kassettendaten durchläuft diese Animation mehrere Phasen. Für die Anzeige wird die Textdarstellung des VIC genutzt, wobei die Textzeilen 1-16 im Multicolor-, die restlichen Zeilen 17-25 im Monocolor-Modus dargestellt werden (Video-RAM an Adresse $E400-$E7FF, Zeichensatz an $E800-$EFFF). Den richtigen Zeitpunkt für die Umschaltung zwischen Multi- und Monocolordarstellung erkennt die Darstellungsroutine, indem sie das VIC-Register für die Rasterzeile (an Adresse $D012) pollt.
+Die Autoren des Schnellladers haben keine große Mühe darauf verwendet, die Arbeitsweise ihres Programms zu verschleiern: Nacheinander wird je ein Programmblock mit dem Ladebildschirm (4 kByte an Adresse $E000-$EFFF) und mit dem Spiel (43 kByte an Adresse $0800-$B3FF) geladen; beide Programmteile sind unabhängig voneinander ausführbar. Der Ladebildschirm wird durch einen Sprung an Adresse $E000 (bei ausgeblendeten ROMs) gestartet, das Spiel Paradroid selbst durch einen indirekten Sprung über den Vektor an $8000, der auf die Einsprungadresse $1000 zeigt.
+Trickreich ist allenfalls die Art und Weise, wie der Schnelllader nach dem Einlesen von Kassette angesprungen wird: Nachdem der NMI-Vektor auf die Initialisierungsroutine des Schnellladers umgebogen wurde, startet ein einzelner, durch CIA2 ausgelöster NMI diese Routine. Interessant, aber bei zahlreichen Kassetten-Schnellladern zu beobachten ist ferner, dass die Interruptroutine des Schnellladers im ersten Kassettenblock direkt auf den Dateinamen folgt und sich daher bereits im Speicher befindet, bevor noch der eigentliche Ladevorgang beginnt.
+Die genaue Funktionsweise des Schnellladers ist aus dem kommentierten Assemblerlisting ersichtlich.
+
+
+
+

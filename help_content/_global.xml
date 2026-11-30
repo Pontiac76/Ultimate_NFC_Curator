@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<global>
+  <!-- Title and Background Modes -->
+  <!-- Based on the machine the game plays on, we use the appropriate title coloring -->
+  <regionset name="C64Title">
+    <loadregion name="C64Mode" />
+    <region id="{regionid}" x="16" y="16" w="-16" h="55" font_size="30" fg="WHITE" bg="" hpos="center" vpos="center">
+      <text>{regiontext}</text>
+    </region>
+  </regionset>
+  <regionset name="C128Title">
+    <loadregion name="C128Mode" />
+    <region id="{regionid}" x="16" y="16" w="-16" h="55" font_size="30" fg="WHITE" bg="BLUE" hpos="center" vpos="center">
+      <text>{regiontext}</text>
+    </region>
+  </regionset>
+
+  <regionset name="SubTitle">
+    <region id="{regionid}" x="16" y="75" w="-16" h="55" font_size="26" fg="YELLOW" bg="GREEN" hpos="center" vpos="center">
+      <text>{regiontext}</text>
+    </region>
+  </regionset>
+  <regionset name="StandardPage">
+    <region id="{RegionID}" x="24" y="130" w="752" h="-16" font_size="21" fg="WHITE" seconds="15">
+      <textarea>{RegionText}</textarea>
+    </region>
+  </regionset>
+
+  <regionset name="C64Border">
+    <region x="0" y="0" w="0" h="0" bg="LTBLUE" />
+  </regionset>
+  <regionset name="C64Background">
+    <region x="16" y="16" w="-16" h="-16" bg="BLUE" />
+  </regionset>
+
+  <regionset name="C128Border">
+    <region x="0" y="0" w="0" h="0" bg="CYAN" />
+  </regionset>
+  <regionset name="C128Background">
+    <region x="16" y="16" w="-16" h="-16" bg="DKGRAY" />
+  </regionset>
+
+  <regionset name='C64Mode'>
+    <loadregion name="C64Border" />
+    <loadregion name="C64Background" />
+  </regionset>
+
+  <regionset name='C128Mode'>
+    <loadregion name="C128Border" />
+    <loadregion name="C128Background" />
+  </regionset>
+
+  <regionset name="TwoScreenPage">
+    <region x="16" y="130" w="380" h="-16">
+      <photo id="{LeftImageID}" x="0" y="0" w="0" h="0" scale="fit" hpos="center" vpos="center" />
+    </region>
+    <region x="404" y="130" w="-16" h="-16">
+      <photo id="{RightImageID}" x="0" y="0" w="0" h="0" scale="fit" hpos="center" vpos="center" />
+    </region>
+  </regionset>
+
+  <regionset name="OneScreenPage">
+    <region x="16" y="130" w="-16" h="-16">
+      <photo id="{ImageID}" x="0" y="0" w="0" h="0" scale="fit" hpos="center" vpos="center" />
+    </region>
+  </regionset>
+
+</global>

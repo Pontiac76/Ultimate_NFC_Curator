@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<palette name="vice-c64-ntsc">
+  <color name="BLACK" value="#000000" />
+  <color name="WHITE" value="#ffffff" />
+  <color name="RED" value="#af3c58" />
+  <color name="CYAN" value="#7ef3d6" />
+  <color name="PURPLE" value="#a640f5" />
+  <color name="GREEN" value="#62d532" />
+  <color name="BLUE" value="#2c3dec" />
+  <color name="YELLOW" value="#ffff46" />
+  <color name="ORANGE" value="#b7631e" />
+  <color name="BROWN" value="#775300" />
+  <color name="LTRED" value="#ee7b95" />
+  <color name="DKGRAY" value="#626262" />
+  <color name="GRAY" value="#949494" />
+  <color name="LTGREEN" value="#b7ff86" />
+  <color name="LTBLUE" value="#7385ff" />
+  <color name="LTGRAY" value="#cdcdcd" />
+</palette>

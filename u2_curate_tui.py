@@ -671,7 +671,7 @@ def show_status_popup(stdscr, title, lines=()):
     stdscr.refresh()
 
 
-def choose_menu(stdscr, title, items):
+def choose_menu(stdscr, title, items, poll_callback=None, poll_seconds=None):
     """Return selected item dict, or None. Items: {label, enabled=True, hint=''}"""
     enabled = [i for i, it in enumerate(items) if it.get("enabled", True)]
     if not enabled:
@@ -697,7 +697,12 @@ def choose_menu(stdscr, title, items):
                 attr |= curses.A_DIM
             win.addnstr(row_y, 2, text, width - 4, attr)
         win.refresh()
+        if poll_callback and poll_seconds:
+            win.timeout(max(1, int(poll_seconds * 1000)))
         ch = win.getch()
+        if ch == -1:
+            poll_callback()
+            continue
         if ch in (27, ord('q'), ord('Q')):
             return None
         if ch in (10, 13):
@@ -1930,6 +1935,7 @@ def show_help(stdscr):
         "  /                Plain-text search/filter; blank clears",
         "  V                Choose SQL view/filter",
         "  H                Hunt/select row by tapping an NFC card",
+        "  h                Help actions: show, edit, or clear LCD help",
         "  y                Search/download Assembly64 candidates",
         "  Shift-W          Wishlist item -> A64 search; clears local A64 cache",
         "  $                Show selected disk directory",
@@ -2084,6 +2090,87 @@ def draw_detail_panel(stdscr, y, w, row, highlight=None):
     stdscr.addnstr(y + 1, 0, path, w-1, attr)
 
 
+def help_file_for_row(row, root="help_content"):
+    path = strip_usb_prefix(str(row.get("path", ""))).lstrip("/")
+    return Path(root) / path / "help.xml"
+
+
+def help_actions_menu(stdscr, row, vscode_command=None, display_url="http://127.0.0.1:8765"):
+    help_path = help_file_for_row(row)
+    watching = False
+    last_mtime = help_path.stat().st_mtime_ns if help_path.is_file() else None
+
+    def send_help():
+        data = json.dumps({"id": int(row["id"])}).encode()
+        req = urllib.request.Request(display_url + "/showhelp", data=data, headers={"Content-Type": "application/json"}, method="POST")
+        with urllib.request.urlopen(req, timeout=2) as response:
+            if response.status >= 300:
+                print(f"[curator] LCD display rejected help: HTTP {response.status}", file=sys.stderr, flush=True)
+
+    def poll_help_file():
+        nonlocal last_mtime
+        if not watching or not help_path.is_file():
+            return
+        mtime = help_path.stat().st_mtime_ns
+        if last_mtime is not None and mtime != last_mtime:
+            last_mtime = mtime
+            try:
+                send_help()
+                # Do not print while curses owns the terminal; the menu will
+                # redraw cleanly on the next poll cycle.
+            except Exception:
+                # Keep curses intact; the next explicit Show action can retry.
+                pass
+
+    while True:
+        items = [
+            {"label": "Show help on LCD", "hint": f"image id {row.get('id', '-')}", "action": "show", "enabled": bool(row.get("id")) and help_path.is_file()},
+            {"label": "Edit help file in VS Code", "hint": str(help_path), "action": "edit", "enabled": bool(vscode_command)},
+            {"label": "Clear LCD help", "hint": "return display to idle", "action": "clear", "enabled": True},
+        ]
+        selected = choose_menu(stdscr, "Help actions", items, poll_callback=poll_help_file if watching else None, poll_seconds=1)
+        if not selected:
+            return "Help menu cancelled"
+        action = selected["action"]
+        if action == "edit":
+            help_path.parent.mkdir(parents=True, exist_ok=True)
+            if not help_path.exists():
+                help_path.write_text(
+                    '<?xml version="1.0" encoding="UTF-8"?>\n'
+                    f'<help title="{row.get("title", "")}" source="{row.get("path", "")}">\n'
+                    '  <page>\n'
+                    '    <region />\n'
+                    '  </page>\n'
+                    '</help>\n'
+                )
+            subprocess.Popen([vscode_command, str(help_path)])
+            # Keep the Help actions dialog open so the editor can be used
+            # alongside the LCD show/clear actions.  This also lets the file
+            # watcher continue to notice edits without reopening the menu.
+            last_mtime = help_path.stat().st_mtime_ns if help_path.is_file() else last_mtime
+            continue
+        if action == "show":
+            try:
+                send_help()
+                # Keep this dialog open: the user can edit the file, watch
+                # changes arrive on the LCD, or clear the display from here.
+                watching = True
+                last_mtime = help_path.stat().st_mtime_ns if help_path.is_file() else last_mtime
+                continue
+            except Exception as e:
+                print(f"[curator] LCD help unavailable: {clean_msg(e)}", file=sys.stderr, flush=True)
+                continue
+        if action == "clear":
+            try:
+                req = urllib.request.Request(display_url + "/clear", data=b"{}", headers={"Content-Type": "application/json"}, method="POST")
+                with urllib.request.urlopen(req, timeout=2):
+                    pass
+                return "Cleared LCD help"
+            except Exception as e:
+                return f"LCD clear failed: {clean_msg(e)}"
+        return "Help action cancelled"
+
+
 def selected_issue(host, row, cache):
     """Return human-readable issue for selected row, or empty string."""
     if not u2_enabled(host):
@@ -2138,7 +2225,7 @@ def command_groups(row=None, issue=""):
             ("Edit", [("e/F2 settings", True)]),
         ]
     return [
-        ("Nav", [("↑/↓ move", True), ("PgUp/PgDn", True), ("Home/End", True), ("/ search", True), ("V view", True), ("H hunt tag", True), ("y A64", True), ("$ dir", is_disk), ("? help", True), ("q save+quit", True)]),
+        ("Nav", [("↑/↓ move", True), ("PgUp/PgDn", True), ("Home/End", True), ("/ search", True), ("V view", True), ("H hunt tag", True), ("h help", True), ("y A64", True), ("$ dir", is_disk), ("? help", True), ("q save+quit", True)]),
         ("Curate", [("Space/a approve", True), ("t test", can_test), ("T test no help", can_test), ("1 64/128", True), ("2 self-boot", is_c128_disk), ("f failed", True), ("x delete", True), ("u unmark", True)]),
         ("NFC", [("w write", True), ("r read", True), ("m monitor", True)]),
         ("U2", [("M mount image", is_disk), ("D disk swap", False), ("G GO64/Y", True), ("B reboot", True), ("C console", True)]),
@@ -2358,7 +2445,7 @@ def sql_view_result(db_path, sql):
     return seen, {key: i for i, key in enumerate(ordered)}, sql_rows
 
 
-def run(stdscr, rows, host, db_path, log_path, startup_msg="", cache=None):
+def run(stdscr, rows, host, db_path, log_path, startup_msg="", cache=None, vscode_command=None):
     state_path = db_path  # A64 tables and curator rows live in the same SQLite DB.
     base_rows = rows
     curses.curs_set(0)
@@ -2725,7 +2812,7 @@ def run(stdscr, rows, host, db_path, log_path, startup_msg="", cache=None):
                     msg = f"{search_msg}; {inbox_msg}"
                 else:
                     msg = search_msg
-        elif ch in (ord('H'), ord('h')):
+        elif ch == ord('H'):
             curses.endwin()
             try:
                 print("Tap NFC card to hunt/select matching row...", flush=True)
@@ -2744,6 +2831,8 @@ def run(stdscr, rows, host, db_path, log_path, startup_msg="", cache=None):
                     msg = f"Selected from card: {rows[pos].get('title','')}"
             except Exception as e:
                 msg = f"NFC hunt failed: {e}"
+        elif ch == ord('h'):
+            msg = help_actions_menu(stdscr, rows[pos], vscode_command=vscode_command)
         elif ch == curses.KEY_UP:
             if visible:
                 vi = visible.index(pos)
@@ -3248,8 +3337,9 @@ def main():
         raise SystemExit(f"No supported rows in {args.inventory}")
     rows.sort(key=row_sort_key)
     cache = SessionFileCache(enabled=not args.no_cache, cache_dir=args.cache_dir)
+    vscode_command = shutil.which("code")
     try:
-        result = curses.wrapper(run, rows, host, args.inventory, args.log, startup_nfc_msg, cache)
+        result = curses.wrapper(run, rows, host, args.inventory, args.log, startup_nfc_msg, cache, vscode_command)
     finally:
         cache.cleanup()
     print(result)

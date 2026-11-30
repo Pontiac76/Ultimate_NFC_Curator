@@ -1,0 +1,21 @@
+# Tapper — English translation of C64-Wiki article text
+Source: https://www.c64-wiki.de/wiki/Tapper (revision retrieved 2026-11-28)
+
+## Description
+In Tapper, the player takes the role of a bartender. First, in the Wild West, he must cope with the approaching crowds by sliding a glass of beer down the bar to each person. Once a customer has drunk their glass, they move on and roll the glass back to the bartender. As time passes, more and more people become thirsty for beer. In later levels the setting shifts to other locations (a fairground, a pub, and a futuristic bar).
+
+## Controls and play
+Holding the button longer fills the glasses; releasing it then pushes them along the bar. The bartender can walk toward empty glasses. Control is by joystick or keyboard.
+
+Shift Lock pauses (not during the bonus round).
+
+Joystick controls shown by the article's icons: up moves the bartender to the next bar above (from the top bar to the bottom bar); down moves to the next bar below (from the bottom bar to the top bar); left and right move along the bar; fire fills a glass. The bartender can move while filling.
+
+## Bonus round
+“Watch Closely” appears at the bottom of the screen. The bartender waits at the side of the bar. Five or six cans are shaken and then swapped around. Watch the can that was not shaken, then move the bartender to that can and press fire to open it. Choosing correctly earns a 3,000-point bonus.
+
+## Review quoted by the article
+Rombach's C64 game guide describes it as a funny, difficult skill game that remains engaging over time because it keeps getting harder. Players can select “rush hour” in the menu for an immediate challenge, making it suitable for expert bartenders and amateur pub keepers alike. It recommends the game for its entertaining premise and near-absence of violence (rating 3).
+
+## Miscellaneous
+The original arcade cabinet used a real beer tap instead of a button for pouring beer.

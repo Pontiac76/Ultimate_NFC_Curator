@@ -79,8 +79,8 @@ def popup_multi_select(stdscr, title, values, selected_csv=""):
             return ",".join(v for v in values if v in selected)
 
 
-def choose_menu(stdscr, title, items):
-    """Popup menu used by image actions. Return selected item dict, or None."""
+def choose_menu(stdscr, title, items, poll_callback=None, poll_seconds=None):
+    """Popup menu used by image actions. Optional polling keeps live menus responsive."""
     enabled_positions = [i for i, item in enumerate(items) if item.get("enabled", True)]
     if not enabled_positions:
         return None
@@ -113,7 +113,12 @@ def choose_menu(stdscr, title, items):
         if len(items) > body_h:
             win.addnstr(height - 1, 2, f"{top+1}-{min(len(items), top+body_h)}/{len(items)}", width - 4, curses.A_DIM)
         win.refresh()
+        if poll_callback and poll_seconds:
+            win.timeout(max(1, int(poll_seconds * 1000)))
         ch = win.getch()
+        if ch == -1:
+            poll_callback()
+            continue
         if ch in (ord('q'), ord('Q'), 27):
             return None
         if ch == curses.KEY_UP:

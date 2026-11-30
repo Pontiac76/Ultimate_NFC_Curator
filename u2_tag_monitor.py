@@ -17,6 +17,9 @@ import subprocess
 import sys
 import termios
 import time
+import json
+import urllib.error
+import urllib.request
 from pathlib import Path
 
 from u2_common import (
@@ -156,7 +159,24 @@ def launch_path(host, db, path):
     raise RuntimeError(f"Unsupported NFC path type: {path}")
 
 
-def launch_text(host, db, text):
+def show_help_on_display(image_id, display_url="http://127.0.0.1:8765"):
+    """Ask the companion display to render the help for a launched DB image."""
+    request = urllib.request.Request(
+        display_url.rstrip("/") + "/showhelp",
+        data=json.dumps({"id": int(image_id)}).encode("utf-8"),
+        headers={"Content-Type": "application/json"},
+        method="POST",
+    )
+    try:
+        with urllib.request.urlopen(request, timeout=3) as response:
+            if response.status not in (200, 202):
+                raise RuntimeError(f"HTTP {response.status}")
+            print(f"LCD help requested for image id={image_id}")
+    except Exception as exc:
+        print(f"LCD help request failed for image id={image_id}: {exc}", file=sys.stderr)
+
+
+def launch_text(host, db, text, display_url="http://127.0.0.1:8765"):
     if not text.startswith("U2+:"):
         print(f"Ignoring non-U2+ tag: {text!r}")
         return
@@ -168,8 +188,16 @@ def launch_text(host, db, text):
     else:
         status, body = launch_path(host, db, rest)
     body_text = str(body)
-    if status != 200 or ('"errors"' in body_text and "[  ]" not in body_text and "[]" not in body_text):
+    launch_ok = status == 200 and not ('"errors"' in body_text and "[  ]" not in body_text and "[]" not in body_text)
+    if not launch_ok:
         print(f"Ultimate response: HTTP {status} {body_text.strip()}")
+    elif not (":" in rest and not rest.startswith("/")):
+        image_row = row_for_path(db, rest)
+        image_id = image_row.get("id")
+        if image_id:
+            show_help_on_display(image_id, display_url)
+        else:
+            print(f"No curator DB id for path {rest}; LCD help not requested", file=sys.stderr)
 
 
 def stdin_key_available():
@@ -276,6 +304,7 @@ def main():
     ap.add_argument("--ultimate", default="auto")
     ap.add_argument("--no-ultimate", action="store_true", help="do not discover or call the Ultimate-II+; implies read-only/no-launch mode")
     ap.add_argument("--state", action="append", default=["curator.db"], help="SQLite launch DB or legacy TSV/CSV manifest; may be repeated")
+    ap.add_argument("--display-url", default="http://127.0.0.1:8765", help="companion LCD display service base URL")
     ap.add_argument("--once", action="store_true")
     ap.add_argument("--no-launch", action="store_true", help="read/print tag contents but do not launch anything")
     ap.add_argument("--no-color", action="store_true", help="disable ANSI color/status output")
@@ -332,7 +361,7 @@ def main():
                                 except Exception as e:
                                     print(f"STEP clean temp warning: {e}")
                                 print("STEP launching selected item")
-                                launch_text(host, db, text)
+                                launch_text(host, db, text, args.display_url)
                             live_out.flush()
                             live_err.flush()
                         last_text = text

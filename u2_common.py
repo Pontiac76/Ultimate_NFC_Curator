@@ -1030,11 +1030,22 @@ def detect_machine_mode(host):
     import hashlib
     c000 = api_get_bytes(host, "/v1/machine:readmem", {"address": "c000", "length": "8192"})
     e000 = api_get_bytes(host, "/v1/machine:readmem", {"address": "e000", "length": "8192"})
+    # Some C128 configurations expose neither BASIC ROM signature reliably
+    # through the selected memory bank. The visible BASIC banner is a safer
+    # fallback after the READY wait has completed.
+    screen = api_get_bytes(host, "/v1/machine:readmem", {"address": "0400", "length": "1000"})
     md5_c000 = hashlib.md5(c000).hexdigest()
     md5_e000 = hashlib.md5(e000).hexdigest()
+    screen_text = "".join(screen_code_char(b, False) for b in screen).upper()
     if b"DIRECTORY" in c000 and b"DLOAD" in c000:
         mode = "c128"
     elif b"COMMODORE 64" in c000 or b"BASIC BYTES FREE" in c000:
+        mode = "c64"
+    elif "COMMODORE BASIC V7" in screen_text:
+        mode = "c128"
+    elif "COMMODORE BASIC" in screen_text and "COMMODORE 64" not in screen_text:
+        mode = "c128"
+    elif "COMMODORE 64 BASIC" in screen_text:
         mode = "c64"
     else:
         mode = "unknown"
@@ -2050,7 +2061,7 @@ def read_sqlite_rows(path):
     with sqlite_connect(path) as conn:
         ensure_rows_table(conn)
         rows = conn.execute("SELECT * FROM image_rows ORDER BY id").fetchall()
-        return [{k: (row[k] if row[k] is not None else "") for k in row.keys() if k not in ("id", "created_at", "updated_at")} for row in rows]
+        return [{k: (row[k] if row[k] is not None else "") for k in row.keys() if k not in ("created_at", "updated_at")} for row in rows]
 
 
 def write_sqlite_rows(path, rows, fields):

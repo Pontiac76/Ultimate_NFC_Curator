@@ -1,0 +1,20 @@
+In Paradroid, you must clean a fleet of ships of hostile robots.
+
+You control an "influence device" of the (001) series, which can dock with other robots to take control of them after a successful takeover. This is necessary because the (001) series is equipped with only a weak laser and a small protective shield. Unfortunately, foreign control damages the circuits of the respective "host robot," and the more advanced the robot, the more damage is done.
+
+The player's task is to eliminate the hostile robots on 16 decks per ship, either by taking control of them or by using weapons.
+
+There are 24 robot types in 10 classes:
+
+Class 0 - Influence: Robot 001 (weak laser)
+Class 1 - Cleanup: Robots 123, 139
+Class 2 - Operator: Robots 247, 249, 296
+Class 3 - Communications: Robot 302 (fast), Robot 329 (slow)
+Class 4 - Repair: Robot 420 (lightning-immune), Robot 476 (good laser), Robot 493
+Class 5 - Crew: Robots 516, 571
+Class 6 - Security: Robot 614 (slow), Robot 615 (fast), Robot 629 (strong laser)
+Class 7 - Combat: Robots 711, 742, 751 (all have lightning disruptors)
+Class 8 - Safety: Robot 821 (strong laser), Robot 834 (fast), Robot 883 (robust)
+Class 9 - Command: Cyborg 999 (strong but burns out quickly)
+
+The game features 8 ships to clear. Each ship increases in difficulty with more aggressive droids. At some point you have to transfer-control to multiple robots to survive.

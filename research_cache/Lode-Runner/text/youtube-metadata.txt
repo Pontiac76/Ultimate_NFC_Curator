@@ -1,0 +1,93 @@
+PWwyhymcDxI | C64 Longplay - Lode Runner | MontyMole1976 | 20101220\nComplete walkthrough from the C64 game "Lode Runner"
+This video is downloadable at Archive.org
+http://www.archive.org/details/C64Videoarchive200-50longplays_part1\n---
+8w6MbQ_yaic | Lode Runner (C64 Longplay) | Myrryspeikko | 20210223\nCreator: Doug Smith & Dane Bigham / Publisher: Brøderbund, 1983 / Played by Myrryspeikko
+
+#loderunner#commodore64#longplay#myrryspeikko#c64#retro#retrogaming#c64games#commodore
+
+Tool assisted longplay (See my C64 Longplays playlist description)
+
+Title Screen 0:00
+Level 1 0:10
+Level 2 0:51
+Level 3 1:43
+Level 4 3:40
+Level 5 4:54
+Level 6 6:07
+Level 7 6:59
+Level 8 7:49
+Level 9 8:44
+Level 10 11:01
+Level 11 12:11
+Level 12 13:43
+Level 13 15:26
+Level 14 16:29
+Level 15 19:50
+Level 16 21:44
+Level 17 23:17\n---
+AuDrD8sbDtM | Lode Runner – The C64 Puzzle Platformer That Gave You 150 Levels to Beat | Cheeky Commodore Gamer | 20231116\n🕹️ Lode Runner (1983) – Commodore 64 Puzzle Platforming Masterpiece
+Released in 1983 by Broderbund for the Commodore 64 and created by Doug Smith, Lode Runner is a landmark puzzle-platformer that redefined the genre. You control a lone runner tasked with collecting all the gold in each level while avoiding relentless enemy guards.
+
+🌐 Full game info, manual & download:
+👉 https://www.cheekycommodoregamer.co.uk/games/lode-runner/
+
+The core mechanic that sets Lode Runner apart is the ability to dig temporary holes in the floor. These holes can trap enemies, open new routes, or create vital escape paths, turning every level into a strategic puzzle rather than a test of reflexes alone. Success depends on planning, timing, and understanding enemy behaviour.
+
+The Commodore 64 version includes an impressive 150 levels, each introducing new challenges and layouts. Adding to its longevity is a built-in level editor, allowing you to design, save, and share their own creations, greatly expanding replay value and creativity.
+
+Widely praised for its originality and depth, Lode Runner became one of Broderbund’s best-selling titles and is frequently cited as one of the greatest video games of all time. Its influence can be seen across decades of puzzle and platform games, securing its legacy as a true classic of the 8-bit era.
+
+💬 Did you rely on careful planning, or quick thinking when the guards closed in?
+
+▶️ RELATED PLAYLISTS
+Puzzle Games: https://www.youtube.com/playlist?list=PL_TYjnCNYSewbtLBqUEpBo1r86_no6uH4
+Brøderbund: https://www.youtube.com/playlist?list=PL_TYjnCNYSezvlQB8hWgvsWl1jwVMBQ07
+Cartridge Releases: https://www.youtube.com/playlist?list=PL_TYjnCNYSewVJs3uwn99Dy6aLrKWbhn4
+Platform Games: https://www.youtube.com/playlist?list=PL_TYjnCNYSezH0fpV5Kx-9a693P0iLKWd
+
+💙 SUPPORT & CONNECT
+Patreon: https://www.patreon.com/CheekyCommodoreGamer
+Join: https://www.youtube.com/channel/UCHROCLVcatA449Gg-PoqlKw/join
+Twitter: https://twitter.com/CheekyC64Gamer
+Facebook: https://facebook.com/cheekycommodoregamer
+Discord: https://discord.gg/83Xw9ktAn4
+Website: https://www.cheekycommodoregamer.co.uk
+
+#loderunner #commodore64 #retrogaming #puzzleplatformer #c64gaming\n---
+DRMzLql1dPQ | Commodore 64 Lode Runner | batuhan özkan | 20131211\nLode Runner is a 1983 puzzle video game, first published by Brøderbund. It is one of the first games to include a level editor, a feature that allows players to create their own levels for the game. This feature bolstered the game's popularity, as magazines such as Computer Gaming World held contests to see who could build the best level.Tozai, Inc. currently holds the intellectual property and trademark rights of Lode Runner.
+
+Gameplay
+Basics
+The player controls a stick figure who must collect all the gold in a level while avoiding guards who try to catch the player. After collecting all the gold, the player must travel to the top of the screen to reach the next level. There are 150 levels in the game which progressively challenge players' problem-solving abilities or reaction times.
+
+Levels feature a multi-storey, brick platform motif, with ladders and suspended hand-to-hand bars that offer multiple ways to travel throughout. The player can dig holes into floors to temporarily trap guards and may safely walk atop trapped guards. Should a guard be carrying a bar of gold when he falls into a hole it will be left behind, and can be retrieved by the player. Over time, floors dug into will regenerate, filling in these holes. A trapped guard who cannot escape a hole before it fills is consumed, immediately respawning in a random location at the top of the level. Unlike guards, the player's character may not climb up out of a hole, and will be killed if it fills before he can escape by other means. Floors may also contain trapdoors, through which the player and guards will fall, and bedrock, through which the player cannot dig.
+
+Notably, the player can only dig a hole to the sides, and not directly underneath himself. This introduces an important strategy: when digging a hole X blocks high, the player must first dig a gap at least X wide to be able to dig through it, as the number of spaces will shrink with each layer, and the player needs at least one free adjacent space to be able to dig. However, exceptions to this rule arise when the player digs from the position of standing on a ladder, or hanging from a hand-to-hand bar, which allows the player to repeatedly dig and descend one row. This kind of digging is involved in solving many of the levels.
+
+The player starts with five lives; each level completion awards an extra life. Should a guard catch the player, one life is lost and the current level restarts. The player's character can fall from arbitrary heights without injury but cannot jump, and players can trap themselves in pits from which the only escape is to abort the level, costing a life, and begin again.
+Enemy A.I.
+
+The guards do not simply home in on the player by always taking the shortest path, but also move in seemingly counter-intuitive ways according to a strange algorithm. This is a key factor in game logic, especially in the advanced levels, where exploiting the behavior of the guards is essential toward attaining the solution. Sometimes when the player and a guard are on the same ladder, for instance, the guard will move away from the player. In general, depending on the exact positioning relative to Lode Runner, the guards sometimes appear to be repelled. The behavior is far from random, however. A big part of mastering the game involves developing the intuition to predict the movement of the guards.
+Permitted contact
+
+The player may come into contact with a guard directly from above, with the stick figure's feet touching the guard's head. This is what enables the player to walk over guards who are temporarily stuck in a hole that has been dug. It is also possible to make this contact while both the guard and the player are in free fall, since the player not only runs faster than the guards, but also falls faster; moreover, it is possible to survive the feet-to-head contact while a guard is standing on a platform and begins to move. Both forms of contact are necessary to solve some levels. Sometimes it is necessary to liberate a trapped guard by digging while standing on his head, but then moving rapidly in the opposite direction when the guard begins marching to freedom. In a few levels, it is necessary to use a falling guard as a bridge to reach an otherwise unreachable area. One subtlety is that if a down movement is initiated while standing on a guard's head, or briefly touching the guard's head during free fall, the consequences are fatal.\n---
+fAdoYWbK6nc | Commodore 64 Longplay [297] Lode Runner (Cart) (EU) | World-of-Longplays | 20240324\nhttp://www.longplays.org
+
+Played by: MadMatty
+
+Lode Runner - developed by Douglas Smith and published by Brøderbund Software, Inc. in 1983.
+
+"SPELLBINDING ACTION!
+You are a highly trained Galactic commando deep in enemy territory. Power hungry leaders of the repressive Bungeling Empire have stolen a fortune in gold from the peace loving people, and you've just discovered their secret underground treasury. Your goal? To recover every last ingot of Bungeling booty. You'll be running, jumping, and climbing heroically, solving perplexing puzzles, and drilling passageways through stone floors and barriers using your laser drill pistol. You'll need more than fleet feet and good looks to get through this mission alive. You'll need your quick wits and brains!"
+
+Fast Action Puzzle Game. Not one of my favourite games but as a game it's ok. This is the cartridge release of the game which contains only 17 unique levels. Once completed the levels roll over and the game goes on and on. The Disk version contains 150 levels but that's way to much for me and would lose interest long before completing. I am left wondering if anything happens if completing 150 levels on this cart version though. I believe the Tape version was released in both 16 and 150 level versions. Also If i play as badly as I have here, the game would be 8-10 hours long!!
+
+The game is a little slower than the disk version as well. I probably have should have played this cart version in ntsc as I don't know if it had a worldwide release. Still, I believe the disk version plays a little faster. The Cart version also includes a level editor for making your own levels which replace the internal levels until the cartridge is reset. It saves the levels on to the cartridge but you can also save to tape/disk if you need more than the 17 slots.
+
+I noticed after recording that the game does have variable game speed using +/- keys as well as being able to dig behind you when using the keyboard. Longplay could probably have been 10-15 mins long had I known in advance.
+
+A sequel exists called Championship Lode runner which I might be more tempted to record as it only has 50 levels.
+
+Disclaimer: Most videos by World of Longplays use SaveStates!\n---
+w-2YOCR4p68 | Commodore C64 - Lode Runner (1983) | The Video Game Museum | 20180308\nDESCRIPTION
+You're a highly trained Galactic Commando, deep in enemy territory. Your mission: to recover a fortune in gold, stolen from the Bungeling people by their power-hungry leaders. You'll be running, jumping, and climbing heroically, solving perplexing puzzles. With your laser pistol, you'll drill passageways through stone floors and barriers. To get through this mission alive, you'll need more than fleet feet and good looks. You'll need your quick wits and brains. And more than just a little luck.\n---

@@ -62,3 +62,4 @@ merge_logs/
 # Local tracked-file snapshots created before commits/merges
 git_snapshots/
 test
+.pi_display_window.json

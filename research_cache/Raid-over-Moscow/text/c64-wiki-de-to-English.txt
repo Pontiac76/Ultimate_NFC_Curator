@@ -1,0 +1,23 @@
+Raid over Moscow — English working translation, C64-Wiki
+Source: https://www.c64-wiki.de/wiki/Raid_over_Moscow
+
+Level 1: SAC Headquarters
+The world map gives the Strategic Air Command an overview of the world and alerts U.S. commanders to nuclear activity. When a Soviet missile launches, its base is highlighted; the target and estimated impact time are shown. Press SPACE to enter the hangar.
+
+Level 2: The Hangar
+The pilot must maneuver the fighter out of the hangar in zero gravity. Joystick left/right controls side thrusters; joystick forward provides thrust. Fire gains altitude. Press F7 to open the hangar door briefly and fly through it. At the SAC headquarters, choose to attack a launch base immediately or bring additional fighters out first.
+
+Level 3: The Attack
+Fly low through enemy territory to avoid radar and reach the missile bases. Avoid enemy fire, tanks, missiles, and heat-seeking cruise missiles. Joystick left/right steers; pulling back raises the aircraft and pushing forward lowers it. Higher difficulty settings allow crashes on ground contact.
+
+Level 4: Missile Silos
+Use the SAC control panel to track missile impact time. Attack the central silo to stop launches from that base. Other control silos can be destroyed for points and extra lives. Aim for the silo's firing slit; the fighter turns blue at the correct altitude. Destroying all silos earns a bonus.
+
+Level 5: The Kremlin
+After destroying the peripheral bases at Leningrad, Minsk, and Saratov, attack Moscow. The player uses a mine launcher against defenders and Kremlin targets. Keep moving to avoid snipers, tanks, and defense towers. Shoot doors; the reactor entrance is white when hit, while ordinary doors turn red. The entrance location is randomized.
+
+Level 6: The Reactor
+A service robot protects the reactor by supplying coolant. Disrupt cooling with disks (frisbee-like projectiles) to destroy the robot. Disks rebound from the back wall and must be caught again. Keep moving and recover disks. The robot becomes faster and more aggressive after hits; four hits destroy one robot. The number of robots depends on difficulty: 2 beginner, 4 advanced, 5 suicidal.
+
+Other notes
+C pauses; CTRL aborts. After about a minute without input, the game enters demo mode. Stage-practice key combinations are version-dependent and may crash, so do not present them as reliable visitor instructions.

@@ -1,0 +1,22 @@
+# Skate or Die! — C64-Wiki English research translation
+Source: https://www.c64-wiki.de/wiki/Skate_or_Die!
+Cache source: ../raw/c64-wiki.html
+
+## Overview
+Skate or Die! was released by Electronic Arts in late 1987. It offers five events, playable alone against three computer opponents of different strengths or with up to seven human players. In the skate shop, use Sign-In to set the number of players, enter names on the keyboard, choose board colors, and view high scores. Choose Go Compete for competition or Go Practice to train. Skate out of the shop and ride down the street for the event you want.
+
+## Events
+- Freestyle: Ride up the ramp and perform tricks before descending, from turns to Ollie Air and Handrail. Timing and precise control matter; failed tricks cause a crash.
+- High Jump: Build speed and height by moving the joystick rapidly. The player gets up to five passes. Press fire at the desired height to record the attempt; missing the timing causes a fall. Circular joystick motions may improve the result.
+- Race: Downhill course. Finish quickly and without damage; jumping ramps and obstacles and passing through or over pipes earns bonus points.
+- Jam: Race through backyards and side streets. Kicks and punches can hit rivals or affect the surroundings. Scores matter as well as speed; the trailing skater may be moved forward with a time penalty if far behind.
+- Pool Joust: One skater carries a paddle and tries to knock down the other during five passes through the pool. The defender gains the paddle by evading five times. The attacker presses fire at the right moment to swing. Both players can delay re-entry at the pool edge.
+
+## Controls
+In downhill events (Jam and Race), choose Regular or Goofy Foot. With Regular, left/right match the viewer's screen directions, down accelerates and up brakes. Goofy reverses left/right and uses up to accelerate and down to brake. With fire held, directions are the same in both modes: down+fire ducks (for tunnels/high barriers); up+fire jumps (needed for many obstacles).
+
+## Other helpful notes
+- The shop owner may offer hints if the joystick is moved around in the shop.
+- All events can be practiced.
+- The game has detailed animated graphics, scrolling in downhill events, event-specific music, and humorous commentary.
+- The C64-Wiki article describes version-specific loading/compatibility quirks. These are intentionally omitted from visitor-facing help.

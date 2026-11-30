@@ -1,0 +1,107 @@
+# Spy Hunter — full English translation of the readable C64-Wiki article
+Source: https://www.c64-wiki.de/wiki/Spy_Hunter (revision 300348)
+This translates the article text, captions, tables, and useful link labels. Navigation, boilerplate, and image-only material are omitted; image captions are translated where present.
+
+## Game information
+Game no. 387. Rating: 7.63 points from 27 votes. Company: Bally Midway / Sega. Publishers: U.S. Gold, Blockbusters, Kixx. Release: 1983. Platform: C64. Genre: racing, overhead view. Mode: single-player. The article lists the SID tune as `/GAMES/S-Z/Spy_Hunter.sid`.
+
+## Description
+As a super-agent, you drive for your life in a turbo-powered car equipped with the latest weapons technology. The road is full of enemy agents whose only aim is to atomize you and your technological marvel.
+
+Maneuver your car at top speed and use all your skills, but watch out for the “Road Lord,” the “Switch Blade,” the “Enforcer,” and the other enemy agents who will try to stop you on land and water. You must destroy them before they destroy you.
+
+## Presentation and graphics
+The article calls the C64 version a very accurate, almost 1:1 conversion of the popular arcade original, including level design, graphics, and sound effects. It notes the unusual control solution: the second joystick in Port 2 can be used to fire the rear weapon.
+
+Image captions: “...the technological marvel is unloaded...” and “...even ‘The Copter,’ the Mad Bomber, is not indestructible...”
+
+## Notes
+### Controls
+The game should be played with the “Dual Control Module” (a holder that joins two joysticks), because the fire buttons on both joysticks are needed.
+
+The joystick in Port 1 controls the car's movement. The joystick in Port 2 provides only the second fire button. Both fire buttons activate weapons:
+- Port 1 fire button: fire the front weapon.
+- Port 2 fire button: fire the rear weapon.
+
+Keyboard controls:
+- I: accelerate.
+- K: slow down.
+- J: left.
+- L: right.
+- A: fire the front weapon.
+- Z: fire the rear weapon.
+
+Additional keys during the game and demo:
+- F7: pause.
+- F1: restart.
+- F3: reset.
+- RESTORE: return to the title screen.
+
+In the demo/menu:
+- K: choose keyboard.
+- J: choose joystick.
+- E: Expert (harder).
+- N: Novice (easier).
+
+### Gameplay
+The game begins when a transporter appears at the bottom of the screen. It drives to the roadside and unloads your agent car, which is equipped with machine guns. You can then control the car.
+
+The terrain changes as the game progresses, both in color and surface. Later you reach a river. Drive your car into a boathouse; it is automatically converted into an amphibious vehicle. You will also encounter bridges and icy roads.
+
+### Weapons
+Whenever a new section of road begins—that is, when the terrain changes—the transporter appears at the roadside. To get new weapons, dock with the transporter: let it pass, then drive into its rear when you are behind it. After a new weapon is installed, your car rolls back out. Available weapons are shown at the lower right of the screen.
+
+Use the Port 1 joystick fire button to shoot the machine gun or missiles; use the Port 2 joystick fire button for smoke or oil. You can also ram opponents off the road with your car.
+
+### Enemy agents
+You will encounter several kinds of enemy. Except for the Road Lord, each has its own weapon:
+- Road Lord: bulletproof; must be rammed off the road.
+- Switch Blade: saws cars into corrugated scrap.
+- Barrel Dumper: dumps barrels in front of the amphibious vehicle.
+- The Enforcer: fires a shotgun.
+- The Copter (Mad Bomber): drops bombs on your vehicle.
+- Doctor Torpedo: fires torpedoes at your amphibious vehicle.
+
+If you leave the road or hit an obstacle, you lose an agent car.
+
+### Points
+Your score is shown at the lower left of the screen. The current high score is shown on the menu screen.
+- Driving on water: 15 points per quarter-screen.
+- Driving on land: 25 points per quarter-screen.
+- Destroying a Road Lord: 150 points.
+- Destroying a Switch Blade: 150 points.
+- Destroying an Enforcer: 500 points.
+- Destroying the Copter (Mad Bomber): 700 points.
+- Destroying a Barrel Dumper: 150 points.
+- Destroying Doctor Torpedo: 500 points.
+- Reaching a boathouse, from either water or land: 1,500 points.
+
+## Solution / strategy
+The machine gun supplied as standard equipment can only be used against enemies in front of you. The article therefore advises obtaining oil or smoke bombs as soon as possible. Missiles are also important because they are very effective against the helicopter.
+
+## Cheats
+No cheat information is provided in this section.
+
+## Ratings
+C64-Wiki users: 7.63 points from 27 votes (rank 219). Other ratings listed: C64Games, 7; Lemon64, 8; Kultboy.com, 8.25; ZZap64, 87% (issue 85/05). The article gives dates and vote counts for some ratings.
+
+## Reviews
+H.T.W.: “I have rarely seen such an accurate and playable conversion of an arcade classic. Back then I even screwed the joysticks together. Hard to believe the things one gets up to...”
+
+Shakermaker303: “A fine game with various possibilities. Top-notch and appealing for its release year. Nobody had ever told me about the possibility of using a second weapon—I should have had an instruction manual back then :-)”
+
+## Miscellaneous
+The article includes cover art and a transcription of the theme music. It says the theme is three-part only in measures 4–7, two-part afterward, and single-part from measure 27 onward. The notes are offered as a PDF and in ABC music notation; the score was reconstructed by logging all SID write accesses.
+
+## High scores
+Top score by Colt Seavers:
+- Colt Seavers: 66,790 (21 October 2010)
+- Shakermaker303: 47,340 (4 May 2025)
+- FXXS: 44,660 (2 July 2014)
+- TheRyk: 39,430 (23 March 2011)
+- Robotron2084: 37,310 (20 January 2010)
+- Keule: 31,775 (6 January 2022)
+- Werner: 26,915 (3 October 2008)
+
+## Web links listed by the article
+Wikipedia: Spy Hunter; C64Games.de game no. 468; Lemon64 game no. 2435; Gamebase64 game no. 7263; Kultboy.com review no. 2997; ZZap64 review; Archive.org C64 game-video archive; YouTube gameplay recording.

@@ -1,0 +1,18 @@
+# Sonic the Hedgehog (C64) — English research translation
+Source: https://www.c64-wiki.de/wiki/Sonic_the_Hedgehog
+Original HTML: ../raw/c64-wiki.html
+
+## Description / hardware context
+Sonic first appeared on the Mega Drive in 1991. Sega's later Master System and Game Gear versions use the same title but differ in some respects from the original. Andreas Varga released a C64 port of the 8-bit Master System version at the end of 2021. Because the C64's CPU is slower and the game is not read from a cartridge ROM, performance was a challenge. The port uses a REU instead of relying on standard hardware; at least 256 KB of additional REU memory is required. The Master System has a larger color palette, while the C64 version uses its 16 standard colors. The article says the C64 result compares well with the Sega original and runs nearly as fast as the PAL console version. NTSC C64 systems are notably stressed; C128 systems have no significant performance problems. The player character uses two hi-res and two multicolor sprites.
+
+## Story
+The Master System story text follows Sonic as he tries to stop Dr. Robotnik, who has imprisoned animals in robots and hidden the Chaos Emeralds. Sonic must collect the emeralds and free the animals.
+
+## Controls (article's brief labels; exact mapping should be checked against the included instructions/game)
+Joystick directions cover looking up/down and moving left/right. Fire performs the jump and Super Sonic Spin attack. A short tap while running makes Sonic curl into a ball; do not hold it. The article's compact control table is ambiguous about exact direction/action pairing, so verify before presenting a full key map.
+
+## Power-ups and bonus stage
+The article has sections on power-ups and the bonus panel. Screenshots/captions mention teleporters and a bonus level likened to pinball. Refer to the original section and verify item effects before writing detailed advice.
+
+## Credits and date
+The article identifies Andreas Varga as the port author and notes an end-of-2021 release. This strongly supports a recent release within the last decade. It describes the port as based on the 8-bit Master System version, not the Mega Drive version, so do not call it a 1:1 Mega Drive port without qualification.

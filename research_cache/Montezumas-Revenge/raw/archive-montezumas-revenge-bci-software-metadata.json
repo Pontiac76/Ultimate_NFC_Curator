@@ -1,0 +1,283 @@
+{
+  "alternate_locations": {
+    "servers": [
+      {
+        "server": "dn720006.ca.archive.org",
+        "dir": "/0/items/montezumas-revenge-bci-software"
+      }
+    ],
+    "workable": [
+      {
+        "server": "dn720006.ca.archive.org",
+        "dir": "/0/items/montezumas-revenge-bci-software"
+      }
+    ]
+  },
+  "created": 1795839480,
+  "d1": "ia601507.us.archive.org",
+  "d2": "ia801507.us.archive.org",
+  "dir": "/8/items/montezumas-revenge-bci-software",
+  "files": [
+    {
+      "name": "Montezuma's_Revenge_BCI_Software.pdf",
+      "source": "original",
+      "mtime": "1669943654",
+      "size": "452450",
+      "md5": "d555656afc6e5cbf0a80fac47106f393",
+      "crc32": "7672ec41",
+      "sha1": "fb497221df540ab8fdb4729d2b1edeaede12b0ba",
+      "format": "Image Container PDF",
+      "viruscheck": "1669943993"
+    },
+    {
+      "name": "Montezuma's_Revenge_BCI_Software_chocr.html.gz",
+      "source": "derivative",
+      "ocr": "tesseract 5.2.0-1-gc42a",
+      "ocr_parameters": "-l eng",
+      "ocr_module_version": "0.0.18",
+      "ocr_detected_script": "Latin",
+      "ocr_detected_script_conf": "1.0000",
+      "ocr_detected_lang": "en",
+      "ocr_detected_lang_conf": "1.0000",
+      "format": "chOCR",
+      "original": "Montezuma's_Revenge_BCI_Software_jp2.zip",
+      "mtime": "1669944021",
+      "size": "65565",
+      "md5": "80ec9a8027fbe80c6dbcb5c85ff35dec",
+      "crc32": "cb8ba9e8",
+      "sha1": "1a149f24470b0f35398b003580d47c3bee92a312"
+    },
+    {
+      "name": "Montezuma's_Revenge_BCI_Software_djvu.txt",
+      "source": "derivative",
+      "format": "DjVuTXT",
+      "original": "Montezuma's_Revenge_BCI_Software_djvu.xml",
+      "mtime": "1669944053",
+      "size": "4889",
+      "md5": "8620f4482af449d59a1eab6957f7528f",
+      "crc32": "8440fa27",
+      "sha1": "32f249ee6fde7b50da1809211ae18bf409182876"
+    },
+    {
+      "name": "Montezuma's_Revenge_BCI_Software_djvu.xml",
+      "source": "derivative",
+      "format": "Djvu XML",
+      "original": "Montezuma's_Revenge_BCI_Software_hocr.html",
+      "mtime": "1669944037",
+      "size": "66959",
+      "md5": "0c0bc7ba2fa486eded92377e7a469709",
+      "crc32": "99148361",
+      "sha1": "0af1d12b5e7ebdf92b3fbeaf04e2dfbd91c5672f"
+    },
+    {
+      "name": "Montezuma's_Revenge_BCI_Software_hocr.html",
+      "source": "derivative",
+      "hocr_char_to_word_module_version": "1.1.0",
+      "hocr_char_to_word_hocr_version": "1.1.15",
+      "ocr_parameters": "-l eng",
+      "ocr_module_version": "0.0.18",
+      "ocr_detected_script": "Latin",
+      "ocr_detected_script_conf": "1.0000",
+      "ocr_detected_lang": "en",
+      "ocr_detected_lang_conf": "1.0000",
+      "format": "hOCR",
+      "original": "Montezuma's_Revenge_BCI_Software_chocr.html.gz",
+      "mtime": "1669944031",
+      "size": "127564",
+      "md5": "a7c63921f755e2c68769b46fc9d0a88f",
+      "crc32": "579f28e3",
+      "sha1": "f8dda2b71b05839a5ab48365c894ae57fa928439"
+    },
+    {
+      "name": "Montezuma's_Revenge_BCI_Software_hocr_pageindex.json.gz",
+      "source": "derivative",
+      "hocr_pageindex_module_version": "1.0.0",
+      "hocr_pageindex_hocr_version": "1.1.15",
+      "format": "OCR Page Index",
+      "original": "Montezuma's_Revenge_BCI_Software_hocr.html",
+      "mtime": "1669944039",
+      "size": "82",
+      "md5": "bda1b8875547292eb3f04d473d6c1166",
+      "crc32": "a88e117f",
+      "sha1": "031bc3249c2c24b5d0daa37522193f43ac6bb711"
+    },
+    {
+      "name": "Montezuma's_Revenge_BCI_Software_hocr_searchtext.txt.gz",
+      "source": "derivative",
+      "hocr_fts_text_module_version": "1.1.0",
+      "hocr_fts_text_hocr_version": "1.1.15",
+      "word_conf_0_10": "16",
+      "word_conf_11_20": "6",
+      "word_conf_21_30": "5",
+      "word_conf_31_40": "7",
+      "word_conf_41_50": "8",
+      "word_conf_51_60": "9",
+      "word_conf_61_70": "3",
+      "word_conf_71_80": "17",
+      "word_conf_81_90": "39",
+      "word_conf_91_100": "703",
+      "format": "OCR Search Text",
+      "original": "Montezuma's_Revenge_BCI_Software_hocr.html",
+      "mtime": "1669944046",
+      "size": "2213",
+      "md5": "987a96236875335a56954ada50c5cb3e",
+      "crc32": "5c7e1008",
+      "sha1": "cab99ff1cbdb66957c40647b809f5becddc66454"
+    },
+    {
+      "name": "Montezuma's_Revenge_BCI_Software_jp2.zip",
+      "source": "derivative",
+      "format": "Single Page Processed JP2 ZIP",
+      "original": "Montezuma's_Revenge_BCI_Software.pdf",
+      "mtime": "1669944005",
+      "size": "967866",
+      "md5": "6b89e0ae573ae07099c99ede1ddcdfd4",
+      "crc32": "4ef2af2f",
+      "sha1": "2eb34cb9c3fe87453c13b151d932a3ebd571e05c",
+      "filecount": "4"
+    },
+    {
+      "name": "Montezuma's_Revenge_BCI_Software_page_numbers.json",
+      "source": "derivative",
+      "format": "Page Numbers JSON",
+      "original": "Montezuma's_Revenge_BCI_Software_djvu.xml",
+      "mtime": "1669944057",
+      "size": "649",
+      "md5": "3b75108e0913138fa279400c777f3bc8",
+      "crc32": "92c2b06a",
+      "sha1": "7ff437bb2d630be73de393d7fb446e97c594f53a"
+    },
+    {
+      "name": "Montezuma's_Revenge_BCI_Software_scandata.xml",
+      "source": "derivative",
+      "format": "Scandata",
+      "original": "Montezuma's_Revenge_BCI_Software_djvu.xml",
+      "mtime": "1669944055",
+      "size": "1519",
+      "md5": "2d49f2d230d1c4be31ddf7b1f62127a6",
+      "crc32": "73a9c541",
+      "sha1": "fd67b90b0b02ff70d3fe3626d1c1da7909c129cb"
+    },
+    {
+      "name": "Montezuma's_Revenge_BCI_Software_text.pdf",
+      "source": "derivative",
+      "pdf_module_version": "0.0.20",
+      "format": "Additional Text PDF",
+      "original": "Montezuma's_Revenge_BCI_Software_page_numbers.json",
+      "mtime": "1669944064",
+      "size": "178798",
+      "md5": "991b78f3bec16924cdff42ebde241d2f",
+      "crc32": "edd785ca",
+      "sha1": "bbe21e157c3be4b9d2b92dbdb546dbc94f9404aa"
+    },
+    {
+      "name": "__ia_thumb.jpg",
+      "source": "original",
+      "mtime": "1669944076",
+      "size": "7598",
+      "md5": "c09bdfc2ab54b357ec1ab3e2f60be57f",
+      "crc32": "22ce6413",
+      "sha1": "f233d4da7b1ef079e97db563b934d36d5a042f3f",
+      "format": "Item Tile",
+      "rotation": "0"
+    },
+    {
+      "name": "montezumas-revenge-bci-software_archive.torrent",
+      "source": "metadata",
+      "btih": "d409af2d359aef1a25b07acbbcfbe274cd6c1fdc",
+      "mtime": "1767851935",
+      "size": "2672",
+      "md5": "a433b18e198c327fef1a385f75a920a4",
+      "crc32": "5a3fe053",
+      "sha1": "e0a7ea28c7aa31abe4e756cb4b5b3f62afc386f0",
+      "format": "Archive BitTorrent"
+    },
+    {
+      "name": "montezumas-revenge-bci-software_files.xml",
+      "source": "original",
+      "format": "Metadata",
+      "md5": "1672aa37cfc0aaf2e6c5d57064af9b2b",
+      "summation": "md5"
+    },
+    {
+      "name": "montezumas-revenge-bci-software_meta.sqlite",
+      "source": "original",
+      "mtime": "1669943676",
+      "size": "20480",
+      "md5": "56edf17ea8d2c61cd8fea3c7f8f2ce63",
+      "crc32": "1eb4a65a",
+      "sha1": "4b70d395f2426c91fbfcc5023367507bccad4a30",
+      "format": "Metadata"
+    },
+    {
+      "name": "montezumas-revenge-bci-software_meta.xml",
+      "source": "original",
+      "mtime": "1767851933",
+      "size": "1956",
+      "md5": "a02a24204162b1d99b12ef8d41801002",
+      "crc32": "0d39d64f",
+      "sha1": "12429e4ab72c7d220fe4fdd5caa1eb133b27dc7f",
+      "format": "Metadata"
+    }
+  ],
+  "files_count": 16,
+  "item_last_updated": 1767851935,
+  "item_size": 1901260,
+  "metadata": {
+    "identifier": "montezumas-revenge-bci-software",
+    "mediatype": "texts",
+    "collection": [
+      "manuals_various",
+      "manuals"
+    ],
+    "creator": "BCI Software",
+    "description": "BCI Software's Montezuma's Revenge manual for the Apple II, Commodore 64, IBM-PC and Atari 8-bit computers.",
+    "language": "eng",
+    "scanner": "Internet Archive HTML5 Uploader 1.7.0",
+    "subject": [
+      "BCI",
+      "Software",
+      "Montezuma's",
+      "Revenge",
+      "manual",
+      "Atari",
+      "8-bit",
+      "400",
+      "800",
+      "1200XL",
+      "800XL",
+      "130XE",
+      "XEGS",
+      "XE",
+      "XL",
+      "IBM-PC",
+      "Apple II",
+      "IIe",
+      "IIc",
+      "Commodore 64",
+      "C64"
+    ],
+    "title": "BCI Software's Montezuma's Revenge Manual",
+    "uploader": "atari_5200@sbcglobal.net",
+    "publicdate": "2022-12-02 01:14:29",
+    "addeddate": "2022-12-02 01:14:29",
+    "curation": "[curator]validator@archive.org[/curator][date]20221202011953[/date][comment]checked for malware[/comment]",
+    "identifier-access": "http://archive.org/details/montezumas-revenge-bci-software",
+    "identifier-ark": "ark:/13960/s2grfnfwp4r",
+    "ppi": "300",
+    "ocr": "tesseract 5.2.0-1-gc42a",
+    "ocr_parameters": "-l eng",
+    "ocr_module_version": "0.0.18",
+    "ocr_detected_script": "Latin",
+    "ocr_detected_script_conf": "1.0000",
+    "ocr_detected_lang": "en",
+    "ocr_detected_lang_conf": "1.0000",
+    "pdf_module_version": "0.0.20"
+  },
+  "server": "ia601507.us.archive.org",
+  "uniq": 1819513175,
+  "workable_servers": [
+    "ia601507.us.archive.org",
+    "ia801507.us.archive.org"
+  ]
+}

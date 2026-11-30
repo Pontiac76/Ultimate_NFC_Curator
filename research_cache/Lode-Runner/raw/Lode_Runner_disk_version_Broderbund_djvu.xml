@@ -1,0 +1,5154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE DjVuXML>
+<DjVuXML>
+<BODY>
+<documentData>
+<paragraphStyles>
+<paragraphStyle align="Left" fixedLineSpacing="0" id="{FFFFFFFF-FFFF-FFFF-FFFF-FFFFFFFFFFFF}" leftIndent="0" mainFontStyleId="{FFFFFFFF-FFFF-FFFF-FFFF-FFFFFFFFFFFE}" name="Body text|1" rightIndent="0" role="text" startIndent="0">
+<fontStyle baseFont="1" ff="Times New Roman" fs="10" id="{FFFFFFFF-FFFF-FFFF-FFFF-FFFFFFFFFFFE}"/>
+</paragraphStyle>
+<paragraphStyle align="Left" fixedLineSpacing="1" id="{00000039-0027-B179-364F-CCC3098F00A7}" leftIndent="0" lineSpacing="3530" mainFontStyleId="{0000003A-0027-B17B-364F-0D28B83D2D32}" name="Heading #1|1" rightIndent="0" role="heading" roleLevel="1" startIndent="0">
+<fontStyle baseFont="1" ff="Default Metrics Font" fs="53" id="{0000003A-0027-B17B-364F-0D28B83D2D32}" italic="1" scaling="1500"/>
+<fontStyle bold="1" ff="Default Metrics Font" fs="49" id="{0000003F-0027-C283-364F-D4A4EC8CE11A}" italic="1"/>
+<fontStyle ff="Default Metrics Font" fs="53" id="{00000040-0027-C292-364F-BE082A2FC395}" italic="1" scaling="1500"/>
+<fontStyle color="16777215" ff="Default Metrics Font" fs="53" id="{00000045-0027-C2F6-364F-E100AD0C2F70}" italic="1" scaling="1500"/>
+<fontStyle bold="1" color="16777215" ff="Default Metrics Font" fs="49" id="{00000046-0027-C2FF-364F-A1CC95FCA22B}" italic="1"/>
+<fontStyle bold="1" ff="Default Metrics Font" fs="49" id="{00000049-0027-C563-364F-E1F009A5B84B}" italic="1"/>
+<fontStyle color="16777215" ff="Default Metrics Font" fs="53" id="{0000004A-0027-C56E-364F-49994BF6A57B}" italic="1" scaling="1500"/>
+<fontStyle bold="1" color="16777215" ff="Default Metrics Font" fs="49" id="{0000004B-0027-C575-364F-674747FC43E9}" italic="1"/>
+<fontStyle ff="Default Metrics Font" fs="52" id="{000000B8-0037-2FBE-364F-3CA58D7FE623}" italic="1" scaling="1200"/>
+<fontStyle color="16777215" ff="Default Metrics Font" fs="52" id="{000000BB-0037-3049-364F-851F3F2D9D9A}" italic="1" scaling="1200"/>
+</paragraphStyle>
+<paragraphStyle align="Center" before="1700" fixedLineSpacing="1" id="{00000041-0027-C299-364F-9C245BD69676}" leftIndent="0" lineSpacing="1272" mainFontStyleId="{00000042-0027-C29A-364F-B50146539181}" name="Body text|2" rightIndent="0" role="text" startIndent="0">
+<fontStyle baseFont="1" ff="Default Metrics Font" fs="10" id="{00000042-0027-C29A-364F-B50146539181}" italic="1"/>
+<fontStyle ff="Default Metrics Font" fs="10" id="{00000043-0027-C2C5-364F-53B48817E11F}" italic="1"/>
+<fontStyle ff="Default Metrics Font" fs="8" id="{00000044-0027-C2DB-364F-DBB5C3C742A4}" italic="1"/>
+<fontStyle color="16777215" ff="Default Metrics Font" fs="10" id="{00000047-0027-C309-364F-72572CB8ABBD}" italic="1"/>
+<fontStyle color="16777215" ff="Default Metrics Font" fs="8" id="{00000048-0027-C31A-364F-39FE72C21553}" italic="1"/>
+<fontStyle ff="Default Metrics Font" fs="8" id="{0000004C-0027-C594-364F-27B641536EEC}" italic="1"/>
+<fontStyle color="16777215" ff="Default Metrics Font" fs="10" id="{0000004D-0027-C5AD-364F-11A8EA836A00}" italic="1"/>
+<fontStyle color="16777215" ff="Default Metrics Font" fs="8" id="{0000004E-0027-C5B6-364F-D64BF0DFF0A8}" italic="1"/>
+<fontStyle ff="Default Metrics Font" fs="12" id="{000000B9-0037-2FEA-364F-62E4D9244C8B}" italic="1"/>
+<fontStyle color="16777215" ff="Default Metrics Font" fs="12" id="{000000BC-0037-3070-364F-DB332B66E177}" italic="1"/>
+<fontStyle ff="Default Metrics Font" fs="19" id="{000000E8-0050-4722-364F-EA2D0587764D}"/>
+<fontStyle ff="Default Metrics Font" fs="9.5" id="{000000E9-0050-4748-364F-D956C18DC752}"/>
+<fontStyle bold="1" ff="Default Metrics Font" fs="10" id="{000000EA-0050-47B0-364F-B5A93917A5E9}"/>
+<fontStyle bold="1" ff="Default Metrics Font" fs="10.5" id="{000000EB-0050-48A6-364F-A2FC24C5BC07}" italic="1"/>
+<fontStyle ff="Default Metrics Font" fs="10.5" id="{000000EC-0050-48CB-364F-8993C15B98AC}" italic="1"/>
+<fontStyle color="16777215" ff="Default Metrics Font" fs="19" id="{000000EE-0050-4B23-364F-12E2A6D3706D}"/>
+<fontStyle color="16777215" ff="Default Metrics Font" fs="9.5" id="{000000EF-0050-4B52-364F-2625175F3DBC}"/>
+<fontStyle bold="1" color="16777215" ff="Default Metrics Font" fs="10" id="{000000F0-0050-4B95-364F-48DFB96CA575}"/>
+<fontStyle color="16777215" ff="Default Metrics Font" fs="10.5" id="{000000F1-0050-4C2B-364F-742E093589A1}" italic="1"/>
+<fontStyle bold="1" color="16777215" ff="Default Metrics Font" fs="10.5" id="{000000F2-0050-4C37-364F-E24823BB0D2C}" italic="1"/>
+</paragraphStyle>
+<paragraphStyle align="Left" fixedLineSpacing="1" id="{000000B3-0037-1F53-364F-5908434196E2}" leftIndent="0" lineSpacing="700" mainFontStyleId="{000000B4-0037-1F55-364F-FDB6C268B224}" name="Header or footer|1" rightIndent="0" role="rt" startIndent="0">
+<fontStyle baseFont="1" ff="Default Metrics Font" fs="9" id="{000000B4-0037-1F55-364F-FDB6C268B224}"/>
+<fontStyle ff="Default Metrics Font" fs="9" id="{000000BA-0037-301D-364F-48381751E177}"/>
+<fontStyle color="16777215" ff="Default Metrics Font" fs="9" id="{000000BD-0037-30C0-364F-EB1E1C789D03}"/>
+<fontStyle color="16777215" ff="Default Metrics Font" fs="9" id="{000000C3-0037-3305-364F-28AFD80F23FC}"/>
+<fontStyle ff="Default Metrics Font" fs="9" id="{000000ED-0050-4A7D-364F-BF82D9C40950}"/>
+<fontStyle color="16777215" ff="Default Metrics Font" fs="9" id="{000000F3-0050-4D75-364F-0B1F0EB1F27E}"/>
+</paragraphStyle>
+<paragraphStyle align="Left" fixedLineSpacing="1" id="{000000BF-0037-32D9-364F-FF6C6B16BD4C}" leftIndent="0" lineSpacing="3220" mainFontStyleId="{000000C0-0037-32DB-364F-8D426BCC6F08}" name="Heading #1|2" rightIndent="0" role="heading" roleLevel="1" startIndent="0">
+<fontStyle baseFont="1" ff="Default Metrics Font" fs="52" id="{000000C0-0037-32DB-364F-8D426BCC6F08}" italic="1" scaling="1200"/>
+<fontStyle ff="Default Metrics Font" fs="53" id="{000000C1-0037-32E5-364F-664B3C91B11D}" italic="1" scaling="1500"/>
+<fontStyle color="16777215" ff="Default Metrics Font" fs="52" id="{000000C2-0037-32EE-364F-089C3B2514D9}" italic="1" scaling="1200"/>
+</paragraphStyle>
+<paragraphStyle after="1000" align="Left" fixedLineSpacing="1" id="{000000F5-0050-69EA-364F-F2BFC0AB2C65}" leftIndent="0" lineSpacing="1370" mainFontStyleId="{000000F6-0050-69ED-364F-21A0932AD51C}" name="Body text|3" rightIndent="0" role="text" startIndent="0">
+<fontStyle baseFont="1" ff="Default Metrics Font" fs="19" id="{000000F6-0050-69ED-364F-21A0932AD51C}"/>
+<fontStyle ff="Default Metrics Font" fs="10" id="{000000F7-0050-69FB-364F-CBB765EE7372}" italic="1"/>
+<fontStyle color="16777215" ff="Default Metrics Font" fs="19" id="{000000F8-0050-6A03-364F-1A7E91283083}"/>
+<fontStyle ff="Default Metrics Font" fs="9.5" id="{0000032B-00A7-21AA-364F-7499BF5D1AC6}"/>
+<fontStyle ff="Default Metrics Font" fs="18" id="{0000032C-00A7-21B4-364F-5762844768E5}"/>
+<fontStyle color="16777215" ff="Default Metrics Font" fs="18" id="{0000032D-00A7-21BB-364F-0C8F58BDE0A5}"/>
+</paragraphStyle>
+<paragraphStyle after="1000" align="Justified" before="1000" fixedLineSpacing="1" id="{000000F9-0050-6A13-364F-A74F9C4B8513}" leftIndent="0" lineSpacing="1080" mainFontStyleId="{000000FA-0050-6A14-364F-2C77D3EC23FF}" name="Body text|4" rightIndent="0" role="text" startIndent="0">
+<fontStyle baseFont="1" ff="Default Metrics Font" fs="9.5" id="{000000FA-0050-6A14-364F-2C77D3EC23FF}"/>
+<fontStyle ff="Default Metrics Font" fs="10" id="{000000FB-0050-6A1C-364F-52449FE56E74}" italic="1"/>
+<fontStyle color="16777215" ff="Default Metrics Font" fs="9.5" id="{000000FC-0050-6A24-364F-02392C67279F}"/>
+<fontStyle bold="1" ff="Default Metrics Font" fs="10" id="{000000FD-0050-6A3F-364F-D9411D6A694D}"/>
+<fontStyle bold="1" color="16777215" ff="Default Metrics Font" fs="10" id="{000000FE-0050-6A48-364F-ED109C895B21}"/>
+<fontStyle ff="Default Metrics Font" fs="10.5" id="{00000139-006D-BC58-364F-F4238EB93B6D}"/>
+<fontStyle ff="Default Metrics Font" fs="11" id="{0000013A-006D-BDEE-364F-FD4D747A65B9}" italic="1"/>
+<fontStyle ff="Default Metrics Font" fs="10.5" id="{0000013B-006D-BDFF-364F-08634B9B81B7}" italic="1"/>
+<fontStyle color="16777215" ff="Default Metrics Font" fs="10.5" id="{0000013D-006D-BF54-364F-BC7AE2BE95A1}"/>
+<fontStyle color="16777215" ff="Default Metrics Font" fs="10.5" id="{0000013E-006D-C04C-364F-7489C40242FF}" italic="1"/>
+<fontStyle color="16777215" ff="Default Metrics Font" fs="11" id="{0000013F-006D-C056-364F-70404CE4BAB1}" italic="1"/>
+<fontStyle ff="Default Metrics Font" fs="10" id="{0000027F-008D-5B31-364F-D6AF561425F7}"/>
+<fontStyle color="16777215" ff="Default Metrics Font" fs="10" id="{00000283-008D-5E7E-364F-91759F37F5F9}"/>
+<fontStyle ff="Default Metrics Font" fs="18" id="{00000326-00A7-0B20-364F-4B8AE98107F9}"/>
+<fontStyle ff="Default Metrics Font" fs="12" id="{00000327-00A7-0BFB-364F-47BDF00661C5}"/>
+<fontStyle ff="Default Metrics Font" fs="19" id="{00000328-00A7-0C8A-364F-2773B1514CA3}" italic="1"/>
+<fontStyle color="16777215" ff="Default Metrics Font" fs="18" id="{00000329-00A7-0DDA-364F-D630A3A416E5}"/>
+<fontStyle color="16777215" ff="Default Metrics Font" fs="12" id="{0000032A-00A7-0E8B-364F-FB0248624E35}"/>
+<fontStyle ff="Default Metrics Font" fs="13" id="{00000430-00F1-8A52-364F-E468FD07E765}" scaling="1500"/>
+<fontStyle ff="Default Metrics Font" fs="6.5" id="{00000431-00F1-8A8A-364F-7BE171E16150}"/>
+<fontStyle ff="Default Metrics Font" fs="26" id="{00000432-00F1-8B22-364F-35A0ED89E232}" italic="1"/>
+<fontStyle color="16777215" ff="Default Metrics Font" fs="13" id="{00000433-00F1-8D43-364F-3B4E9F8537F0}" scaling="1500"/>
+<fontStyle color="16777215" ff="Default Metrics Font" fs="6.5" id="{00000434-00F1-8D6D-364F-EDB4C49B4576}"/>
+<fontStyle color="16777215" ff="Default Metrics Font" fs="26" id="{00000435-00F1-8DDA-364F-6C29DE6A30C5}" italic="1"/>
+<fontStyle bold="1" ff="Default Metrics Font" fs="9" id="{000004A4-0137-BBB7-364F-1FAE49B27A24}"/>
+<fontStyle ff="Default Metrics Font" fs="9.5" id="{000004A5-0137-BBF3-364F-72ED26F15838}" italic="1" scaling="1500"/>
+<fontStyle bold="1" color="16777215" ff="Default Metrics Font" fs="9" id="{000004A6-0137-BDB6-364F-7C5740975D7E}"/>
+<fontStyle color="16777215" ff="Default Metrics Font" fs="9.5" id="{000004A7-0137-BDEF-364F-42F3DA112580}" italic="1" scaling="1500"/>
+</paragraphStyle>
+<paragraphStyle align="Left" before="1000" fixedLineSpacing="1" id="{000000FF-0050-6AC5-364F-9D87997074BC}" leftIndent="0" lineSpacing="1416" mainFontStyleId="{00000100-0050-6AC6-364F-6FC6000EAB6E}" name="Body text|5" rightIndent="0" role="text" startIndent="0">
+<fontStyle baseFont="1" bold="1" ff="Default Metrics Font" fs="10" id="{00000100-0050-6AC6-364F-6FC6000EAB6E}"/>
+<fontStyle ff="Default Metrics Font" fs="10" id="{00000101-0050-6ACE-364F-82ADA7AE14CE}" italic="1"/>
+<fontStyle bold="1" color="16777215" ff="Default Metrics Font" fs="10" id="{00000102-0050-6AD6-364F-4DED0F6B5778}"/>
+<fontStyle ff="Default Metrics Font" fs="9.5" id="{0000032E-00A7-220F-364F-61B6D5045BEC}"/>
+<fontStyle ff="Default Metrics Font" fs="10" id="{0000032F-00A7-2216-364F-E956EE31B83C}"/>
+<fontStyle color="16777215" ff="Default Metrics Font" fs="10" id="{00000330-00A7-221C-364F-672DD6268AF0}"/>
+</paragraphStyle>
+<paragraphStyle after="1000" align="Justified" before="1000" fixedLineSpacing="1" id="{00000103-0050-6B05-364F-B8458955CEE4}" leftIndent="0" lineSpacing="1128" mainFontStyleId="{00000104-0050-6B06-364F-766B6C0FDBE0}" name="Body text|6" rightIndent="0" role="text" startIndent="0">
+<fontStyle baseFont="1" ff="Default Metrics Font" fs="10.5" id="{00000104-0050-6B06-364F-766B6C0FDBE0}" italic="1"/>
+<fontStyle ff="Default Metrics Font" fs="10" id="{00000105-0050-6B0E-364F-CB4AA6CB5851}" italic="1"/>
+<fontStyle bold="1" ff="Default Metrics Font" fs="10.5" id="{00000106-0050-6B23-364F-39DBFFE08913}" italic="1"/>
+<fontStyle color="16777215" ff="Default Metrics Font" fs="10.5" id="{00000107-0050-6B2A-364F-AED701BD4258}" italic="1"/>
+<fontStyle bold="1" color="16777215" ff="Default Metrics Font" fs="10.5" id="{00000108-0050-6B30-364F-36FA9DBF4F6C}" italic="1"/>
+<fontStyle ff="Default Metrics Font" fs="9.5" id="{00000141-006D-DE7D-364F-A0FF82B87827}"/>
+<fontStyle ff="Default Metrics Font" fs="11" id="{00000142-006D-DE87-364F-A534A288F237}" italic="1"/>
+<fontStyle color="16777215" ff="Default Metrics Font" fs="11" id="{00000143-006D-DE91-364F-2966C0ED6903}" italic="1"/>
+</paragraphStyle>
+<paragraphStyle align="Justified" fixedLineSpacing="1" id="{00000131-006D-20F4-364F-4C0520DA744E}" leftIndent="0" lineSpacing="1104" mainFontStyleId="{00000132-006D-20F6-364F-F4CF4C746D1D}" name="Heading #2|1" rightIndent="0" role="heading" roleLevel="2" startIndent="0">
+<fontStyle baseFont="1" ff="Default Metrics Font" fs="10" id="{00000132-006D-20F6-364F-F4CF4C746D1D}" spacing="10"/>
+<fontStyle ff="Default Metrics Font" fs="10" id="{00000138-006D-BC2E-364F-D5F5011ABEB6}" spacing="10"/>
+<fontStyle color="16777215" ff="Default Metrics Font" fs="10" id="{0000013C-006D-BF39-364F-A2ED1878A5ED}" spacing="10"/>
+<fontStyle color="16777215" ff="Default Metrics Font" fs="10" id="{00000144-006D-DEAD-364F-ECD94338BDFD}" spacing="10"/>
+</paragraphStyle>
+<paragraphStyle align="Justified" fixedLineSpacing="1" id="{00000280-008D-5DB9-364F-B100F5E76DC3}" leftIndent="0" lineSpacing="984" mainFontStyleId="{00000281-008D-5DBA-364F-AC1068BD7826}" name="Table caption|1" rightIndent="0" role="tableCaption" startIndent="0">
+<fontStyle baseFont="1" ff="Default Metrics Font" fs="9" id="{00000281-008D-5DBA-364F-AC1068BD7826}"/>
+<fontStyle ff="Default Metrics Font" fs="9" id="{00000282-008D-5DCC-364F-78F0F7828AD6}"/>
+<fontStyle color="16777215" ff="Default Metrics Font" fs="9" id="{00000284-008D-5FCA-364F-C1CCA917E0CE}"/>
+<fontStyle color="16777215" ff="Default Metrics Font" fs="9" id="{00000285-008D-71C7-364F-0E91CF03793C}"/>
+</paragraphStyle>
+<paragraphStyle align="Center" fixedLineSpacing="1" id="{000004A8-0137-D71B-364F-9AE7C56344DA}" leftIndent="0" lineSpacing="1944" mainFontStyleId="{000004A9-0137-D71E-364F-8F6388D81602}" name="Body text|7" rightIndent="0" role="text" startIndent="0">
+<fontStyle baseFont="1" bold="1" ff="Default Metrics Font" fs="9" id="{000004A9-0137-D71E-364F-8F6388D81602}"/>
+<fontStyle ff="Default Metrics Font" fs="9.5" id="{000004AA-0137-D72B-364F-FC88EF227948}"/>
+<fontStyle bold="1" color="16777215" ff="Default Metrics Font" fs="9" id="{000004AB-0137-D733-364F-5AF69F9B8DFC}"/>
+<fontStyle ff="Default Metrics Font" fs="9" id="{000004CE-0154-4DBC-364F-32D058AD1C12}"/>
+<fontStyle color="16777215" ff="Default Metrics Font" fs="9" id="{000004CF-0154-4DC4-364F-8F8E8B419175}"/>
+</paragraphStyle>
+<paragraphStyle align="Justified" fixedLineSpacing="1" id="{000004AC-0137-D752-364F-19D0F0F3E115}" leftIndent="0" lineSpacing="1176" mainFontStyleId="{000004AD-0137-D753-364F-737BFD38DE41}" name="Body text|8" rightIndent="0" role="text" startIndent="1400">
+<fontStyle baseFont="1" ff="Default Metrics Font" fs="9.5" id="{000004AD-0137-D753-364F-737BFD38DE41}"/>
+<fontStyle ff="Default Metrics Font" fs="9.5" id="{000004AE-0137-D75C-364F-126EA49A46BA}" italic="1" scaling="1500"/>
+<fontStyle color="16777215" ff="Default Metrics Font" fs="9.5" id="{000004AF-0137-D762-364F-9C43438C65BC}"/>
+<fontStyle color="16777215" ff="Default Metrics Font" fs="9.5" id="{000004B0-0137-D767-364F-D4C0B2735B40}" italic="1" scaling="1500"/>
+<fontStyle ff="Default Metrics Font" fs="9" id="{000004CA-0154-30A7-364F-7278B103EA32}"/>
+<fontStyle ff="Default Metrics Font" fs="8.5" id="{000004CB-0154-30C9-364F-4275B6E7F801}"/>
+<fontStyle color="16777215" ff="Default Metrics Font" fs="9" id="{000004CC-0154-335C-364F-94DC96833F6E}"/>
+<fontStyle color="16777215" ff="Default Metrics Font" fs="8.5" id="{000004CD-0154-3368-364F-E5ADFDEF8270}"/>
+<fontStyle ff="Default Metrics Font" fs="19" id="{00000502-0168-CD75-364F-83160A15CC34}" italic="1"/>
+<fontStyle ff="Default Metrics Font" fs="28" id="{00000503-0168-CD8E-364F-4FB40195515B}" scaling="700"/>
+<fontStyle ff="Default Metrics Font" fs="7.5" id="{00000504-0168-CDB5-364F-37C0D4DC982A}"/>
+<fontStyle color="16777215" ff="Default Metrics Font" fs="19" id="{00000505-0168-CE32-364F-122E9916ED6F}" italic="1"/>
+<fontStyle color="16777215" ff="Default Metrics Font" fs="28" id="{00000506-0168-CE3C-364F-F9A2EB107876}" scaling="700"/>
+<fontStyle color="16777215" ff="Default Metrics Font" fs="7.5" id="{00000507-0168-CE58-364F-50FB8C5B1158}"/>
+</paragraphStyle>
+<paragraphStyle after="1600" align="Center" fixedLineSpacing="1" id="{00000508-0168-D1F5-364F-8F600C91F65D}" leftIndent="0" lineSpacing="1220" mainFontStyleId="{00000509-0168-D1F7-364F-EC2D1EC009B6}" name="Body text|9" rightIndent="0" role="text" startIndent="0">
+<fontStyle baseFont="1" ff="Default Metrics Font" fs="19" id="{00000509-0168-D1F7-364F-EC2D1EC009B6}" italic="1"/>
+<fontStyle ff="Default Metrics Font" fs="9.5" id="{0000050A-0168-D202-364F-EA1BE48431D1}"/>
+<fontStyle color="16777215" ff="Default Metrics Font" fs="19" id="{0000050B-0168-D209-364F-F32A74DF3AEC}" italic="1"/>
+</paragraphStyle>
+<paragraphStyle align="Center" before="1600" fixedLineSpacing="1" id="{0000050C-0168-D215-364F-558AE8E1E5F9}" leftIndent="0" lineSpacing="2040" mainFontStyleId="{0000050D-0168-D216-364F-39755945064F}" name="Body text|10" rightIndent="0" role="text" startIndent="0">
+<fontStyle baseFont="1" ff="Default Metrics Font" fs="28" id="{0000050D-0168-D216-364F-39755945064F}" scaling="700"/>
+<fontStyle ff="Default Metrics Font" fs="9.5" id="{0000050E-0168-D21D-364F-A2F27CC0B285}"/>
+<fontStyle color="16777215" ff="Default Metrics Font" fs="28" id="{0000050F-0168-D224-364F-769CA05A20D1}" scaling="700"/>
+</paragraphStyle>
+<paragraphStyle align="Center" fixedLineSpacing="1" id="{00000510-0168-D22F-364F-2C14FBA0F335}" leftIndent="0" lineSpacing="888" mainFontStyleId="{00000511-0168-D230-364F-8C48C07429A5}" name="Body text|11" rightIndent="0" role="text" startIndent="0">
+<fontStyle baseFont="1" ff="Default Metrics Font" fs="7.5" id="{00000511-0168-D230-364F-8C48C07429A5}"/>
+<fontStyle ff="Default Metrics Font" fs="9.5" id="{00000512-0168-D237-364F-6D621AC7A720}"/>
+<fontStyle color="16777215" ff="Default Metrics Font" fs="7.5" id="{00000513-0168-D23D-364F-164912930AC4}"/>
+</paragraphStyle>
+</paragraphStyles>
+</documentData>
+<OBJECT data="file://localhost//var/tmp/autoclean/derive/lode-runner-disk-version-broderbund/Lode_Runner_disk_version_Broderbund.djvu" height="2088" type="image/x.djvu" usemap="Lode_Runner_disk_version_Broderbund_0000.djvu" width="1555">
+<PARAM name="PAGE" value="Lode_Runner_disk_version_Broderbund_0000.djvu"/>
+<PARAM name="DPI" value="300"/>
+<HIDDENTEXT>
+<PAGECOLUMN></PAGECOLUMN>
+<PAGECOLUMN>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="154,335,626,183,334">Lode</WORD>
+<WORD coords="654,339,1398,187,335">Funner.</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+</PAGECOLUMN>
+<PAGECOLUMN>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="395,1814,448,1778,1814">An</WORD>
+<WORD coords="459,1816,584,1778,1815">Action</WORD>
+<WORD coords="598,1816,706,1778,1815">Game</WORD>
+<WORD coords="717,1816,790,1779,1815">and</WORD>
+<WORD coords="803,1817,910,1778,1816">Game</WORD>
+<WORD coords="925,1816,1115,1778,1815">Generator</WORD>
+</LINE>
+<LINE>
+<WORD coords="438,1869,502,1832,1868">For</WORD>
+<WORD coords="514,1870,849,1832,1869">Commodore/Atari</WORD>
+<WORD coords="861,1878,1067,1832,1869">Computers</WORD>
+</LINE>
+<LINE>
+<WORD coords="630,1923,712,1891,1922">DISK</WORD>
+<WORD coords="724,1923,876,1891,1922">VERSION</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+</PAGECOLUMN>
+<PAGECOLUMN>
+<separator thickness="5" type="Black">
+<start x="172" y="624"/>
+<end x="267" y="624"/>
+</separator>
+</PAGECOLUMN>
+<PAGECOLUMN>
+<separator thickness="5" type="Black">
+<start x="172" y="642"/>
+<end x="269" y="642"/>
+</separator>
+</PAGECOLUMN>
+<PAGECOLUMN>
+<separator thickness="5" type="Black">
+<start x="172" y="679"/>
+<end x="280" y="679"/>
+</separator>
+</PAGECOLUMN>
+<PAGECOLUMN>
+<separator thickness="4" type="Black">
+<start x="172" y="699"/>
+<end x="314" y="699"/>
+</separator>
+</PAGECOLUMN>
+<PAGECOLUMN>
+<separator thickness="5" type="Black">
+<start x="172" y="747"/>
+<end x="280" y="747"/>
+</separator>
+</PAGECOLUMN>
+<PAGECOLUMN>
+<separator thickness="5" type="Black">
+<start x="171" y="769"/>
+<end x="287" y="769"/>
+</separator>
+</PAGECOLUMN>
+<PAGECOLUMN>
+<separator thickness="5" type="Black">
+<start x="171" y="795"/>
+<end x="314" y="795"/>
+</separator>
+</PAGECOLUMN>
+<PAGECOLUMN>
+<separator thickness="5" type="Black">
+<start x="172" y="820"/>
+<end x="295" y="820"/>
+</separator>
+</PAGECOLUMN>
+<PAGECOLUMN>
+<separator thickness="7" type="Black">
+<start x="171" y="846"/>
+<end x="296" y="846"/>
+</separator>
+</PAGECOLUMN>
+<PAGECOLUMN>
+<separator thickness="6" type="Black">
+<start x="1043" y="1000"/>
+<end x="1213" y="1000"/>
+</separator>
+</PAGECOLUMN>
+<PAGECOLUMN>
+<separator thickness="5" type="Black">
+<start x="766" y="1487"/>
+<end x="1033" y="1487"/>
+</separator>
+</PAGECOLUMN>
+<PAGECOLUMN>
+<separator thickness="9" type="Black">
+<start x="782" y="1519"/>
+<end x="1111" y="1519"/>
+</separator>
+</PAGECOLUMN>
+</HIDDENTEXT>
+</OBJECT>
+<MAP name="Lode_Runner_disk_version_Broderbund_0000.djvu"/>
+<OBJECT data="file://localhost//var/tmp/autoclean/derive/lode-runner-disk-version-broderbund/Lode_Runner_disk_version_Broderbund.djvu" height="2088" type="image/x.djvu" usemap="Lode_Runner_disk_version_Broderbund_0001.djvu" width="1550">
+<PARAM name="PAGE" value="Lode_Runner_disk_version_Broderbund_0001.djvu"/>
+<PARAM name="DPI" value="300"/>
+<HIDDENTEXT>
+<PAGECOLUMN></PAGECOLUMN>
+</HIDDENTEXT>
+</OBJECT>
+<MAP name="Lode_Runner_disk_version_Broderbund_0001.djvu"/>
+<OBJECT data="file://localhost//var/tmp/autoclean/derive/lode-runner-disk-version-broderbund/Lode_Runner_disk_version_Broderbund.djvu" height="2088" type="image/x.djvu" usemap="Lode_Runner_disk_version_Broderbund_0002.djvu" width="1550">
+<PARAM name="PAGE" value="Lode_Runner_disk_version_Broderbund_0002.djvu"/>
+<PARAM name="DPI" value="300"/>
+<HIDDENTEXT>
+<PAGECOLUMN>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="185,510,641,366,510">Lade</WORD>
+<WORD coords="665,510,1385,366,510">Runner</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="429,592,484,554,592">An</WORD>
+<WORD coords="494,593,620,554,592">Action</WORD>
+<WORD coords="632,593,742,553,592">Game</WORD>
+<WORD coords="752,593,825,554,592">and</WORD>
+<WORD coords="837,593,946,553,592">Game</WORD>
+<WORD coords="959,592,1149,553,591">Generator</WORD>
+</LINE>
+<LINE>
+<WORD coords="654,658,703,609,648">by</WORD>
+<WORD coords="709,658,810,609,647">Doug</WORD>
+<WORD coords="817,648,923,608,647">Smith</WORD>
+</LINE>
+<LINE>
+<WORD coords="529,702,756,662,700">Commodore</WORD>
+<WORD coords="766,701,808,664,700">64</WORD>
+<WORD coords="818,701,900,663,700">Disk</WORD>
+<WORD coords="912,701,1048,663,700">Version</WORD>
+</LINE>
+<LINE>
+<WORD coords="638,765,940,717,754">byDaneBigham</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+</PAGECOLUMN>
+<PAGECOLUMN></PAGECOLUMN>
+<PAGECOLUMN>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="1405,1983,1416,1954,1983">i</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+</PAGECOLUMN>
+<PAGECOLUMN>
+<separator thickness="7" type="Black">
+<start x="726" y="1100"/>
+<end x="881" y="1100"/>
+</separator>
+</PAGECOLUMN>
+<PAGECOLUMN>
+<separator thickness="6" type="Black">
+<start x="799" y="1311"/>
+<end x="958" y="1311"/>
+</separator>
+</PAGECOLUMN>
+<PAGECOLUMN>
+<separator thickness="13" type="Black">
+<start x="391" y="1487"/>
+<end x="1153" y="1487"/>
+</separator>
+</PAGECOLUMN>
+<PAGECOLUMN>
+<separator thickness="7" type="Black">
+<start x="588" y="1099"/>
+<end x="689" y="1099"/>
+</separator>
+</PAGECOLUMN>
+<PAGECOLUMN>
+<separator thickness="9" type="Black">
+<start x="565" y="1066"/>
+<end x="565" y="1252"/>
+</separator>
+</PAGECOLUMN>
+<PAGECOLUMN>
+<separator thickness="9" type="Black">
+<start x="578" y="1066"/>
+<end x="578" y="1237"/>
+</separator>
+</PAGECOLUMN>
+<PAGECOLUMN>
+<separator thickness="6" type="Black">
+<start x="698" y="991"/>
+<end x="698" y="1375"/>
+</separator>
+</PAGECOLUMN>
+<PAGECOLUMN>
+<separator thickness="8" type="Black">
+<start x="717" y="992"/>
+<end x="717" y="1343"/>
+</separator>
+</PAGECOLUMN>
+<PAGECOLUMN>
+<separator thickness="8" type="Black">
+<start x="965" y="992"/>
+<end x="965" y="1129"/>
+</separator>
+</PAGECOLUMN>
+<PAGECOLUMN>
+<separator thickness="9" type="Black">
+<start x="966" y="1238"/>
+<end x="966" y="1457"/>
+</separator>
+</PAGECOLUMN>
+<PAGECOLUMN>
+<separator thickness="9" type="Black">
+<start x="983" y="1238"/>
+<end x="983" y="1457"/>
+</separator>
+</PAGECOLUMN>
+<PAGECOLUMN>
+<separator thickness="7" type="Black">
+<start x="1090" y="1238"/>
+<end x="1090" y="1353"/>
+</separator>
+</PAGECOLUMN>
+<PAGECOLUMN>
+<separator thickness="8" type="Black">
+<start x="1123" y="925"/>
+<end x="1123" y="1061"/>
+</separator>
+</PAGECOLUMN>
+<PAGECOLUMN>
+<separator thickness="6" type="Black">
+<start x="1127" y="1130"/>
+<end x="1127" y="1250"/>
+</separator>
+</PAGECOLUMN>
+<PAGECOLUMN>
+<separator thickness="6" type="Black">
+<start x="1138" y="925"/>
+<end x="1138" y="1061"/>
+</separator>
+</PAGECOLUMN>
+<PAGECOLUMN>
+<separator thickness="12" type="Dotted">
+<start x="739" y="997"/>
+<end x="947" y="997"/>
+</separator>
+</PAGECOLUMN>
+<PAGECOLUMN>
+<separator thickness="16" type="Dotted">
+<start x="729" y="1014"/>
+<end x="957" y="1014"/>
+</separator>
+</PAGECOLUMN>
+<PAGECOLUMN>
+<separator thickness="13" type="Dotted">
+<start x="988" y="1030"/>
+<end x="1105" y="1030"/>
+</separator>
+</PAGECOLUMN>
+<PAGECOLUMN>
+<separator thickness="15" type="Dotted">
+<start x="996" y="1049"/>
+<end x="1115" y="1049"/>
+</separator>
+</PAGECOLUMN>
+<PAGECOLUMN>
+<separator thickness="14" type="Dotted">
+<start x="725" y="1208"/>
+<end x="852" y="1208"/>
+</separator>
+</PAGECOLUMN>
+<PAGECOLUMN>
+<separator thickness="16" type="Dotted">
+<start x="730" y="1227"/>
+<end x="852" y="1227"/>
+</separator>
+</PAGECOLUMN>
+<PAGECOLUMN>
+<separator thickness="14" type="Dotted">
+<start x="388" y="1349"/>
+<end x="680" y="1349"/>
+</separator>
+</PAGECOLUMN>
+<PAGECOLUMN>
+<separator thickness="15" type="Dotted">
+<start x="399" y="1369"/>
+<end x="697" y="1369"/>
+</separator>
+</PAGECOLUMN>
+<PAGECOLUMN>
+<separator thickness="18" type="Dotted">
+<start x="401" y="1468"/>
+<end x="1147" y="1468"/>
+</separator>
+</PAGECOLUMN>
+</HIDDENTEXT>
+</OBJECT>
+<MAP name="Lode_Runner_disk_version_Broderbund_0002.djvu"/>
+<OBJECT data="file://localhost//var/tmp/autoclean/derive/lode-runner-disk-version-broderbund/Lode_Runner_disk_version_Broderbund.djvu" height="2088" type="image/x.djvu" usemap="Lode_Runner_disk_version_Broderbund_0003.djvu" width="1550">
+<PARAM name="PAGE" value="Lode_Runner_disk_version_Broderbund_0003.djvu"/>
+<PARAM name="DPI" value="300"/>
+<HIDDENTEXT>
+<PAGECOLUMN>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="325,146,665,86,144">PLAYING</WORD>
+<WORD coords="683,144,837,88,144">THE</WORD>
+<WORD coords="855,144,1087,86,144">GAME</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="116,244,187,211,243">You</WORD>
+<WORD coords="205,244,263,219,243">are</WORD>
+<WORD coords="279,244,301,219,244">a</WORD>
+<WORD coords="315,244,465,211,243">Galactic</WORD>
+<WORD coords="480,244,695,210,243">Commando</WORD>
+<WORD coords="709,251,801,211,243">deep</WORD>
+<WORD coords="817,242,846,211,242">in</WORD>
+<WORD coords="862,251,985,218,242">enemy</WORD>
+<WORD coords="999,250,1150,210,241">territory.</WORD>
+<WORD coords="1169,242,1284,210,241">Power</WORD>
+<WORD coords="1299,249,1423,210,240">hungry</WORD>
+</LINE>
+<LINE>
+<WORD coords="118,289,254,257,288">leaders</WORD>
+<WORD coords="272,289,307,257,288">of</WORD>
+<WORD coords="323,289,381,257,288">the</WORD>
+<WORD coords="401,297,594,257,288">repressive</WORD>
+<WORD coords="614,297,799,257,288">Bungeling</WORD>
+<WORD coords="820,297,950,256,287">Empire</WORD>
+<WORD coords="970,288,1057,256,287">have</WORD>
+<WORD coords="1076,288,1186,256,287">stolen</WORD>
+<WORD coords="1205,288,1226,262,288">a</WORD>
+<WORD coords="1243,287,1374,255,286">fortune</WORD>
+<WORD coords="1393,285,1423,254,285">in</WORD>
+</LINE>
+<LINE>
+<WORD coords="116,343,193,303,334">gold</WORD>
+<WORD coords="205,335,288,303,334">from</WORD>
+<WORD coords="300,335,357,303,334">the</WORD>
+<WORD coords="372,343,493,303,334">people</WORD>
+<WORD coords="507,343,550,302,335">by</WORD>
+<WORD coords="564,335,685,309,334">means</WORD>
+<WORD coords="698,335,732,302,334">of</WORD>
+<WORD coords="745,335,924,302,334">excessive</WORD>
+<WORD coords="935,334,1003,302,333">fast</WORD>
+<WORD coords="1014,334,1093,302,333">food</WORD>
+<WORD coords="1105,334,1213,303,333">taxes.</WORD>
+<WORD coords="1227,333,1315,301,332">Your</WORD>
+<WORD coords="1325,332,1423,299,331">task?</WORD>
+</LINE>
+<LINE>
+<WORD coords="116,381,164,348,380">To</WORD>
+<WORD coords="185,381,332,348,380">infiltrate</WORD>
+<WORD coords="353,381,442,348,380">each</WORD>
+<WORD coords="462,381,495,348,380">of</WORD>
+<WORD coords="518,381,584,348,380">150</WORD>
+<WORD coords="603,381,756,348,380">different</WORD>
+<WORD coords="774,388,927,350,379">treasury</WORD>
+<WORD coords="947,384,1071,354,379">rooms,</WORD>
+<WORD coords="1093,379,1205,347,378">evade</WORD>
+<WORD coords="1223,379,1281,347,378">the</WORD>
+<WORD coords="1300,386,1424,345,377">deadly</WORD>
+</LINE>
+<LINE>
+<WORD coords="118,434,302,394,425">Bungeling</WORD>
+<WORD coords="317,434,454,394,425">guards,</WORD>
+<WORD coords="471,426,538,394,425">and</WORD>
+<WORD coords="555,426,693,401,425">recover</WORD>
+<WORD coords="707,433,806,401,425">every</WORD>
+<WORD coords="820,426,919,393,425">chest</WORD>
+<WORD coords="934,425,967,394,424">of</WORD>
+<WORD coords="983,433,1164,393,424">Bungeling</WORD>
+<WORD coords="1179,432,1289,392,424">booty.</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="117,517,178,484,516">TO</WORD>
+<WORD coords="197,517,352,484,516">START</WORD>
+</LINE>
+<LINE>
+<WORD coords="119,575,404,542,574">Commodore:</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="118,620,203,588,619">Turn</WORD>
+<WORD coords="217,620,262,595,619">on</WORD>
+<WORD coords="277,620,351,588,619">disk</WORD>
+<WORD coords="365,620,464,588,619">drive.</WORD>
+<WORD coords="480,620,587,587,619">When</WORD>
+<WORD coords="602,620,676,587,619">disk</WORD>
+<WORD coords="689,619,777,587,618">drive</WORD>
+<WORD coords="792,627,879,587,619">busy</WORD>
+<WORD coords="895,627,968,587,618">light</WORD>
+<WORD coords="981,626,1070,593,618">goes</WORD>
+<WORD coords="1084,623,1140,586,617">off,</WORD>
+<WORD coords="1156,618,1255,586,617">insert</WORD>
+<WORD coords="1269,617,1343,585,616">disk</WORD>
+<WORD coords="1357,617,1424,585,616">and</WORD>
+</LINE>
+<LINE>
+<WORD coords="119,665,215,634,664">close</WORD>
+<WORD coords="231,665,321,634,664">drive</WORD>
+<WORD coords="336,665,429,633,664">door.</WORD>
+<WORD coords="446,665,531,633,664">Turn</WORD>
+<WORD coords="546,665,592,640,664">on</WORD>
+<WORD coords="607,672,782,635,664">computer</WORD>
+<WORD coords="796,665,863,632,664">and</WORD>
+<WORD coords="880,664,1026,632,663">monitor.</WORD>
+<WORD coords="1043,671,1133,632,662">Type</WORD>
+<WORD coords="1151,663,1265,631,662">LOAD</WORD>
+<WORD coords="1283,661,1377,630,661">&quot;LR&quot;</WORD>
+<WORD coords="1380,668,1388,654,668">&gt;</WORD>
+<WORD coords="1391,662,1423,630,661">8.</WORD>
+</LINE>
+<LINE>
+<WORD coords="119,711,230,679,710">When</WORD>
+<WORD coords="260,710,404,678,710">READY</WORD>
+<WORD coords="432,719,587,685,710">appears</WORD>
+<WORD coords="613,711,660,685,710">on</WORD>
+<WORD coords="685,711,745,678,710">the</WORD>
+<WORD coords="773,715,911,685,709">screen,</WORD>
+<WORD coords="938,718,1019,679,710">type</WORD>
+<WORD coords="1048,709,1158,677,708">RUN.</WORD>
+<WORD coords="1187,716,1339,676,708">Loading</WORD>
+<WORD coords="1364,707,1425,675,706">will</WORD>
+</LINE>
+<LINE>
+<WORD coords="119,757,286,724,756">continue.</WORD>
+<WORD coords="301,757,390,725,756">After</WORD>
+<WORD coords="403,757,424,732,757">a</WORD>
+<WORD coords="439,757,560,724,756">minute</WORD>
+<WORD coords="574,757,612,731,756">or</WORD>
+<WORD coords="624,761,675,731,756">so,</WORD>
+<WORD coords="690,757,747,724,756">the</WORD>
+<WORD coords="762,764,913,730,755">program</WORD>
+<WORD coords="927,763,1166,722,755">automatically</WORD>
+<WORD coords="1180,762,1300,722,753">begins</WORD>
+<WORD coords="1315,754,1336,729,754">a</WORD>
+<WORD coords="1349,754,1426,721,753">self¬</WORD>
+</LINE>
+<LINE>
+<WORD coords="120,811,253,770,802">playing</WORD>
+<WORD coords="273,803,378,770,802">demo</WORD>
+<WORD coords="397,803,432,770,802">of</WORD>
+<WORD coords="450,803,547,770,802">three</WORD>
+<WORD coords="566,803,719,770,801">different</WORD>
+<WORD coords="741,802,846,769,801">levels</WORD>
+<WORD coords="865,802,899,770,801">of</WORD>
+<WORD coords="919,810,1005,769,800">play.</WORD>
+<WORD coords="1025,801,1143,768,800">Watch</WORD>
+<WORD coords="1162,801,1255,768,799">them</WORD>
+<WORD coords="1273,800,1308,770,799">to</WORD>
+<WORD coords="1328,808,1386,769,799">get</WORD>
+<WORD coords="1406,799,1428,774,799">a</WORD>
+</LINE>
+<LINE>
+<WORD coords="121,848,229,823,847">sense</WORD>
+<WORD coords="245,848,278,816,847">of</WORD>
+<WORD coords="292,856,396,823,847">game</WORD>
+<WORD coords="411,856,496,816,847">play.</WORD>
+<WORD coords="511,848,559,816,847">To</WORD>
+<WORD coords="575,856,674,816,847">begin</WORD>
+<WORD coords="689,856,774,816,847">play,</WORD>
+<WORD coords="790,856,889,822,846">press</WORD>
+<WORD coords="905,855,969,822,846">any</WORD>
+<WORD coords="984,854,1047,815,845">key</WORD>
+<WORD coords="1062,854,1195,814,845">(except</WORD>
+<WORD coords="1209,853,1375,813,844">&quot;Return&quot;)</WORD>
+<WORD coords="1391,845,1428,820,844">or</WORD>
+</LINE>
+<LINE>
+<WORD coords="121,902,209,861,893">push</WORD>
+<WORD coords="220,894,278,861,893">the</WORD>
+<WORD coords="290,902,426,861,892">joystick</WORD>
+<WORD coords="438,893,562,861,892">button.</WORD>
+<WORD coords="576,893,664,860,892">Your</WORD>
+<WORD coords="676,901,787,860,892">player</WORD>
+<WORD coords="797,892,854,860,891">will</WORD>
+<WORD coords="867,893,945,861,892">start</WORD>
+<WORD coords="957,892,990,862,892">to</WORD>
+<WORD coords="1002,892,1098,859,891">flash.</WORD>
+<WORD coords="1114,891,1211,859,890">Move</WORD>
+<WORD coords="1224,899,1305,865,890">your</WORD>
+<WORD coords="1317,898,1429,858,889">player</WORD>
+</LINE>
+<LINE>
+<WORD coords="120,940,158,914,939">or</WORD>
+<WORD coords="170,947,258,907,939">push</WORD>
+<WORD coords="272,939,293,914,939">a</WORD>
+<WORD coords="305,948,442,906,938">joystick</WORD>
+<WORD coords="455,939,569,907,938">button</WORD>
+<WORD coords="580,939,615,909,939">to</WORD>
+<WORD coords="629,947,728,906,938">begin</WORD>
+<WORD coords="741,947,842,913,938">game</WORD>
+<WORD coords="857,939,975,906,937">action.</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="122,1038,353,999,1030">Important:</WORD>
+<WORD coords="378,1030,484,999,1030">When</WORD>
+<WORD coords="507,1038,610,998,1030">using</WORD>
+<WORD coords="627,1038,774,998,1029">joystick</WORD>
+<WORD coords="796,1034,934,998,1029">control,</WORD>
+<WORD coords="958,1029,1005,997,1029">be</WORD>
+<WORD coords="1027,1029,1109,1004,1028">sure</WORD>
+<WORD coords="1131,1037,1218,1003,1027">your</WORD>
+<WORD coords="1232,1036,1379,995,1027">joystick</WORD>
+<WORD coords="1402,1027,1431,995,1027">is</WORD>
+</LINE>
+<LINE>
+<WORD coords="121,1084,274,1044,1075">plugged</WORD>
+<WORD coords="285,1076,351,1044,1075">into</WORD>
+<WORD coords="367,1076,501,1043,1075">Control</WORD>
+<WORD coords="513,1076,590,1044,1075">Port</WORD>
+<WORD coords="601,1075,625,1045,1079">2</WORD>
+<WORD coords="638,1084,710,1043,1075">(not</WORD>
+<WORD coords="727,1083,766,1044,1077">1).</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="122,1167,241,1134,1166">Atari:</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="122,1213,211,1181,1212">After</WORD>
+<WORD coords="225,1221,370,1181,1212">booting,</WORD>
+<WORD coords="386,1213,443,1181,1212">the</WORD>
+<WORD coords="459,1221,613,1187,1212">program</WORD>
+<WORD coords="628,1221,870,1180,1212">automatically</WORD>
+<WORD coords="885,1220,1006,1180,1211">begins</WORD>
+<WORD coords="1021,1212,1042,1186,1212">a</WORD>
+<WORD coords="1056,1220,1264,1179,1210">self-playing</WORD>
+<WORD coords="1278,1211,1382,1178,1210">demo</WORD>
+<WORD coords="1397,1210,1430,1178,1209">of</WORD>
+</LINE>
+<LINE>
+<WORD coords="121,1259,216,1227,1258">three</WORD>
+<WORD coords="230,1259,381,1227,1258">different</WORD>
+<WORD coords="398,1258,501,1227,1257">levels</WORD>
+<WORD coords="517,1259,550,1227,1258">of</WORD>
+<WORD coords="565,1267,649,1226,1258">play.</WORD>
+<WORD coords="666,1258,781,1226,1257">Watch</WORD>
+<WORD coords="796,1258,888,1226,1257">them</WORD>
+<WORD coords="900,1258,934,1228,1258">to</WORD>
+<WORD coords="949,1265,1006,1228,1258">get</WORD>
+<WORD coords="1020,1257,1041,1232,1257">a</WORD>
+<WORD coords="1056,1257,1164,1232,1256">sense</WORD>
+<WORD coords="1178,1257,1211,1225,1256">of</WORD>
+<WORD coords="1226,1264,1328,1232,1255">game</WORD>
+<WORD coords="1344,1264,1429,1224,1255">play.</WORD>
+</LINE>
+<LINE>
+<WORD coords="122,1304,170,1272,1304">To</WORD>
+<WORD coords="190,1312,292,1272,1303">begin</WORD>
+<WORD coords="312,1312,397,1272,1304">play,</WORD>
+<WORD coords="419,1313,521,1279,1303">press</WORD>
+<WORD coords="542,1312,608,1279,1303">any</WORD>
+<WORD coords="626,1312,691,1272,1304">key</WORD>
+<WORD coords="711,1312,846,1272,1303">(except</WORD>
+<WORD coords="865,1311,1033,1271,1303">&quot;Return&quot;)</WORD>
+<WORD coords="1053,1303,1091,1278,1302">or</WORD>
+<WORD coords="1109,1311,1197,1270,1302">push</WORD>
+<WORD coords="1215,1303,1273,1270,1302">the</WORD>
+<WORD coords="1292,1310,1432,1269,1301">joystick</WORD>
+</LINE>
+<LINE>
+<WORD coords="123,1350,246,1318,1350">button.</WORD>
+<WORD coords="260,1351,348,1318,1350">Your</WORD>
+<WORD coords="359,1359,471,1318,1349">player</WORD>
+<WORD coords="479,1349,536,1318,1349">will</WORD>
+<WORD coords="550,1350,627,1320,1349">start</WORD>
+<WORD coords="639,1350,673,1320,1350">to</WORD>
+<WORD coords="684,1350,780,1318,1349">flash.</WORD>
+<WORD coords="795,1350,892,1317,1349">Move</WORD>
+<WORD coords="905,1358,986,1324,1349">your</WORD>
+<WORD coords="996,1358,1107,1317,1348">player</WORD>
+<WORD coords="1117,1349,1155,1324,1348">or</WORD>
+<WORD coords="1165,1357,1252,1316,1348">push</WORD>
+<WORD coords="1265,1348,1286,1323,1348">a</WORD>
+<WORD coords="1297,1357,1433,1315,1347">joystick</WORD>
+</LINE>
+<LINE>
+<WORD coords="123,1397,238,1364,1396">button</WORD>
+<WORD coords="251,1397,286,1366,1397">to</WORD>
+<WORD coords="301,1405,401,1364,1396">begin</WORD>
+<WORD coords="416,1405,519,1371,1396">game</WORD>
+<WORD coords="535,1397,655,1364,1396">action.</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="125,1488,385,1455,1487">KEYBOARD</WORD>
+<WORD coords="403,1488,694,1454,1487">COMMANDS:</WORD>
+<WORD coords="816,1487,1042,1453,1486">JOYSTICK</WORD>
+<WORD coords="1060,1487,1348,1452,1485">COMMANDS:</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="126,1532,134,1501,1532">I</WORD>
+<WORD coords="200,1528,222,1516,1530">=</WORD>
+<WORD coords="237,1533,336,1508,1532">move</WORD>
+<WORD coords="350,1541,395,1508,1534">up</WORD>
+<WORD coords="819,1541,1188,1500,1531">Up/Down/Left/Right</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="126,1578,154,1546,1578">K</WORD>
+<WORD coords="200,1573,222,1561,1575">=</WORD>
+<WORD coords="237,1579,337,1554,1578">move</WORD>
+<WORD coords="350,1579,449,1547,1578">down</WORD>
+<WORD coords="819,1578,936,1546,1577">Button</WORD>
+<WORD coords="950,1572,972,1560,1574">=</WORD>
+<WORD coords="989,1585,1048,1545,1576">Dig</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="125,1624,145,1592,1624">J</WORD>
+<WORD coords="201,1618,222,1607,1620">=</WORD>
+<WORD coords="238,1624,336,1599,1623">move</WORD>
+<WORD coords="351,1624,403,1592,1623">left</WORD>
+</LINE>
+<LINE>
+<WORD coords="127,1667,149,1637,1667">L</WORD>
+<WORD coords="201,1663,223,1651,1665">=</WORD>
+<WORD coords="238,1669,336,1643,1668">move</WORD>
+<WORD coords="352,1676,429,1636,1667">right</WORD>
+</LINE>
+<LINE>
+<WORD coords="127,1714,152,1682,1714">U</WORD>
+<WORD coords="201,1708,223,1696,1711">=</WORD>
+<WORD coords="236,1721,290,1681,1713">dig</WORD>
+<WORD coords="306,1713,358,1681,1712">left</WORD>
+</LINE>
+<LINE>
+<WORD coords="126,1759,157,1726,1759">O</WORD>
+<WORD coords="201,1753,223,1742,1756">=</WORD>
+<WORD coords="237,1767,290,1727,1758">dig</WORD>
+<WORD coords="306,1767,384,1727,1758">right</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+</PAGECOLUMN>
+<PAGECOLUMN>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="144,1976,163,1948,1976">2</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+</PAGECOLUMN>
+<PAGECOLUMN></PAGECOLUMN>
+</HIDDENTEXT>
+</OBJECT>
+<MAP name="Lode_Runner_disk_version_Broderbund_0003.djvu"/>
+<OBJECT data="file://localhost//var/tmp/autoclean/derive/lode-runner-disk-version-broderbund/Lode_Runner_disk_version_Broderbund.djvu" height="2088" type="image/x.djvu" usemap="Lode_Runner_disk_version_Broderbund_0004.djvu" width="1550">
+<PARAM name="PAGE" value="Lode_Runner_disk_version_Broderbund_0004.djvu"/>
+<PARAM name="DPI" value="300"/>
+<HIDDENTEXT>
+<PAGECOLUMN>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="115,117,248,84,116">GAME</WORD>
+<WORD coords="266,116,400,84,116">PLAY:</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="114,163,162,131,163">To</WORD>
+<WORD coords="179,171,350,131,162">complete</WORD>
+<WORD coords="368,163,389,138,163">a</WORD>
+<WORD coords="407,168,503,130,162">level,</WORD>
+<WORD coords="521,171,586,138,162">you</WORD>
+<WORD coords="607,162,695,132,161">must</WORD>
+<WORD coords="713,162,830,130,161">collect</WORD>
+<WORD coords="849,162,888,129,161">all</WORD>
+<WORD coords="905,162,961,129,161">the</WORD>
+<WORD coords="980,169,1057,129,160">gold</WORD>
+<WORD coords="1074,161,1194,129,160">chests</WORD>
+<WORD coords="1212,159,1242,128,159">in</WORD>
+<WORD coords="1260,160,1281,135,160">a</WORD>
+<WORD coords="1299,160,1418,134,159">scene.</WORD>
+</LINE>
+<LINE>
+<WORD coords="114,209,223,177,208">When</WORD>
+<WORD coords="239,217,305,183,208">you</WORD>
+<WORD coords="324,213,489,176,208">succeed,</WORD>
+<WORD coords="507,216,572,183,208">you</WORD>
+<WORD coords="592,216,668,183,207">may</WORD>
+<WORD coords="683,208,765,176,207">then</WORD>
+<WORD coords="780,207,877,175,206">climb</WORD>
+<WORD coords="893,207,927,177,207">to</WORD>
+<WORD coords="942,207,999,175,206">the</WORD>
+<WORD coords="1016,214,1074,177,206">top</WORD>
+<WORD coords="1089,206,1123,174,205">of</WORD>
+<WORD coords="1138,206,1195,175,205">the</WORD>
+<WORD coords="1213,206,1335,180,205">screen</WORD>
+<WORD coords="1354,205,1420,173,204">and</WORD>
+</LINE>
+<LINE>
+<WORD coords="115,255,211,224,254">enter</WORD>
+<WORD coords="223,255,281,222,254">the</WORD>
+<WORD coords="298,255,374,224,254">next</WORD>
+<WORD coords="390,255,483,222,253">level.</WORD>
+<WORD coords="500,254,572,222,253">You</WORD>
+<WORD coords="587,253,644,221,253">will</WORD>
+<WORD coords="660,254,735,221,253">also</WORD>
+<WORD coords="749,262,826,221,253">gain</WORD>
+<WORD coords="842,253,953,221,252">bonus</WORD>
+<WORD coords="968,261,1077,220,252">points</WORD>
+<WORD coords="1093,253,1159,220,252">and</WORD>
+<WORD coords="1175,252,1255,227,251">earn</WORD>
+<WORD coords="1271,252,1314,226,251">an</WORD>
+<WORD coords="1331,251,1421,221,250">extra</WORD>
+</LINE>
+<LINE>
+<WORD coords="116,301,165,268,299">life</WORD>
+<WORD coords="178,301,228,268,300">for</WORD>
+<WORD coords="239,300,326,268,299">each</WORD>
+<WORD coords="342,300,422,268,299">level</WORD>
+<WORD coords="435,308,499,275,300">you</WORD>
+<WORD coords="512,307,688,268,299">complete.</WORD>
+<WORD coords="702,300,773,267,299">You</WORD>
+<WORD coords="787,299,865,269,298">start</WORD>
+<WORD coords="876,299,948,267,298">with</WORD>
+<WORD coords="961,299,982,266,299">5</WORD>
+<WORD coords="997,299,1085,266,298">lives.</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="114,392,186,359,391">You</WORD>
+<WORD coords="201,391,259,359,391">will</WORD>
+<WORD coords="273,392,338,366,392">use</WORD>
+<WORD coords="353,400,434,366,391">your</WORD>
+<WORD coords="449,392,537,359,391">laser</WORD>
+<WORD coords="550,392,612,359,390">drill</WORD>
+<WORD coords="627,400,723,358,390">pistol</WORD>
+<WORD coords="736,391,770,360,391">to</WORD>
+<WORD coords="783,391,846,358,390">drill</WORD>
+<WORD coords="861,399,923,358,390">pits</WORD>
+<WORD coords="938,390,1005,358,389">and</WORD>
+<WORD coords="1021,398,1268,364,389">passageways</WORD>
+<WORD coords="1281,397,1420,356,388">through</WORD>
+</LINE>
+<LINE>
+<WORD coords="116,437,202,406,436">brick</WORD>
+<WORD coords="214,437,326,405,436">floors.</WORD>
+<WORD coords="342,437,413,405,436">You</WORD>
+<WORD coords="430,445,506,413,436">may</WORD>
+<WORD coords="519,444,572,406,435">dig</WORD>
+<WORD coords="586,444,726,405,436">through</WORD>
+<WORD coords="739,436,883,405,435">fissured</WORD>
+<WORD coords="897,436,1003,404,435">bricks</WORD>
+<WORD coords="1016,443,1101,404,435">only,</WORD>
+<WORD coords="1118,435,1172,406,434">not</WORD>
+<WORD coords="1184,442,1323,403,434">through</WORD>
+<WORD coords="1338,434,1420,402,433">solid</WORD>
+</LINE>
+<LINE>
+<WORD coords="115,487,280,450,482">surfaces,</WORD>
+<WORD coords="295,483,362,450,482">and</WORD>
+<WORD coords="378,482,473,450,481">holes</WORD>
+<WORD coords="488,482,575,452,481">must</WORD>
+<WORD coords="589,482,632,450,482">be</WORD>
+<WORD coords="645,482,753,450,480">drilled</WORD>
+<WORD coords="768,481,806,449,481">all</WORD>
+<WORD coords="817,482,874,449,481">the</WORD>
+<WORD coords="886,489,959,456,480">way</WORD>
+<WORD coords="971,489,1109,449,480">through</WORD>
+<WORD coords="1121,481,1154,450,480">to</WORD>
+<WORD coords="1168,480,1210,448,480">be</WORD>
+<WORD coords="1226,480,1385,447,479">effective.</WORD>
+<WORD coords="1402,478,1421,447,478">If</WORD>
+</LINE>
+<LINE>
+<WORD coords="115,528,137,503,528">a</WORD>
+<WORD coords="152,536,334,496,527">Bungeling</WORD>
+<WORD coords="348,536,452,496,527">guard</WORD>
+<WORD coords="465,528,538,496,527">falls</WORD>
+<WORD coords="553,528,617,496,527">into</WORD>
+<WORD coords="632,528,653,502,528">a</WORD>
+<WORD coords="667,535,708,495,527">pit</WORD>
+<WORD coords="723,528,788,496,527">and</WORD>
+<WORD coords="802,535,879,497,527">gets</WORD>
+<WORD coords="892,532,996,495,526">stuck,</WORD>
+<WORD coords="1013,527,1031,494,526">it</WORD>
+<WORD coords="1043,526,1099,494,526">will</WORD>
+<WORD coords="1114,526,1257,494,525">become</WORD>
+<WORD coords="1272,526,1347,493,525">safe</WORD>
+<WORD coords="1362,533,1423,493,524">(for</WORD>
+</LINE>
+<LINE>
+<WORD coords="115,574,137,549,574">a</WORD>
+<WORD coords="152,582,314,542,573">moment)</WORD>
+<WORD coords="330,574,380,541,573">for</WORD>
+<WORD coords="393,581,457,548,574">you</WORD>
+<WORD coords="473,574,506,543,574">to</WORD>
+<WORD coords="524,574,580,548,573">run</WORD>
+<WORD coords="595,574,677,548,573">over</WORD>
+<WORD coords="692,578,767,541,572">him;</WORD>
+<WORD coords="782,578,866,541,572">also,</WORD>
+<WORD coords="884,573,927,541,572">he</WORD>
+<WORD coords="941,572,998,540,571">will</WORD>
+<WORD coords="1014,572,1148,540,571">release</WORD>
+<WORD coords="1163,579,1229,547,571">any</WORD>
+<WORD coords="1242,579,1319,539,570">gold</WORD>
+<WORD coords="1335,571,1377,539,570">he</WORD>
+<WORD coords="1394,571,1421,539,570">is</WORD>
+</LINE>
+<LINE>
+<WORD coords="114,628,274,587,618">carrying.</WORD>
+<WORD coords="291,628,363,587,619">Any</WORD>
+<WORD coords="380,619,476,587,618">holes</WORD>
+<WORD coords="491,619,561,587,618">that</WORD>
+<WORD coords="577,627,695,588,618">you&apos;ve</WORD>
+<WORD coords="711,619,820,587,618">drilled</WORD>
+<WORD coords="835,618,892,586,617">will</WORD>
+<WORD coords="908,618,947,586,617">fill</WORD>
+<WORD coords="964,617,992,586,617">in</WORD>
+<WORD coords="1010,626,1109,586,617">again</WORD>
+<WORD coords="1125,618,1208,585,617">after</WORD>
+<WORD coords="1223,617,1244,592,617">a</WORD>
+<WORD coords="1259,625,1372,585,616">period</WORD>
+<WORD coords="1388,617,1421,584,616">of</WORD>
+</LINE>
+<LINE>
+<WORD coords="114,669,206,632,663">time,</WORD>
+<WORD coords="231,664,300,632,663">and</WORD>
+<WORD coords="324,672,454,632,663">guards</WORD>
+<WORD coords="477,672,606,632,663">caught</WORD>
+<WORD coords="630,663,660,632,663">in</WORD>
+<WORD coords="682,664,776,632,662">them</WORD>
+<WORD coords="797,663,898,632,662">when</WORD>
+<WORD coords="921,671,1002,631,662">they</WORD>
+<WORD coords="1026,663,1102,630,661">refill</WORD>
+<WORD coords="1124,661,1183,630,660">will</WORD>
+<WORD coords="1206,662,1260,630,661">die</WORD>
+<WORD coords="1285,661,1353,629,660">and</WORD>
+<WORD coords="1377,660,1421,630,660">be</WORD>
+</LINE>
+<LINE>
+<WORD coords="117,717,330,677,708">replenished</WORD>
+<WORD coords="345,717,387,678,709">by</WORD>
+<WORD coords="402,709,475,684,708">new</WORD>
+<WORD coords="488,717,615,677,708">guards</WORD>
+<WORD coords="629,709,661,679,709">at</WORD>
+<WORD coords="674,709,730,677,708">the</WORD>
+<WORD coords="744,716,801,679,709">top</WORD>
+<WORD coords="814,708,848,676,707">of</WORD>
+<WORD coords="860,708,916,676,707">the</WORD>
+<WORD coords="931,708,1063,683,707">screen.</WORD>
+<WORD coords="1080,707,1127,676,707">Be</WORD>
+<WORD coords="1141,707,1273,675,706">careful:</WORD>
+<WORD coords="1288,707,1421,674,706">Guards</WORD>
+</LINE>
+<LINE>
+<WORD coords="115,755,182,730,754">can</WORD>
+<WORD coords="199,755,298,723,754">climb</WORD>
+<WORD coords="315,755,373,725,755">out</WORD>
+<WORD coords="390,755,424,723,754">of</WORD>
+<WORD coords="442,763,507,722,754">pits</WORD>
+<WORD coords="524,755,594,722,754">that</WORD>
+<WORD coords="610,755,656,722,755">do</WORD>
+<WORD coords="675,755,732,724,754">not</WORD>
+<WORD coords="748,754,845,722,753">close</WORD>
+<WORD coords="863,762,908,728,754">up</WORD>
+<WORD coords="926,754,1055,721,753">around</WORD>
+<WORD coords="1072,753,1173,721,752">them.</WORD>
+<WORD coords="1192,753,1281,720,752">Your</WORD>
+<WORD coords="1297,760,1420,720,751">player,</WORD>
+</LINE>
+<LINE>
+<WORD coords="117,806,284,769,800">however,</WORD>
+<WORD coords="302,801,426,770,800">cannot</WORD>
+<WORD coords="442,801,539,768,800">climb</WORD>
+<WORD coords="554,801,611,770,801">out</WORD>
+<WORD coords="626,800,660,768,799">of</WORD>
+<WORD coords="676,808,739,768,799">pits</WORD>
+<WORD coords="756,800,821,768,799">and</WORD>
+<WORD coords="837,799,894,767,798">will</WORD>
+<WORD coords="909,800,963,767,799">die</WORD>
+<WORD coords="980,798,999,767,798">if</WORD>
+<WORD coords="1013,807,1154,767,798">trapped</WORD>
+<WORD coords="1171,798,1199,766,798">in</WORD>
+<WORD coords="1217,798,1237,773,798">a</WORD>
+<WORD coords="1253,806,1295,766,797">pit</WORD>
+<WORD coords="1309,798,1379,766,797">that</WORD>
+<WORD coords="1396,798,1422,765,797">is</WORD>
+</LINE>
+<LINE>
+<WORD coords="116,855,190,815,845">only</WORD>
+<WORD coords="204,847,225,822,847">a</WORD>
+<WORD coords="238,855,343,815,845">single</WORD>
+<WORD coords="357,846,442,815,845">brick</WORD>
+<WORD coords="453,846,548,814,845">wide.</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="116,937,188,905,936">You</WORD>
+<WORD coords="204,937,262,905,936">will</WORD>
+<WORD coords="281,938,389,905,937">notice</WORD>
+<WORD coords="406,937,476,905,936">that</WORD>
+<WORD coords="492,945,569,905,936">gold</WORD>
+<WORD coords="586,937,706,905,936">chests</WORD>
+<WORD coords="722,937,848,904,936">carried</WORD>
+<WORD coords="865,944,907,904,937">by</WORD>
+<WORD coords="923,943,1046,911,935">enemy</WORD>
+<WORD coords="1063,943,1188,904,935">guards</WORD>
+<WORD coords="1204,935,1313,910,935">cease</WORD>
+<WORD coords="1329,935,1363,904,935">to</WORD>
+<WORD coords="1379,934,1423,902,934">be</WORD>
+</LINE>
+<LINE>
+<WORD coords="117,983,243,951,982">visible.</WORD>
+<WORD coords="261,982,281,951,981">If</WORD>
+<WORD coords="295,991,361,958,982">you</WORD>
+<WORD coords="378,983,464,951,982">have</WORD>
+<WORD coords="481,990,599,951,981">picked</WORD>
+<WORD coords="615,990,659,957,982">up</WORD>
+<WORD coords="675,982,713,951,981">all</WORD>
+<WORD coords="727,982,783,951,981">the</WORD>
+<WORD coords="798,982,912,950,981">visible</WORD>
+<WORD coords="927,989,1004,949,980">gold</WORD>
+<WORD coords="1019,981,1063,956,980">on</WORD>
+<WORD coords="1077,981,1134,949,980">the</WORD>
+<WORD coords="1149,981,1271,955,980">screen</WORD>
+<WORD coords="1287,980,1352,948,979">and</WORD>
+<WORD coords="1367,980,1424,948,979">the</WORD>
+</LINE>
+<LINE>
+<WORD coords="119,1028,236,996,1027">ladder</WORD>
+<WORD coords="254,1036,388,996,1027">leading</WORD>
+<WORD coords="405,1028,440,998,1028">to</WORD>
+<WORD coords="458,1028,516,996,1027">the</WORD>
+<WORD coords="536,1028,613,998,1027">next</WORD>
+<WORD coords="633,1028,717,995,1027">level</WORD>
+<WORD coords="737,1027,801,995,1027">has</WORD>
+<WORD coords="821,1027,877,997,1026">not</WORD>
+<WORD coords="894,1035,949,997,1027">yet</WORD>
+<WORD coords="969,1034,1144,994,1026">appeared</WORD>
+<WORD coords="1162,1026,1199,1001,1025">or</WORD>
+<WORD coords="1215,1033,1281,1001,1026">you</WORD>
+<WORD coords="1300,1026,1424,995,1024">cannot</WORD>
+</LINE>
+<LINE>
+<WORD coords="119,1074,221,1042,1073">reach</WORD>
+<WORD coords="236,1074,294,1042,1073">the</WORD>
+<WORD coords="311,1074,388,1043,1073">next</WORD>
+<WORD coords="405,1074,488,1041,1073">level</WORD>
+<WORD coords="505,1081,548,1041,1074">by</WORD>
+<WORD coords="563,1081,715,1041,1072">climbing</WORD>
+<WORD coords="729,1073,764,1043,1073">to</WORD>
+<WORD coords="778,1073,835,1041,1072">the</WORD>
+<WORD coords="852,1081,985,1040,1072">highest</WORD>
+<WORD coords="1001,1080,1071,1042,1071">part</WORD>
+<WORD coords="1087,1072,1120,1040,1071">of</WORD>
+<WORD coords="1135,1072,1191,1040,1071">the</WORD>
+<WORD coords="1208,1076,1339,1046,1070">screen,</WORD>
+<WORD coords="1357,1071,1425,1046,1070">one</WORD>
+</LINE>
+<LINE>
+<WORD coords="118,1120,155,1094,1119">or</WORD>
+<WORD coords="168,1120,259,1094,1119">more</WORD>
+<WORD coords="271,1119,305,1088,1119">of</WORD>
+<WORD coords="317,1120,373,1088,1119">the</WORD>
+<WORD coords="386,1127,511,1087,1119">guards</WORD>
+<WORD coords="525,1119,552,1087,1119">is</WORD>
+<WORD coords="565,1120,622,1087,1118">still</WORD>
+<WORD coords="634,1127,779,1087,1118">carrying</WORD>
+<WORD coords="792,1126,877,1086,1118">gold.</WORD>
+<WORD coords="891,1118,962,1086,1118">You</WORD>
+<WORD coords="977,1118,1064,1088,1118">must</WORD>
+<WORD coords="1075,1126,1146,1088,1117">trap</WORD>
+<WORD coords="1156,1118,1211,1085,1117">the</WORD>
+<WORD coords="1224,1125,1349,1085,1116">guards</WORD>
+<WORD coords="1362,1116,1391,1085,1116">in</WORD>
+<WORD coords="1405,1117,1426,1091,1117">a</WORD>
+</LINE>
+<LINE>
+<WORD coords="119,1174,161,1133,1165">pit</WORD>
+<WORD coords="178,1166,246,1134,1165">and</WORD>
+<WORD coords="264,1174,338,1133,1164">pick</WORD>
+<WORD coords="353,1174,398,1141,1166">up</WORD>
+<WORD coords="412,1166,496,1133,1165">their</WORD>
+<WORD coords="511,1174,598,1133,1164">gold.</WORD>
+<WORD coords="618,1164,638,1133,1164">If</WORD>
+<WORD coords="655,1165,699,1140,1164">an</WORD>
+<WORD coords="717,1173,839,1140,1164">enemy</WORD>
+<WORD coords="855,1172,1002,1132,1163">carrying</WORD>
+<WORD coords="1019,1172,1096,1132,1163">gold</WORD>
+<WORD coords="1111,1164,1185,1131,1163">falls</WORD>
+<WORD coords="1202,1163,1266,1131,1162">into</WORD>
+<WORD coords="1283,1163,1304,1138,1163">a</WORD>
+<WORD coords="1320,1163,1426,1131,1162">&quot;dead</WORD>
+</LINE>
+<LINE>
+<WORD coords="119,1211,201,1179,1210">end&quot;</WORD>
+<WORD coords="213,1211,283,1178,1210">that</WORD>
+<WORD coords="296,1211,340,1178,1210">he</WORD>
+<WORD coords="354,1211,420,1178,1210">and</WORD>
+<WORD coords="433,1218,498,1185,1211">you</WORD>
+<WORD coords="513,1210,569,1185,1209">are</WORD>
+<WORD coords="584,1210,705,1178,1209">unable</WORD>
+<WORD coords="717,1210,751,1180,1210">to</WORD>
+<WORD coords="765,1214,870,1178,1209">leave,</WORD>
+<WORD coords="885,1218,949,1184,1209">you</WORD>
+<WORD coords="962,1208,1018,1177,1208">will</WORD>
+<WORD coords="1033,1209,1087,1179,1208">not</WORD>
+<WORD coords="1100,1209,1143,1177,1209">be</WORD>
+<WORD coords="1158,1208,1232,1176,1207">able</WORD>
+<WORD coords="1244,1208,1277,1178,1208">to</WORD>
+<WORD coords="1291,1216,1347,1177,1208">get</WORD>
+<WORD coords="1358,1208,1426,1176,1207">that</WORD>
+</LINE>
+<LINE>
+<WORD coords="119,1264,197,1224,1255">gold</WORD>
+<WORD coords="213,1256,313,1224,1255">chest</WORD>
+<WORD coords="331,1264,449,1224,1255">safely.</WORD>
+<WORD coords="470,1255,490,1224,1255">If</WORD>
+<WORD coords="507,1256,603,1224,1255">stuck</WORD>
+<WORD coords="620,1255,650,1224,1255">in</WORD>
+<WORD coords="667,1256,689,1230,1256">a</WORD>
+<WORD coords="705,1255,810,1224,1255">&quot;dead</WORD>
+<WORD coords="827,1260,921,1223,1254">end,”</WORD>
+<WORD coords="939,1263,1039,1230,1254">press</WORD>
+<WORD coords="1056,1254,1205,1222,1253">CTRL-A</WORD>
+<WORD coords="1220,1253,1253,1224,1253">to</WORD>
+<WORD coords="1270,1253,1426,1221,1252">continue</WORD>
+</LINE>
+<LINE>
+<WORD coords="121,1310,199,1270,1302">(see</WORD>
+<WORD coords="214,1309,347,1269,1301">below).</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="121,1394,353,1361,1393">SCORING:</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="121,1447,330,1406,1438">Completing</WORD>
+<WORD coords="345,1439,366,1413,1439">a</WORD>
+<WORD coords="379,1439,461,1406,1438">level</WORD>
+</LINE>
+<LINE>
+<WORD coords="123,1492,254,1452,1484">Picking</WORD>
+<WORD coords="268,1492,313,1459,1485">up</WORD>
+<WORD coords="327,1485,348,1459,1485">a</WORD>
+<WORD coords="361,1492,439,1452,1483">gold</WORD>
+<WORD coords="452,1484,551,1452,1483">chest</WORD>
+</LINE>
+<LINE>
+<WORD coords="121,1538,284,1498,1529">Trapping</WORD>
+<WORD coords="300,1530,343,1505,1529">an</WORD>
+<WORD coords="358,1538,481,1505,1529">enemy</WORD>
+</LINE>
+<LINE>
+<WORD coords="124,1584,251,1544,1575">Enemy</WORD>
+<WORD coords="263,1584,361,1543,1575">dying</WORD>
+<WORD coords="377,1575,405,1543,1575">in</WORD>
+<WORD coords="419,1576,440,1551,1576">a</WORD>
+<WORD coords="455,1576,529,1543,1575">hole</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="124,1668,233,1635,1667">HIGH</WORD>
+<WORD coords="253,1668,463,1634,1667">SCORES:</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="125,1712,145,1680,1712">If</WORD>
+<WORD coords="163,1721,228,1687,1713">you</WORD>
+<WORD coords="248,1713,391,1680,1712">achieve</WORD>
+<WORD coords="411,1713,432,1687,1713">a</WORD>
+<WORD coords="451,1712,525,1687,1711">new</WORD>
+<WORD coords="544,1720,621,1680,1711">high</WORD>
+<WORD coords="639,1717,751,1687,1711">score,</WORD>
+<WORD coords="771,1712,792,1686,1712">a</WORD>
+<WORD coords="811,1719,887,1679,1710">high</WORD>
+<WORD coords="905,1711,1005,1686,1710">score</WORD>
+<WORD coords="1025,1711,1074,1678,1710">list</WORD>
+<WORD coords="1091,1709,1148,1678,1709">will</WORD>
+<WORD coords="1167,1718,1296,1684,1709">appear</WORD>
+<WORD coords="1311,1709,1356,1684,1708">on</WORD>
+<WORD coords="1373,1709,1430,1677,1708">the</WORD>
+</LINE>
+<LINE>
+<WORD coords="124,1758,246,1732,1757">screen</WORD>
+<WORD coords="260,1758,292,1727,1757">at</WORD>
+<WORD coords="305,1766,436,1726,1756">game’s</WORD>
+<WORD coords="449,1757,526,1725,1756">end.</WORD>
+<WORD coords="540,1765,630,1725,1756">Type</WORD>
+<WORD coords="646,1756,674,1725,1756">in</WORD>
+<WORD coords="687,1765,768,1731,1756">your</WORD>
+<WORD coords="780,1756,890,1724,1755">initials</WORD>
+<WORD coords="902,1756,981,1724,1755">then</WORD>
+<WORD coords="995,1764,1093,1730,1755">press</WORD>
+<WORD coords="1109,1755,1284,1722,1754">RETURN.</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="125,1850,236,1817,1849">Note:</WORD>
+<WORD coords="255,1850,326,1817,1849">You</WORD>
+<WORD coords="342,1850,408,1824,1849">can</WORD>
+<WORD coords="424,1850,491,1824,1850">use</WORD>
+<WORD coords="508,1850,564,1817,1849">the</WORD>
+<WORD coords="581,1850,638,1817,1849">left</WORD>
+<WORD coords="652,1849,724,1817,1848">and</WORD>
+<WORD coords="737,1857,820,1816,1848">right</WORD>
+<WORD coords="833,1849,952,1823,1848">cursor</WORD>
+<WORD coords="964,1856,1050,1816,1847">keys</WORD>
+<WORD coords="1066,1848,1098,1817,1848">to</WORD>
+<WORD coords="1115,1847,1215,1815,1846">make</WORD>
+<WORD coords="1230,1847,1434,1814,1846">corrections</WORD>
+</LINE>
+<LINE>
+<WORD coords="125,1896,244,1863,1895">before</WORD>
+<WORD coords="256,1904,416,1864,1895">pressing</WORD>
+<WORD coords="430,1896,611,1863,1895">RETURN.</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+</PAGECOLUMN>
+<PAGECOLUMN>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="874,1438,963,1406,1439">1500</WORD>
+<WORD coords="982,1446,1093,1406,1437">points</WORD>
+</LINE>
+<LINE>
+<WORD coords="888,1484,961,1451,1483">250</WORD>
+</LINE>
+<LINE>
+<WORD coords="912,1529,960,1497,1528">75</WORD>
+</LINE>
+<LINE>
+<WORD coords="913,1575,960,1542,1574">75</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+</PAGECOLUMN>
+<PAGECOLUMN>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="1386,2008,1406,1979,2008">3</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+</PAGECOLUMN>
+<PAGECOLUMN></PAGECOLUMN>
+</HIDDENTEXT>
+</OBJECT>
+<MAP name="Lode_Runner_disk_version_Broderbund_0004.djvu"/>
+<OBJECT data="file://localhost//var/tmp/autoclean/derive/lode-runner-disk-version-broderbund/Lode_Runner_disk_version_Broderbund.djvu" height="2088" type="image/x.djvu" usemap="Lode_Runner_disk_version_Broderbund_0005.djvu" width="1550">
+<PARAM name="PAGE" value="Lode_Runner_disk_version_Broderbund_0005.djvu"/>
+<PARAM name="DPI" value="300"/>
+<HIDDENTEXT>
+<PAGECOLUMN>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="122,120,317,86,118">SPECIAL</WORD>
+<WORD coords="335,120,470,86,118">KEYS:</WORD>
+<WORD coords="501,120,756,86,119">Commodore</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="834,120,1029,86,118">SPECIAL</WORD>
+<WORD coords="1048,119,1181,86,118">KEYS:</WORD>
+<WORD coords="1199,119,1295,86,118">Atari</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="122,178,295,145,177">CTRL-A</WORD>
+<WORD coords="401,178,513,146,178">aborts</WORD>
+<WORD coords="526,178,603,153,177">man</WORD>
+<WORD coords="617,177,635,146,177">if</WORD>
+<WORD coords="647,178,741,146,177">stuck</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="834,178,1006,145,177">CTRL-A</WORD>
+<WORD coords="1058,178,1168,146,177">aborts</WORD>
+<WORD coords="1182,177,1258,152,176">man</WORD>
+<WORD coords="1272,176,1288,145,176">if</WORD>
+<WORD coords="1302,177,1395,145,176">stuck</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="399,224,531,191,223">without</WORD>
+<WORD coords="547,224,669,198,223">means</WORD>
+<WORD coords="682,224,716,191,223">of</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="1056,223,1186,191,222">without</WORD>
+<WORD coords="1202,223,1323,197,222">means</WORD>
+<WORD coords="1336,223,1370,190,222">of</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="400,268,503,236,267">death</WORD>
+<WORD coords="517,268,554,243,267">or</WORD>
+<WORD coords="567,276,699,243,268">escape</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="1058,268,1159,236,267">death</WORD>
+<WORD coords="1172,268,1210,242,267">or</WORD>
+<WORD coords="1222,276,1353,242,268">escape</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="122,327,286,293,326">CTRL-J</WORD>
+<WORD coords="401,327,475,297,327">sets</WORD>
+<WORD coords="488,335,590,302,326">game</WORD>
+<WORD coords="603,327,637,297,327">to</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="835,327,997,294,326">CTRL-J</WORD>
+<WORD coords="1058,327,1132,297,327">sets</WORD>
+<WORD coords="1144,335,1246,301,326">game</WORD>
+<WORD coords="1257,327,1291,296,327">to</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="399,382,537,340,373">joystick</WORD>
+<WORD coords="551,373,674,341,372">control</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="1056,381,1192,340,372">joystick</WORD>
+<WORD coords="1206,373,1328,340,372">control</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="122,430,296,398,430">CTRL-K</WORD>
+<WORD coords="401,431,475,401,431">sets</WORD>
+<WORD coords="489,439,590,406,430">game</WORD>
+<WORD coords="603,431,638,401,431">to</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="835,431,1006,398,430">CTRL-K</WORD>
+<WORD coords="1058,431,1132,401,430">sets</WORD>
+<WORD coords="1144,438,1246,405,429">game</WORD>
+<WORD coords="1257,430,1291,401,430">to</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="401,485,573,444,476">keyboard</WORD>
+<WORD coords="588,477,712,444,476">control</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="1058,485,1227,444,476">keyboard</WORD>
+<WORD coords="1242,476,1366,443,475">control</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="123,535,315,502,534">RETURN</WORD>
+<WORD coords="403,534,434,502,534">In</WORD>
+<WORD coords="447,540,559,502,534">demo,</WORD>
+<WORD coords="573,543,720,502,534">displays</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="836,535,1025,502,534">RETURN</WORD>
+<WORD coords="1057,543,1205,502,534">displays</WORD>
+<WORD coords="1218,534,1346,504,533">current</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="401,581,531,550,580">current</WORD>
+<WORD coords="549,588,625,548,579">high</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="1059,588,1134,548,578">high</WORD>
+<WORD coords="1148,580,1245,555,579">score</WORD>
+<WORD coords="1261,579,1308,548,579">list</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="401,626,500,601,625">score</WORD>
+<WORD coords="515,626,563,594,625">list</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH></PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="122,683,295,650,682">CTRL-R</WORD>
+<WORD coords="399,683,594,651,682">terminates</WORD>
+<WORD coords="609,683,737,653,682">current</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="835,684,1006,652,683">CTRL-R</WORD>
+<WORD coords="1057,684,1249,652,683">terminates</WORD>
+<WORD coords="1263,683,1392,653,682">current</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="400,737,503,703,728">game</WORD>
+<WORD coords="520,737,628,697,728">(enter</WORD>
+<WORD coords="639,729,741,696,728">demo</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="1058,737,1159,704,729">game</WORD>
+<WORD coords="1174,737,1282,698,728">(enter</WORD>
+<WORD coords="1293,729,1395,697,728">demo</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="402,782,518,742,774">mode)</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="1059,782,1173,743,774">mode)</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="122,824,147,818,828">-</WORD>
+<WORD coords="401,832,503,800,831">slows</WORD>
+<WORD coords="516,832,612,800,831">down</WORD>
+<WORD coords="626,832,745,800,831">overall</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="850,834,885,807,834">^</WORD>
+<WORD coords="930,827,936,815,830">■</WORD>
+<WORD coords="1058,833,1158,800,831">slows</WORD>
+<WORD coords="1170,832,1268,800,831">down</WORD>
+<WORD coords="1280,832,1399,799,831">overall</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="400,886,503,852,877">game</WORD>
+<WORD coords="518,886,629,845,878">speed</WORD>
+<WORD coords="646,886,758,845,877">(press</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="1057,886,1159,852,877">game</WORD>
+<WORD coords="1173,885,1285,845,877">speed</WORD>
+<WORD coords="1300,885,1412,845,876">(press</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="402,932,610,891,922">repeatedly)</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="1059,931,1265,890,921">repeatedly)</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="124,987,149,962,987">+</WORD>
+<WORD coords="401,988,534,949,981">speeds</WORD>
+<WORD coords="548,989,594,956,981">up</WORD>
+<WORD coords="607,981,728,949,980">overall</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="893,980,922,954,980">»</WORD>
+<WORD coords="1059,988,1189,948,980">speeds</WORD>
+<WORD coords="1204,989,1249,955,980">up</WORD>
+<WORD coords="1262,981,1383,949,980">overall</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="400,1035,503,1001,1026">game</WORD>
+<WORD coords="518,1035,629,995,1027">speed</WORD>
+<WORD coords="645,1035,758,995,1026">(press</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="1058,1035,1160,1002,1026">game</WORD>
+<WORD coords="1174,1035,1285,994,1027">speed</WORD>
+<WORD coords="1300,1034,1413,994,1025">(press</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="402,1081,610,1040,1072">repeatedly)</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="1060,1081,1265,1040,1072">repeatedly)</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="123,1128,149,1097,1128">R</WORD>
+<WORD coords="158,1129,183,1097,1129">U</WORD>
+<WORD coords="193,1129,218,1098,1129">N</WORD>
+<WORD coords="227,1129,252,1096,1129">S</WORD>
+<WORD coords="259,1128,284,1098,1128">T</WORD>
+<WORD coords="290,1130,320,1097,1130">0</WORD>
+<WORD coords="329,1129,354,1098,1129">P</WORD>
+<WORD coords="399,1130,537,1098,1129">freezes</WORD>
+<WORD coords="553,1130,662,1098,1129">action</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="836,1131,932,1098,1130">ESC</WORD>
+<WORD coords="1057,1131,1193,1098,1130">freezes</WORD>
+<WORD coords="1207,1130,1316,1098,1129">action</WORD>
+<WORD coords="1331,1130,1404,1097,1129">until</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="401,1176,475,1143,1175">until</WORD>
+<WORD coords="493,1176,705,1143,1175">RUN/STOP</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="1062,1176,1140,1143,1176">ESC</WORD>
+<WORD coords="1155,1176,1195,1144,1175">hit</WORD>
+<WORD coords="1208,1184,1305,1144,1175">again</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="402,1222,443,1189,1221">hit</WORD>
+<WORD coords="456,1230,554,1189,1221">again</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH></PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="122,1278,295,1246,1277">CTRL-D</WORD>
+<WORD coords="400,1287,537,1247,1278">toggles</WORD>
+<WORD coords="553,1279,713,1247,1278">direction</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="835,1279,1006,1246,1278">CTRL-D</WORD>
+<WORD coords="1057,1286,1190,1247,1277">toggles</WORD>
+<WORD coords="1206,1278,1364,1246,1277">direction</WORD>
+<WORD coords="1380,1277,1413,1245,1276">of</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="401,1324,434,1292,1323">of</WORD>
+<WORD coords="446,1332,500,1292,1323">dig</WORD>
+<WORD coords="514,1332,661,1292,1323">(forward</WORD>
+<WORD coords="674,1325,711,1299,1324">or</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="1058,1332,1111,1292,1323">dig</WORD>
+<WORD coords="1125,1332,1270,1291,1323">(forward</WORD>
+<WORD coords="1282,1323,1319,1298,1322">or</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="402,1370,527,1337,1369">behind</WORD>
+<WORD coords="547,1378,679,1338,1369">runner)</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="1060,1370,1182,1337,1369">behind</WORD>
+<WORD coords="1201,1376,1333,1337,1368">runner)</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="123,1426,292,1393,1426">CTRL-Z</WORD>
+<WORD coords="401,1435,534,1395,1426">toggles</WORD>
+<WORD coords="549,1428,722,1395,1426">iris-in/iris-</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="836,1428,1004,1395,1426">CTRL-Z</WORD>
+<WORD coords="1058,1435,1190,1395,1426">toggles</WORD>
+<WORD coords="1203,1427,1377,1394,1425">iris-in/iris-</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="402,1473,459,1443,1472">out</WORD>
+<WORD coords="478,1473,589,1448,1472">scene</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="1060,1473,1116,1442,1473">out</WORD>
+<WORD coords="1132,1473,1241,1447,1472">scene</WORD>
+<WORD coords="1257,1480,1393,1440,1471">change</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="402,1527,539,1487,1518">change</WORD>
+<WORD coords="553,1520,684,1487,1518">feature</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="1060,1519,1190,1486,1518">feature</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="124,1577,249,1543,1576">Cheat</WORD>
+<WORD coords="267,1584,384,1544,1576">keys:</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="838,1577,961,1543,1576">Cheat</WORD>
+<WORD coords="979,1585,1095,1545,1576">keys:</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="124,1633,215,1601,1632">CTR</WORD>
+<WORD coords="223,1634,296,1602,1633">L-U</WORD>
+<WORD coords="404,1635,578,1602,1633">advances</WORD>
+<WORD coords="590,1634,611,1609,1634">a</WORD>
+<WORD coords="625,1634,706,1602,1633">level</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="838,1634,1007,1601,1633">CTRL-U</WORD>
+<WORD coords="1062,1635,1232,1603,1634">advances</WORD>
+<WORD coords="1246,1635,1267,1610,1635">a</WORD>
+<WORD coords="1281,1635,1360,1603,1634">level</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="124,1691,293,1659,1690">CTRL-F</WORD>
+<WORD coords="404,1692,492,1660,1692">adds</WORD>
+<WORD coords="506,1692,681,1660,1691">additional</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="838,1690,1006,1658,1689">CTRL-F</WORD>
+<WORD coords="1062,1691,1148,1660,1691">adds</WORD>
+<WORD coords="1163,1691,1336,1660,1690">additional</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="405,1746,632,1705,1737">lives/players</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="1063,1745,1287,1705,1736">lives/players</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+</PAGECOLUMN>
+<PAGECOLUMN>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="126,1862,219,1825,1854">Using</WORD>
+<WORD coords="238,1855,333,1825,1854">either</WORD>
+<WORD coords="347,1855,378,1825,1854">of</WORD>
+<WORD coords="392,1855,445,1825,1855">the</WORD>
+<WORD coords="459,1855,519,1828,1854">two</WORD>
+<WORD coords="535,1855,640,1825,1855">&quot;cheat</WORD>
+<WORD coords="656,1862,747,1826,1854">keys&quot;</WORD>
+<WORD coords="762,1855,875,1825,1854">forfeits</WORD>
+<WORD coords="891,1862,965,1833,1855">your</WORD>
+<WORD coords="981,1863,1049,1825,1854">high</WORD>
+<WORD coords="1066,1855,1156,1833,1854">score</WORD>
+<WORD coords="1173,1862,1297,1828,1854">attempt</WORD>
+<WORD coords="1312,1854,1357,1825,1854">for</WORD>
+<WORD coords="1370,1854,1434,1825,1854">that</WORD>
+</LINE>
+<LINE>
+<WORD coords="125,1904,227,1875,1895">game.</WORD>
+<WORD coords="241,1896,285,1867,1896">So</WORD>
+<WORD coords="296,1896,377,1867,1896">does</WORD>
+<WORD coords="389,1905,550,1867,1896">beginning</WORD>
+<WORD coords="563,1897,583,1875,1897">a</WORD>
+<WORD coords="594,1897,719,1868,1897">session</WORD>
+<WORD coords="732,1897,761,1871,1897">at</WORD>
+<WORD coords="774,1905,831,1876,1897">any</WORD>
+<WORD coords="845,1897,919,1867,1896">level</WORD>
+<WORD coords="931,1897,1016,1868,1897">other</WORD>
+<WORD coords="1026,1897,1097,1867,1896">than</WORD>
+<WORD coords="1108,1897,1161,1867,1897">the</WORD>
+<WORD coords="1170,1896,1231,1867,1896">first</WORD>
+<WORD coords="1244,1904,1329,1867,1896">(level</WORD>
+<WORD coords="1343,1904,1424,1868,1897">001).</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+</PAGECOLUMN>
+<PAGECOLUMN>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="126,2006,146,1978,2006">4</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+</PAGECOLUMN>
+<PAGECOLUMN>
+<separator thickness="34" type="Black">
+<start x="91" y="19"/>
+<end x="1459" y="19"/>
+</separator>
+</PAGECOLUMN>
+<PAGECOLUMN></PAGECOLUMN>
+<PAGECOLUMN></PAGECOLUMN>
+<PAGECOLUMN></PAGECOLUMN>
+<PAGECOLUMN></PAGECOLUMN>
+</HIDDENTEXT>
+</OBJECT>
+<MAP name="Lode_Runner_disk_version_Broderbund_0005.djvu"/>
+<OBJECT data="file://localhost//var/tmp/autoclean/derive/lode-runner-disk-version-broderbund/Lode_Runner_disk_version_Broderbund.djvu" height="2088" type="image/x.djvu" usemap="Lode_Runner_disk_version_Broderbund_0006.djvu" width="1550">
+<PARAM name="PAGE" value="Lode_Runner_disk_version_Broderbund_0006.djvu"/>
+<PARAM name="DPI" value="300"/>
+<HIDDENTEXT>
+<PAGECOLUMN>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="191,135,501,77,135">MAKING</WORD>
+<WORD coords="521,135,741,77,134">YOUR</WORD>
+<WORD coords="761,135,943,75,133">OWN</WORD>
+<WORD coords="963,135,1247,75,133">GAMES</WORD>
+<WORD coords="1295,147,1371,55,147">^</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="121,234,193,202,233">The</WORD>
+<WORD coords="215,234,329,201,233">Game</WORD>
+<WORD coords="352,234,544,201,233">Generator</WORD>
+<WORD coords="565,242,667,201,233">(&quot;Edit</WORD>
+<WORD coords="689,241,820,201,233">mode&quot;)</WORD>
+<WORD coords="844,234,908,201,233">lets</WORD>
+<WORD coords="929,241,994,208,233">you</WORD>
+<WORD coords="1016,241,1151,200,232">design,</WORD>
+<WORD coords="1175,237,1286,207,232">move,</WORD>
+<WORD coords="1308,237,1422,207,231">erase,</WORD>
+</LINE>
+<LINE>
+<WORD coords="122,288,275,248,279">playtest,</WORD>
+<WORD coords="292,280,359,248,279">and</WORD>
+<WORD coords="375,280,459,255,279">save</WORD>
+<WORD coords="473,280,507,250,280">to</WORD>
+<WORD coords="522,280,595,248,279">disk</WORD>
+<WORD coords="609,288,690,254,279">your</WORD>
+<WORD coords="702,280,776,254,278">own</WORD>
+<WORD coords="791,287,914,247,278">unique</WORD>
+<WORD coords="931,279,1019,247,278">Lode</WORD>
+<WORD coords="1036,279,1169,247,277">Runner</WORD>
+<WORD coords="1180,287,1303,253,277">games</WORD>
+<WORD coords="1315,268,1340,263,272">-</WORD>
+<WORD coords="1351,278,1425,246,277">with</WORD>
+</LINE>
+<LINE>
+<WORD coords="123,325,166,300,324">no</WORD>
+<WORD coords="184,333,429,293,324">programming</WORD>
+<WORD coords="447,333,645,293,324">knowledge</WORD>
+<WORD coords="663,333,824,293,324">required!</WORD>
+<WORD coords="841,325,913,293,324">You</WORD>
+<WORD coords="932,332,1007,299,324">may</WORD>
+<WORD coords="1024,324,1098,292,323">also</WORD>
+<WORD coords="1114,324,1178,299,324">use</WORD>
+<WORD coords="1193,324,1257,292,323">this</WORD>
+<WORD coords="1275,324,1377,291,323">editor</WORD>
+<WORD coords="1391,323,1425,293,323">to</WORD>
+</LINE>
+<LINE>
+<WORD coords="123,371,253,345,371">access</WORD>
+<WORD coords="271,379,405,339,370">directly</WORD>
+<WORD coords="423,379,516,339,370">(then</WORD>
+<WORD coords="535,379,623,339,370">play)</WORD>
+<WORD coords="643,378,709,345,370">any</WORD>
+<WORD coords="726,370,760,338,370">of</WORD>
+<WORD coords="779,370,869,338,369">Lode</WORD>
+<WORD coords="889,370,1053,338,369">Runner&apos;s</WORD>
+<WORD coords="1073,370,1138,337,369">150</WORD>
+<WORD coords="1155,370,1305,337,368">different</WORD>
+<WORD coords="1322,377,1425,343,368">game</WORD>
+</LINE>
+<LINE>
+<WORD coords="123,421,277,391,415">screens,</WORD>
+<WORD coords="292,416,334,391,416">as</WORD>
+<WORD coords="345,416,415,384,415">well</WORD>
+<WORD coords="430,416,471,391,416">as</WORD>
+<WORD coords="483,416,517,386,416">to</WORD>
+<WORD coords="531,416,631,391,415">erase</WORD>
+<WORD coords="646,424,721,384,415">high</WORD>
+<WORD coords="734,416,854,391,415">scores</WORD>
+<WORD coords="867,416,933,383,415">and</WORD>
+<WORD coords="946,423,1085,390,414">prepare</WORD>
+<WORD coords="1100,415,1172,390,414">new</WORD>
+<WORD coords="1184,415,1263,383,415">data</WORD>
+<WORD coords="1275,415,1366,382,414">disks</WORD>
+<WORD coords="1378,414,1427,382,413">for</WORD>
+</LINE>
+<LINE>
+<WORD coords="123,461,188,435,461">use</WORD>
+<WORD coords="204,460,233,428,460">in</WORD>
+<WORD coords="249,469,368,428,460">saving</WORD>
+<WORD coords="382,469,464,435,460">your</WORD>
+<WORD coords="476,461,551,435,460">own</WORD>
+<WORD coords="565,469,667,435,460">game</WORD>
+<WORD coords="682,461,859,428,460">creations.</WORD>
+<WORD coords="877,460,969,428,459">Don’t</WORD>
+<WORD coords="984,468,1090,427,459">panic.</WORD>
+<WORD coords="1109,460,1156,428,459">It&apos;s</WORD>
+<WORD coords="1170,460,1209,427,459">all</WORD>
+<WORD coords="1225,467,1426,426,458">remarkably</WORD>
+</LINE>
+<LINE>
+<WORD coords="123,515,219,481,507">easy.</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="122,599,193,566,598">The</WORD>
+<WORD coords="206,607,369,566,597">following</WORD>
+<WORD coords="382,599,475,566,598">chart</WORD>
+<WORD coords="489,599,712,566,597">summarizes</WORD>
+<WORD coords="724,598,780,566,597">the</WORD>
+<WORD coords="796,606,893,568,598">steps</WORD>
+<WORD coords="908,598,1056,565,597">involved</WORD>
+<WORD coords="1072,596,1101,565,596">in</WORD>
+<WORD coords="1117,605,1246,565,596">making</WORD>
+<WORD coords="1260,605,1340,571,596">your</WORD>
+<WORD coords="1352,597,1426,571,595">own</WORD>
+</LINE>
+<LINE>
+<WORD coords="123,652,257,619,644">games.</WORD>
+<WORD coords="274,644,421,612,643">Detailed</WORD>
+<WORD coords="437,644,644,612,643">instructions</WORD>
+<WORD coords="658,644,715,619,643">are</WORD>
+<WORD coords="728,652,824,612,642">given</WORD>
+<WORD coords="839,643,868,611,643">in</WORD>
+<WORD coords="881,644,937,612,643">the</WORD>
+<WORD coords="951,643,1100,611,642">sections</WORD>
+<WORD coords="1111,643,1179,611,642">that</WORD>
+<WORD coords="1191,643,1305,611,642">follow.</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+</PAGECOLUMN>
+<PAGECOLUMN>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="262,785,369,752,784">HOW</WORD>
+<WORD coords="385,785,444,752,784">TO</WORD>
+<WORD coords="461,784,589,752,784">MAKE</WORD>
+<WORD coords="607,785,731,752,784">YOUR</WORD>
+<WORD coords="749,784,851,752,783">OWN</WORD>
+<WORD coords="871,784,1044,751,783">GAMES:</WORD>
+<WORD coords="1063,784,1290,751,782">SUMMARY</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH></PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="274,854,407,823,854">WHAT</WORD>
+<WORD coords="422,855,480,823,854">TO</WORD>
+<WORD coords="500,854,564,823,853">DO</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="890,854,993,822,853">HOW</WORD>
+<WORD coords="1010,854,1068,822,853">TO</WORD>
+<WORD coords="1086,854,1146,822,853">DO</WORD>
+<WORD coords="1164,852,1201,822,852">IT</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="148,925,160,895,925">1</WORD>
+<WORD coords="169,925,175,919,925">.</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="277,926,376,893,925">Enter</WORD>
+<WORD coords="390,925,475,893,924">&quot;Edit</WORD>
+<WORD coords="494,925,610,893,924">Mode&quot;</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="891,925,992,892,924">Press</WORD>
+<WORD coords="1006,925,1151,891,923">CTRL-E</WORD>
+<WORD coords="1162,924,1243,892,923">from</WORD>
+<WORD coords="1255,924,1356,892,923">demo</WORD>
+</LINE>
+<LINE>
+<WORD coords="890,971,989,938,970">mode</WORD>
+<WORD coords="1005,978,1053,938,970">(or</WORD>
+<WORD coords="1065,971,1212,937,969">CTRL-R</WORD>
+<WORD coords="1224,970,1302,938,969">then</WORD>
+</LINE>
+<LINE>
+<WORD coords="889,1017,1033,984,1016">CTRL-E</WORD>
+<WORD coords="1044,1017,1125,984,1016">from</WORD>
+<WORD coords="1136,1024,1236,991,1015">game</WORD>
+<WORD coords="1250,1015,1278,984,1015">in</WORD>
+</LINE>
+<LINE>
+<WORD coords="889,1071,1062,1031,1062">progress)</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="146,1132,175,1102,1132">2.</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="277,1133,334,1101,1132">Put</WORD>
+<WORD coords="348,1133,544,1101,1132">&quot;Initialized&quot;</WORD>
+<WORD coords="557,1133,635,1101,1133">data</WORD>
+<WORD coords="647,1133,719,1101,1132">disk</WORD>
+</LINE>
+<LINE>
+<WORD coords="276,1179,339,1147,1178">into</WORD>
+<WORD coords="353,1179,426,1147,1178">disk</WORD>
+<WORD coords="438,1179,526,1147,1178">drive</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="890,1141,972,1099,1133">(See</WORD>
+<WORD coords="985,1140,1173,1100,1131">&quot;Initializing</WORD>
+<WORD coords="1184,1132,1270,1100,1131">Your</WORD>
+<WORD coords="1284,1131,1365,1100,1130">Data</WORD>
+</LINE>
+<LINE>
+<WORD coords="891,1186,992,1146,1178">Disk&quot;)</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="144,1250,175,1219,1249">3.</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="276,1257,399,1218,1249">Design</WORD>
+<WORD coords="411,1250,498,1218,1249">Your</WORD>
+<WORD coords="508,1250,618,1217,1249">Game</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="891,1249,958,1217,1249">Use</WORD>
+<WORD coords="973,1249,1100,1217,1248">l-J-K-M</WORD>
+<WORD coords="1114,1256,1194,1216,1247">keys</WORD>
+<WORD coords="1205,1248,1239,1218,1248">to</WORD>
+<WORD coords="1252,1248,1348,1223,1247">move</WORD>
+</LINE>
+<LINE>
+<WORD coords="888,1299,1011,1269,1293">cursor;</WORD>
+<WORD coords="1026,1294,1094,1262,1293">Use</WORD>
+<WORD coords="1108,1293,1164,1262,1290">0-9</WORD>
+<WORD coords="1175,1293,1209,1263,1293">to</WORD>
+<WORD coords="1223,1293,1320,1261,1292">make</WORD>
+</LINE>
+<LINE>
+<WORD coords="889,1347,1023,1307,1338">shapes</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="115,1437,221,1373,1437">EM</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="275,1410,365,1377,1409">Save</WORD>
+<WORD coords="378,1418,457,1385,1409">your</WORD>
+<WORD coords="468,1410,576,1377,1409">Game</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="891,1410,992,1378,1409">Press</WORD>
+<WORD coords="1006,1409,1152,1376,1408">CTRL-S</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="145,1479,175,1447,1479">5.</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="277,1488,351,1448,1479">Play</WORD>
+<WORD coords="362,1480,447,1448,1479">Your</WORD>
+<WORD coords="456,1480,565,1447,1479">Game</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="892,1479,993,1447,1478">Press</WORD>
+<WORD coords="1007,1479,1159,1445,1478">CTRL-Q</WORD>
+<WORD coords="1170,1478,1204,1448,1478">to</WORD>
+<WORD coords="1218,1479,1320,1445,1477">&quot;Quit&quot;</WORD>
+</LINE>
+<LINE>
+<WORD coords="889,1533,991,1499,1524">game</WORD>
+<WORD coords="1004,1533,1189,1494,1523">generator;</WORD>
+<WORD coords="1206,1524,1307,1492,1523">Press</WORD>
+<WORD coords="1322,1523,1345,1491,1523">P</WORD>
+</LINE>
+<LINE>
+<WORD coords="892,1573,970,1538,1569">(and</WORD>
+<WORD coords="984,1573,1161,1538,1569">RETURN)</WORD>
+<WORD coords="1174,1570,1207,1539,1570">to</WORD>
+<WORD coords="1220,1573,1325,1537,1569">&quot;Play&quot;</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+</PAGECOLUMN>
+<PAGECOLUMN>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="126,1710,159,1681,1710">1.</WORD>
+<WORD coords="192,1711,416,1678,1710">ENTERING</WORD>
+<WORD coords="434,1710,536,1679,1710">EDIT</WORD>
+<WORD coords="553,1711,691,1678,1710">MODE</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="127,1756,207,1724,1755">First</WORD>
+<WORD coords="229,1764,295,1731,1756">you</WORD>
+<WORD coords="320,1756,409,1726,1755">must</WORD>
+<WORD coords="431,1756,529,1726,1755">enter</WORD>
+<WORD coords="551,1756,621,1724,1755">Edit</WORD>
+<WORD coords="644,1756,758,1723,1755">mode.</WORD>
+<WORD coords="783,1755,803,1723,1754">If</WORD>
+<WORD coords="824,1764,890,1730,1755">you</WORD>
+<WORD coords="913,1755,972,1730,1754">are</WORD>
+<WORD coords="994,1763,1126,1723,1754">playing</WORD>
+<WORD coords="1148,1755,1169,1729,1755">a</WORD>
+<WORD coords="1189,1763,1303,1729,1754">game,</WORD>
+<WORD coords="1327,1762,1428,1729,1753">press</WORD>
+</LINE>
+<LINE>
+<WORD coords="125,1802,278,1769,1801">CTRL-R</WORD>
+<WORD coords="296,1802,330,1772,1802">to</WORD>
+<WORD coords="349,1802,416,1770,1801">end</WORD>
+<WORD coords="432,1802,491,1770,1801">the</WORD>
+<WORD coords="508,1810,623,1777,1801">game,</WORD>
+<WORD coords="642,1802,723,1769,1801">then</WORD>
+<WORD coords="741,1810,841,1776,1801">press</WORD>
+<WORD coords="859,1801,1009,1768,1800">CTRL-E</WORD>
+<WORD coords="1028,1809,1090,1769,1800">(for</WORD>
+<WORD coords="1106,1809,1229,1768,1800">&quot;Edit&quot;).</WORD>
+<WORD coords="1251,1799,1270,1768,1799">If</WORD>
+<WORD coords="1287,1809,1351,1775,1800">you</WORD>
+<WORD coords="1370,1800,1428,1775,1799">are</WORD>
+</LINE>
+<LINE>
+<WORD coords="125,1856,263,1816,1847">starting</WORD>
+<WORD coords="278,1848,362,1816,1847">from</WORD>
+<WORD coords="378,1848,436,1816,1847">the</WORD>
+<WORD coords="454,1856,665,1816,1847">self-playing</WORD>
+<WORD coords="682,1848,784,1815,1847">demo</WORD>
+<WORD coords="803,1852,915,1816,1847">mode,</WORD>
+<WORD coords="934,1855,1050,1815,1846">simply</WORD>
+<WORD coords="1066,1855,1166,1821,1846">press</WORD>
+<WORD coords="1183,1847,1341,1813,1846">CTRL-E.</WORD>
+<WORD coords="1358,1846,1428,1814,1845">The</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+</PAGECOLUMN>
+<PAGECOLUMN>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="1398,2000,1417,1972,2000">5</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+</PAGECOLUMN>
+<PAGECOLUMN></PAGECOLUMN>
+<PAGECOLUMN></PAGECOLUMN>
+<PAGECOLUMN></PAGECOLUMN>
+<PAGECOLUMN></PAGECOLUMN>
+<PAGECOLUMN></PAGECOLUMN>
+<PAGECOLUMN></PAGECOLUMN>
+<PAGECOLUMN></PAGECOLUMN>
+<PAGECOLUMN></PAGECOLUMN>
+<PAGECOLUMN></PAGECOLUMN>
+<PAGECOLUMN></PAGECOLUMN>
+<PAGECOLUMN></PAGECOLUMN>
+<PAGECOLUMN></PAGECOLUMN>
+<PAGECOLUMN></PAGECOLUMN>
+<PAGECOLUMN></PAGECOLUMN>
+<PAGECOLUMN></PAGECOLUMN>
+<PAGECOLUMN></PAGECOLUMN>
+<PAGECOLUMN></PAGECOLUMN>
+<PAGECOLUMN></PAGECOLUMN>
+</HIDDENTEXT>
+</OBJECT>
+<MAP name="Lode_Runner_disk_version_Broderbund_0006.djvu"/>
+<OBJECT data="file://localhost//var/tmp/autoclean/derive/lode-runner-disk-version-broderbund/Lode_Runner_disk_version_Broderbund.djvu" height="2088" type="image/x.djvu" usemap="Lode_Runner_disk_version_Broderbund_0007.djvu" width="1550">
+<PARAM name="PAGE" value="Lode_Runner_disk_version_Broderbund_0007.djvu"/>
+<PARAM name="DPI" value="300"/>
+<HIDDENTEXT>
+<PAGECOLUMN>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="138,121,227,89,120">Lode</WORD>
+<WORD coords="244,122,379,89,121">Runner</WORD>
+<WORD coords="392,123,500,90,122">Board</WORD>
+<WORD coords="516,123,623,90,122">Editor</WORD>
+<WORD coords="635,123,758,98,122">screen</WORD>
+<WORD coords="770,122,827,91,122">will</WORD>
+<WORD coords="842,132,979,98,123">appear,</WORD>
+<WORD coords="995,132,1142,91,123">allowing</WORD>
+<WORD coords="1156,132,1220,99,124">you</WORD>
+<WORD coords="1233,124,1267,94,124">to</WORD>
+<WORD coords="1283,124,1376,94,123">enter</WORD>
+<WORD coords="1387,124,1444,92,123">the</WORD>
+</LINE>
+<LINE>
+<WORD coords="135,175,297,135,166">following</WORD>
+<WORD coords="313,177,499,135,167">single-key</WORD>
+<WORD coords="514,177,635,136,168">editing</WORD>
+<WORD coords="649,169,863,137,168">commands:</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+</PAGECOLUMN>
+<PAGECOLUMN>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="139,258,163,226,258">E</WORD>
+<WORD coords="288,267,350,227,259">(for</WORD>
+<WORD coords="363,267,475,227,259">&quot;Edit&quot;)</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="139,303,163,272,303">P</WORD>
+<WORD coords="288,313,349,273,304">(for</WORD>
+<WORD coords="360,314,479,273,305">&quot;Play&quot;)</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="139,349,145,317,349">I</WORD>
+<WORD coords="288,359,349,319,350">(for</WORD>
+<WORD coords="360,360,547,319,350">&quot;Initialize&quot;)</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="137,395,165,362,395">C</WORD>
+<WORD coords="289,404,349,364,395">(for</WORD>
+<WORD coords="360,404,497,363,395">&quot;Clear)</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="139,440,169,408,440">M</WORD>
+<WORD coords="289,449,351,409,441">(for</WORD>
+<WORD coords="364,450,506,410,441">&quot;Move&quot;)</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="138,487,164,453,487">S</WORD>
+<WORD coords="290,496,352,456,487">(for</WORD>
+<WORD coords="365,497,514,455,488">&quot;Score&quot;)</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="138,580,253,547,579">These</WORD>
+<WORD coords="266,580,469,549,579">commands</WORD>
+<WORD coords="483,581,540,556,580">are</WORD>
+<WORD coords="555,589,732,549,580">explained</WORD>
+<WORD coords="747,580,775,549,580">in</WORD>
+<WORD coords="788,582,844,550,581">the</WORD>
+<WORD coords="860,582,1066,549,581">instructions</WORD>
+<WORD coords="1079,582,1195,550,581">below.</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+</PAGECOLUMN>
+<PAGECOLUMN>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="140,714,172,683,714">2.</WORD>
+<WORD coords="203,716,470,683,714">INITIALIZING</WORD>
+<WORD coords="487,717,614,684,716">YOUR</WORD>
+<WORD coords="633,716,754,685,716">DATA</WORD>
+<WORD coords="773,717,879,684,716">DISK</WORD>
+</LINE>
+<LINE>
+<WORD coords="141,775,425,741,773">Commodore:</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="141,819,264,786,818">Before</WORD>
+<WORD coords="286,828,467,787,818">designing</WORD>
+<WORD coords="489,828,572,794,819">your</WORD>
+<WORD coords="591,820,660,788,819">first</WORD>
+<WORD coords="681,828,784,795,819">game</WORD>
+<WORD coords="807,825,924,788,820">board,</WORD>
+<WORD coords="946,829,1011,796,820">you</WORD>
+<WORD coords="1036,821,1125,791,820">must</WORD>
+<WORD coords="1146,829,1291,796,820">prepare</WORD>
+<WORD coords="1312,821,1333,796,821">a</WORD>
+<WORD coords="1356,821,1447,789,820">Lode</WORD>
+</LINE>
+<LINE>
+<WORD coords="143,864,278,832,863">Runner</WORD>
+<WORD coords="293,865,375,833,864">data</WORD>
+<WORD coords="390,865,464,833,864">disk</WORD>
+<WORD coords="480,865,525,839,864">on</WORD>
+<WORD coords="541,865,649,833,864">which</WORD>
+<WORD coords="665,865,698,835,865">to</WORD>
+<WORD coords="716,866,802,840,865">save</WORD>
+<WORD coords="818,874,900,840,865">your</WORD>
+<WORD coords="914,866,1094,834,865">creations.</WORD>
+<WORD coords="1112,866,1189,834,865">This</WORD>
+<WORD coords="1207,866,1235,834,865">is</WORD>
+<WORD coords="1253,866,1274,841,866">a</WORD>
+<WORD coords="1289,874,1448,836,865">two-step</WORD>
+</LINE>
+<LINE>
+<WORD coords="140,917,294,884,909">process.</WORD>
+<WORD coords="312,915,399,878,910">First,</WORD>
+<WORD coords="413,919,478,885,911">you</WORD>
+<WORD coords="494,911,581,881,910">must</WORD>
+<WORD coords="596,912,740,879,910">initialize</WORD>
+<WORD coords="755,912,775,886,912">a</WORD>
+<WORD coords="788,912,886,879,911">blank</WORD>
+<WORD coords="898,912,978,880,912">data</WORD>
+<WORD coords="990,912,1063,880,911">disk</WORD>
+<WORD coords="1077,920,1119,880,912">by</WORD>
+<WORD coords="1133,912,1255,880,911">normal</WORD>
+<WORD coords="1271,912,1393,887,911">means</WORD>
+<WORD coords="1406,912,1448,887,912">as</WORD>
+</LINE>
+<LINE>
+<WORD coords="140,956,287,923,955">outlined</WORD>
+<WORD coords="306,956,337,924,955">in</WORD>
+<WORD coords="355,965,437,931,956">your</WORD>
+<WORD coords="454,957,528,924,956">disk</WORD>
+<WORD coords="546,958,636,925,956">drive</WORD>
+<WORD coords="656,958,801,926,956">manual.</WORD>
+<WORD coords="822,963,973,924,957">Second,</WORD>
+<WORD coords="992,967,1057,933,958">you</WORD>
+<WORD coords="1078,958,1165,928,958">must</WORD>
+<WORD coords="1184,959,1372,926,958">customize</WORD>
+<WORD coords="1390,959,1448,926,958">the</WORD>
+</LINE>
+<LINE>
+<WORD coords="141,1002,309,969,1001">initialized</WORD>
+<WORD coords="322,1002,395,970,1001">disk</WORD>
+<WORD coords="407,1003,456,971,1002">for</WORD>
+<WORD coords="469,1003,558,970,1002">Lode</WORD>
+<WORD coords="574,1003,708,971,1002">Runner</WORD>
+<WORD coords="720,1004,783,978,1004">use</WORD>
+<WORD coords="799,1003,827,971,1003">in</WORD>
+<WORD coords="840,1004,896,972,1003">the</WORD>
+<WORD coords="909,1013,1068,972,1003">following</WORD>
+<WORD coords="1081,1013,1165,979,1003">way:</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="141,1064,170,1038,1064">a.</WORD>
+<WORD coords="214,1064,297,1031,1063">With</WORD>
+<WORD coords="317,1065,360,1039,1064">an</WORD>
+<WORD coords="380,1065,583,1032,1064">&quot;initialized&quot;</WORD>
+<WORD coords="601,1066,675,1033,1065">disk</WORD>
+<WORD coords="692,1066,737,1040,1065">on</WORD>
+<WORD coords="757,1071,857,1033,1065">hand,</WORD>
+<WORD coords="878,1067,995,1036,1066">restart</WORD>
+<WORD coords="1013,1075,1095,1041,1066">your</WORD>
+<WORD coords="1113,1067,1202,1034,1066">Lode</WORD>
+<WORD coords="1223,1067,1358,1034,1066">Runner</WORD>
+<WORD coords="1375,1067,1449,1034,1066">disk</WORD>
+</LINE>
+<LINE>
+<WORD coords="215,1111,283,1078,1110">and</WORD>
+<WORD coords="299,1111,393,1081,1110">enter</WORD>
+<WORD coords="409,1111,476,1078,1110">Edit</WORD>
+<WORD coords="493,1112,603,1079,1111">mode.</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="141,1173,174,1140,1173">b.</WORD>
+<WORD coords="217,1174,318,1141,1173">Press</WORD>
+<WORD coords="333,1173,339,1141,1173">I</WORD>
+<WORD coords="352,1174,401,1141,1173">for</WORD>
+<WORD coords="412,1175,597,1142,1173">&quot;Initialize.&quot;</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="140,1235,170,1209,1235">c.</WORD>
+<WORD coords="217,1236,369,1203,1234">Remove</WORD>
+<WORD coords="386,1244,468,1211,1235">your</WORD>
+<WORD coords="483,1237,573,1204,1236">Lode</WORD>
+<WORD coords="593,1237,729,1204,1236">Runner</WORD>
+<WORD coords="742,1237,815,1205,1236">disk</WORD>
+<WORD coords="831,1238,899,1205,1237">and</WORD>
+<WORD coords="916,1238,1016,1205,1237">insert</WORD>
+<WORD coords="1031,1237,1087,1206,1236">the</WORD>
+<WORD coords="1106,1246,1261,1206,1237">normally</WORD>
+<WORD coords="1278,1238,1448,1206,1237">initialized</WORD>
+</LINE>
+<LINE>
+<WORD coords="215,1280,297,1249,1280">data</WORD>
+<WORD coords="317,1281,391,1249,1280">disk</WORD>
+<WORD coords="412,1281,478,1249,1280">into</WORD>
+<WORD coords="498,1281,556,1250,1280">the</WORD>
+<WORD coords="576,1282,679,1250,1281">drive.</WORD>
+<WORD coords="703,1282,807,1250,1281">Press</WORD>
+<WORD coords="828,1281,854,1251,1281">Y</WORD>
+<WORD coords="875,1290,938,1251,1281">(for</WORD>
+<WORD coords="957,1290,1070,1251,1282">&quot;Yes&quot;)</WORD>
+<WORD coords="1094,1282,1124,1251,1282">in</WORD>
+<WORD coords="1145,1290,1317,1258,1282">response</WORD>
+<WORD coords="1336,1283,1370,1253,1283">to</WORD>
+<WORD coords="1390,1283,1448,1251,1282">the</WORD>
+</LINE>
+<LINE>
+<WORD coords="216,1326,338,1300,1325">screen</WORD>
+<WORD coords="353,1334,510,1295,1326">question</WORD>
+<WORD coords="526,1335,616,1295,1326">(&quot;Are</WORD>
+<WORD coords="631,1335,697,1302,1327">you</WORD>
+<WORD coords="713,1336,853,1295,1327">sure?&quot;).</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="140,1386,174,1355,1386">d.</WORD>
+<WORD coords="215,1387,322,1355,1386">When</WORD>
+<WORD coords="337,1388,393,1355,1387">the</WORD>
+<WORD coords="408,1388,483,1355,1387">disk</WORD>
+<WORD coords="496,1388,586,1356,1387">drive</WORD>
+<WORD coords="602,1396,699,1359,1388">stops</WORD>
+<WORD coords="714,1397,870,1357,1387">whirring,</WORD>
+<WORD coords="886,1397,967,1364,1388">your</WORD>
+<WORD coords="980,1389,1061,1357,1389">data</WORD>
+<WORD coords="1075,1389,1148,1357,1388">disk</WORD>
+<WORD coords="1163,1390,1190,1357,1389">is</WORD>
+<WORD coords="1206,1398,1308,1358,1389">ready</WORD>
+<WORD coords="1321,1390,1355,1360,1390">to</WORD>
+<WORD coords="1372,1395,1446,1364,1389">use,</WORD>
+</LINE>
+<LINE>
+<WORD coords="215,1433,283,1401,1432">and</WORD>
+<WORD coords="298,1441,362,1408,1433">you</WORD>
+<WORD coords="378,1434,443,1408,1433">can</WORD>
+<WORD coords="458,1434,523,1408,1434">use</WORD>
+<WORD coords="539,1434,558,1402,1433">it</WORD>
+<WORD coords="571,1434,605,1404,1434">to</WORD>
+<WORD coords="620,1435,735,1404,1434">create</WORD>
+<WORD coords="750,1435,816,1402,1434">and</WORD>
+<WORD coords="832,1435,918,1410,1434">save</WORD>
+<WORD coords="936,1435,999,1403,1434">150</WORD>
+<WORD coords="1014,1436,1163,1403,1434">different</WORD>
+<WORD coords="1177,1436,1302,1403,1435">boards</WORD>
+<WORD coords="1316,1436,1448,1403,1435">without</WORD>
+</LINE>
+<LINE>
+<WORD coords="216,1488,441,1446,1478">reinitializing.</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="142,1570,248,1537,1569">Note:</WORD>
+<WORD coords="263,1570,334,1538,1570">Use</WORD>
+<WORD coords="348,1571,411,1538,1569">this</WORD>
+<WORD coords="428,1570,467,1539,1570">&quot;I&quot;</WORD>
+<WORD coords="477,1572,663,1539,1570">command</WORD>
+<WORD coords="676,1571,747,1539,1570">with</WORD>
+<WORD coords="760,1572,893,1540,1571">caution</WORD>
+<WORD coords="907,1572,949,1547,1572">as</WORD>
+<WORD coords="963,1572,984,1540,1571">it</WORD>
+<WORD coords="996,1573,1118,1548,1572">erases</WORD>
+<WORD coords="1132,1581,1323,1541,1571">everything</WORD>
+<WORD coords="1335,1572,1380,1548,1572">on</WORD>
+<WORD coords="1395,1573,1451,1541,1572">the</WORD>
+</LINE>
+<LINE>
+<WORD coords="141,1614,230,1582,1613">disk!</WORD>
+<WORD coords="246,1623,296,1583,1614">By</WORD>
+<WORD coords="313,1615,371,1583,1614">the</WORD>
+<WORD coords="389,1624,471,1590,1615">way,</WORD>
+<WORD coords="493,1616,550,1584,1615">the</WORD>
+<WORD coords="566,1624,728,1591,1615">program</WORD>
+<WORD coords="747,1615,804,1584,1615">will</WORD>
+<WORD coords="818,1625,963,1587,1616">prevent</WORD>
+<WORD coords="977,1625,1046,1592,1617">you</WORD>
+<WORD coords="1064,1617,1148,1585,1616">from</WORD>
+<WORD coords="1165,1625,1349,1585,1616">initializing</WORD>
+<WORD coords="1368,1626,1454,1585,1616">(and</WORD>
+</LINE>
+<LINE>
+<WORD coords="142,1668,288,1628,1659">erasing)</WORD>
+<WORD coords="300,1668,386,1636,1660">your</WORD>
+<WORD coords="395,1661,486,1629,1660">Lode</WORD>
+<WORD coords="500,1662,638,1629,1660">Runner</WORD>
+<WORD coords="647,1662,777,1632,1661">master</WORD>
+<WORD coords="785,1662,867,1630,1661">disk.</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="141,1749,257,1718,1749">Atari:</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="142,1796,263,1763,1795">Before</WORD>
+<WORD coords="285,1805,466,1764,1795">designing</WORD>
+<WORD coords="488,1805,571,1772,1796">your</WORD>
+<WORD coords="590,1798,659,1765,1796">first</WORD>
+<WORD coords="680,1806,784,1772,1797">game</WORD>
+<WORD coords="807,1803,924,1766,1797">board,</WORD>
+<WORD coords="947,1806,1012,1773,1798">you</WORD>
+<WORD coords="1036,1799,1125,1768,1798">must</WORD>
+<WORD coords="1146,1807,1291,1773,1798">prepare</WORD>
+<WORD coords="1313,1799,1334,1774,1799">a</WORD>
+<WORD coords="1356,1799,1448,1766,1798">Lode</WORD>
+</LINE>
+<LINE>
+<WORD coords="143,1841,276,1808,1840">Runner</WORD>
+<WORD coords="288,1842,368,1809,1841">data</WORD>
+<WORD coords="382,1842,455,1809,1841">disk</WORD>
+<WORD coords="468,1842,513,1816,1841">on</WORD>
+<WORD coords="526,1842,633,1810,1841">which</WORD>
+<WORD coords="646,1843,680,1812,1843">to</WORD>
+<WORD coords="694,1843,779,1817,1842">save</WORD>
+<WORD coords="794,1851,875,1818,1842">your</WORD>
+<WORD coords="887,1844,1065,1811,1842">creations.</WORD>
+<WORD coords="1083,1844,1180,1811,1843">Enter</WORD>
+<WORD coords="1190,1844,1247,1811,1843">the</WORD>
+<WORD coords="1264,1844,1332,1811,1843">Edit</WORD>
+<WORD coords="1347,1844,1448,1812,1843">mode</WORD>
+</LINE>
+<LINE>
+<WORD coords="142,1894,173,1854,1885">(if</WORD>
+<WORD coords="186,1894,250,1861,1887">you</WORD>
+<WORD coords="265,1888,394,1854,1886">haven’t</WORD>
+<WORD coords="407,1888,497,1856,1887">done</WORD>
+<WORD coords="512,1888,552,1863,1888">so</WORD>
+<WORD coords="567,1896,713,1856,1887">already)</WORD>
+<WORD coords="729,1889,794,1857,1888">and</WORD>
+<WORD coords="809,1897,1191,1854,1888">press&quot;!&quot;for*&apos;lnitialize.&quot;</WORD>
+<WORD coords="1206,1889,1356,1857,1888">Remove</WORD>
+<WORD coords="1369,1897,1450,1864,1889">your</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+</PAGECOLUMN>
+<PAGECOLUMN>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="128,2008,146,1979,2008">6</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+</PAGECOLUMN>
+<PAGECOLUMN></PAGECOLUMN>
+</HIDDENTEXT>
+</OBJECT>
+<MAP name="Lode_Runner_disk_version_Broderbund_0007.djvu"/>
+<OBJECT data="file://localhost//var/tmp/autoclean/derive/lode-runner-disk-version-broderbund/Lode_Runner_disk_version_Broderbund.djvu" height="2088" type="image/x.djvu" usemap="Lode_Runner_disk_version_Broderbund_0008.djvu" width="1550">
+<PARAM name="PAGE" value="Lode_Runner_disk_version_Broderbund_0008.djvu"/>
+<PARAM name="DPI" value="300"/>
+<HIDDENTEXT>
+<PAGECOLUMN>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="134,112,226,80,111">Lode</WORD>
+<WORD coords="246,113,383,80,112">Runner</WORD>
+<WORD coords="397,114,472,80,113">disk</WORD>
+<WORD coords="490,114,557,81,113">and</WORD>
+<WORD coords="576,114,677,81,113">insert</WORD>
+<WORD coords="695,114,716,88,114">a</WORD>
+<WORD coords="734,114,832,81,113">blank</WORD>
+<WORD coords="849,114,923,82,113">disk</WORD>
+<WORD coords="939,115,973,82,114">of</WORD>
+<WORD coords="989,123,1072,89,114">your</WORD>
+<WORD coords="1087,115,1162,89,114">own</WORD>
+<WORD coords="1180,115,1244,82,114">into</WORD>
+<WORD coords="1261,115,1318,82,114">the</WORD>
+<WORD coords="1335,115,1435,82,114">drive.</WORD>
+</LINE>
+<LINE>
+<WORD coords="135,159,241,126,157">Press</WORD>
+<WORD coords="263,158,291,126,158">Y</WORD>
+<WORD coords="314,167,378,126,158">(for</WORD>
+<WORD coords="399,167,514,127,159">&quot;Yes”)</WORD>
+<WORD coords="540,159,570,127,158">in</WORD>
+<WORD coords="594,168,766,134,159">response</WORD>
+<WORD coords="787,160,822,130,160">to</WORD>
+<WORD coords="844,160,902,128,159">the</WORD>
+<WORD coords="925,161,1051,135,160">screen</WORD>
+<WORD coords="1073,168,1232,128,160">question</WORD>
+<WORD coords="1256,169,1347,128,160">(&quot;Are</WORD>
+<WORD coords="1369,169,1435,136,161">you</WORD>
+</LINE>
+<LINE>
+<WORD coords="133,212,264,171,203">sure?”)</WORD>
+<WORD coords="282,205,390,172,204">When</WORD>
+<WORD coords="405,205,463,172,204">the</WORD>
+<WORD coords="479,205,553,173,204">disk</WORD>
+<WORD coords="569,206,658,173,205">drive</WORD>
+<WORD coords="675,214,773,175,206">stops</WORD>
+<WORD coords="788,214,944,173,205">whirring,</WORD>
+<WORD coords="961,214,1043,181,205">your</WORD>
+<WORD coords="1056,206,1137,174,206">data</WORD>
+<WORD coords="1153,206,1226,174,205">disk</WORD>
+<WORD coords="1242,207,1269,174,206">is</WORD>
+<WORD coords="1286,215,1387,174,206">ready</WORD>
+<WORD coords="1402,207,1436,176,207">to</WORD>
+</LINE>
+<LINE>
+<WORD coords="133,255,208,224,250">use,</WORD>
+<WORD coords="224,250,292,218,249">and</WORD>
+<WORD coords="305,258,370,225,250">you</WORD>
+<WORD coords="384,251,449,225,250">can</WORD>
+<WORD coords="463,251,528,226,251">use</WORD>
+<WORD coords="544,251,561,219,250">it</WORD>
+<WORD coords="574,251,607,221,251">to</WORD>
+<WORD coords="621,252,735,221,251">create</WORD>
+<WORD coords="749,252,816,219,251">and</WORD>
+<WORD coords="830,252,914,226,251">save</WORD>
+<WORD coords="931,252,995,220,251">150</WORD>
+<WORD coords="1009,252,1157,220,251">different</WORD>
+<WORD coords="1170,252,1294,220,251">boards</WORD>
+<WORD coords="1306,252,1435,220,251">without</WORD>
+</LINE>
+<LINE>
+<WORD coords="134,303,359,263,294">reinitializing.</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="134,385,243,352,384">Note:</WORD>
+<WORD coords="260,385,332,353,385">Use</WORD>
+<WORD coords="347,385,411,353,384">this</WORD>
+<WORD coords="442,385,483,353,385">T</WORD>
+<WORD coords="508,386,694,354,385">command</WORD>
+<WORD coords="707,386,778,354,385">with</WORD>
+<WORD coords="793,386,926,355,385">caution</WORD>
+<WORD coords="940,387,984,361,387">as</WORD>
+<WORD coords="998,387,1020,354,386">it</WORD>
+<WORD coords="1033,387,1157,361,386">erases</WORD>
+<WORD coords="1171,387,1227,354,386">the</WORD>
+<WORD coords="1242,387,1344,354,386">entire</WORD>
+<WORD coords="1358,387,1438,354,386">data</WORD>
+</LINE>
+<LINE>
+<WORD coords="134,430,224,398,429">disk!</WORD>
+<WORD coords="239,437,290,398,429">By</WORD>
+<WORD coords="306,430,364,399,429">the</WORD>
+<WORD coords="384,439,465,405,429">way,</WORD>
+<WORD coords="487,431,544,399,430">the</WORD>
+<WORD coords="560,439,721,406,430">program</WORD>
+<WORD coords="739,430,797,400,430">will</WORD>
+<WORD coords="811,439,954,402,430">prevent</WORD>
+<WORD coords="969,439,1037,407,431">you</WORD>
+<WORD coords="1055,431,1139,400,430">from</WORD>
+<WORD coords="1156,439,1339,400,430">initializing</WORD>
+<WORD coords="1357,439,1442,400,431">(and</WORD>
+</LINE>
+<LINE>
+<WORD coords="135,483,282,443,474">erasing)</WORD>
+<WORD coords="294,483,380,451,475">your</WORD>
+<WORD coords="389,476,480,443,475">Lode</WORD>
+<WORD coords="494,476,632,444,475">Runner</WORD>
+<WORD coords="640,477,770,446,476">master</WORD>
+<WORD coords="778,477,859,444,476">disk.</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+</PAGECOLUMN>
+<PAGECOLUMN>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="132,612,167,580,612">3.</WORD>
+<WORD coords="185,612,434,578,611">DESIGNING</WORD>
+<WORD coords="453,613,578,580,612">YOUR</WORD>
+<WORD coords="597,613,701,580,612">OWN</WORD>
+<WORD coords="721,613,851,580,612">GAME</WORD>
+<WORD coords="870,614,1062,580,613">BOARDS</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="134,657,215,624,656">Now</WORD>
+<WORD coords="226,658,296,625,657">that</WORD>
+<WORD coords="310,666,375,632,658">you</WORD>
+<WORD coords="390,658,478,625,657">have</WORD>
+<WORD coords="492,658,536,633,657">an</WORD>
+<WORD coords="551,659,718,626,658">initialized</WORD>
+<WORD coords="733,659,811,627,659">data</WORD>
+<WORD coords="824,664,907,627,658">disk,</WORD>
+<WORD coords="921,667,985,634,659">you</WORD>
+<WORD coords="1001,660,1058,634,659">are</WORD>
+<WORD coords="1073,668,1174,627,659">ready</WORD>
+<WORD coords="1185,660,1218,629,660">to</WORD>
+<WORD coords="1231,660,1345,629,659">create</WORD>
+<WORD coords="1358,668,1438,634,659">your</WORD>
+</LINE>
+<LINE>
+<WORD coords="132,703,208,677,702">own</WORD>
+<WORD coords="224,711,359,678,702">games.</WORD>
+<WORD coords="379,704,473,671,703">From</WORD>
+<WORD coords="487,704,546,671,703">the</WORD>
+<WORD coords="563,705,653,672,704">Lode</WORD>
+<WORD coords="672,705,806,672,704">Runner</WORD>
+<WORD coords="822,705,930,672,704">Board</WORD>
+<WORD coords="948,705,1055,673,704">Editor</WORD>
+<WORD coords="1069,711,1202,680,705">screen,</WORD>
+<WORD coords="1219,714,1318,680,705">press</WORD>
+<WORD coords="1337,705,1361,673,705">E</WORD>
+<WORD coords="1378,713,1439,673,705">(for</WORD>
+</LINE>
+<LINE>
+<WORD coords="133,757,257,716,748">&quot;Edit&quot;).</WORD>
+<WORD coords="273,750,345,717,749">You</WORD>
+<WORD coords="359,749,417,717,749">will</WORD>
+<WORD coords="432,750,475,717,750">be</WORD>
+<WORD coords="492,751,600,718,750">asked</WORD>
+<WORD coords="613,751,648,720,751">to</WORD>
+<WORD coords="662,759,738,720,751">type</WORD>
+<WORD coords="755,750,784,719,750">in</WORD>
+<WORD coords="796,751,853,719,750">the</WORD>
+<WORD coords="869,751,1009,719,750">number</WORD>
+<WORD coords="1021,751,1055,719,751">of</WORD>
+<WORD coords="1068,752,1124,719,751">the</WORD>
+<WORD coords="1138,760,1239,726,751">game</WORD>
+<WORD coords="1254,752,1358,719,751">board</WORD>
+<WORD coords="1371,760,1436,727,752">you</WORD>
+</LINE>
+<LINE>
+<WORD coords="131,796,220,765,795">want</WORD>
+<WORD coords="236,796,269,765,795">to</WORD>
+<WORD coords="285,796,375,763,795">work</WORD>
+<WORD coords="390,796,435,770,795">on</WORD>
+<WORD coords="453,805,643,764,796">(001-150).</WORD>
+<WORD coords="664,797,725,764,796">For</WORD>
+<WORD coords="739,805,821,772,796">your</WORD>
+<WORD coords="833,798,901,765,797">first</WORD>
+<WORD coords="917,803,1032,765,797">board,</WORD>
+<WORD coords="1051,798,1115,772,798">use</WORD>
+<WORD coords="1132,798,1209,765,797">001.</WORD>
+<WORD coords="1227,806,1317,765,797">Type</WORD>
+<WORD coords="1335,797,1364,765,797">in</WORD>
+<WORD coords="1379,798,1437,766,797">the</WORD>
+</LINE>
+<LINE>
+<WORD coords="134,846,282,809,840">number,</WORD>
+<WORD coords="296,841,377,810,840">then</WORD>
+<WORD coords="391,849,491,816,841">press</WORD>
+<WORD coords="506,842,685,810,841">RETURN.</WORD>
+<WORD coords="699,843,769,810,842">The</WORD>
+<WORD coords="784,843,934,811,842">selected</WORD>
+<WORD coords="949,843,1070,818,842">screen</WORD>
+<WORD coords="1081,842,1138,811,842">will</WORD>
+<WORD coords="1152,851,1287,818,842">appear.</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="135,931,243,899,930">Note:</WORD>
+<WORD coords="261,932,450,899,931">Whenever</WORD>
+<WORD coords="459,940,527,907,932">you</WORD>
+<WORD coords="542,940,618,902,932">type</WORD>
+<WORD coords="633,932,664,900,931">in</WORD>
+<WORD coords="677,933,786,901,932">board</WORD>
+<WORD coords="797,933,958,901,932">numbers</WORD>
+<WORD coords="972,933,1002,901,932">in</WORD>
+<WORD coords="1016,941,1185,908,933">response</WORD>
+<WORD coords="1200,934,1232,903,934">to</WORD>
+<WORD coords="1244,941,1396,903,933">prompts</WORD>
+<WORD coords="1409,933,1440,901,933">in</WORD>
+</LINE>
+<LINE>
+<WORD coords="135,977,193,944,976">the</WORD>
+<WORD coords="210,977,325,945,976">Board</WORD>
+<WORD coords="341,983,458,945,977">Editor,</WORD>
+<WORD coords="476,986,545,953,978">you</WORD>
+<WORD coords="562,979,654,948,978">must</WORD>
+<WORD coords="670,986,749,948,979">type</WORD>
+<WORD coords="766,979,822,946,978">the</WORD>
+<WORD coords="840,979,943,946,978">entire</WORD>
+<WORD coords="961,979,1055,947,978">three</WORD>
+<WORD coords="1072,987,1150,947,978">digit</WORD>
+<WORD coords="1165,979,1309,947,978">number</WORD>
+<WORD coords="1322,979,1440,947,978">before</WORD>
+</LINE>
+<LINE>
+<WORD coords="133,1031,294,990,1022">pressing</WORD>
+<WORD coords="307,1024,481,991,1022">RETURN</WORD>
+<WORD coords="493,1031,569,991,1023">(i.e.,</WORD>
+<WORD coords="585,1024,608,992,1024">3</WORD>
+<WORD coords="621,1024,711,994,1023">must</WORD>
+<WORD coords="722,1025,768,992,1024">be</WORD>
+<WORD coords="782,1025,923,992,1024">entered</WORD>
+<WORD coords="933,1025,977,999,1025">as</WORD>
+<WORD coords="990,1030,1065,992,1027">003,</WORD>
+<WORD coords="1082,1024,1130,992,1024">47</WORD>
+<WORD coords="1139,1025,1182,1000,1025">as</WORD>
+<WORD coords="1196,1030,1270,993,1026">047,</WORD>
+<WORD coords="1288,1033,1364,993,1025">etc.)</WORD>
+<WORD coords="1380,1025,1444,993,1024">For</WORD>
+</LINE>
+<LINE>
+<WORD coords="137,1069,368,1035,1068">Commodore</WORD>
+<WORD coords="384,1077,452,1044,1069">you</WORD>
+<WORD coords="471,1077,550,1044,1069">may</WORD>
+<WORD coords="566,1070,633,1044,1070">use</WORD>
+<WORD coords="651,1070,708,1038,1069">the</WORD>
+<WORD coords="726,1070,783,1038,1069">left</WORD>
+<WORD coords="798,1070,869,1038,1069">and</WORD>
+<WORD coords="885,1079,967,1038,1070">right</WORD>
+<WORD coords="982,1071,1102,1045,1070">cursor</WORD>
+<WORD coords="1115,1078,1201,1038,1070">keys</WORD>
+<WORD coords="1219,1071,1252,1040,1071">to</WORD>
+<WORD coords="1269,1079,1343,1039,1070">skip</WORD>
+<WORD coords="1361,1071,1444,1046,1070">over</WORD>
+</LINE>
+<LINE>
+<WORD coords="135,1122,234,1082,1113">digits</WORD>
+<WORD coords="250,1114,289,1089,1113">or</WORD>
+<WORD coords="303,1115,336,1085,1115">to</WORD>
+<WORD coords="353,1115,454,1083,1114">make</WORD>
+<WORD coords="469,1116,675,1083,1115">corrections</WORD>
+<WORD coords="691,1116,808,1083,1115">before</WORD>
+<WORD coords="822,1125,983,1084,1115">pressing</WORD>
+<WORD coords="999,1116,1178,1084,1115">RETURN.</WORD>
+<WORD coords="1197,1117,1262,1084,1116">For</WORD>
+<WORD coords="1272,1117,1362,1084,1116">Atari</WORD>
+<WORD coords="1373,1125,1441,1092,1117">you</WORD>
+</LINE>
+<LINE>
+<WORD coords="136,1168,216,1134,1159">may</WORD>
+<WORD coords="226,1161,292,1135,1160">use</WORD>
+<WORD coords="306,1161,363,1128,1160">the</WORD>
+<WORD coords="376,1161,516,1128,1160">forward</WORD>
+<WORD coords="526,1162,597,1129,1161">and</WORD>
+<WORD coords="606,1162,694,1129,1161">back</WORD>
+<WORD coords="706,1162,811,1136,1161">arrow</WORD>
+<WORD coords="819,1170,904,1130,1162">keys</WORD>
+<WORD coords="918,1163,950,1132,1163">to</WORD>
+<WORD coords="963,1171,1037,1130,1162">skip</WORD>
+<WORD coords="1048,1163,1131,1137,1162">over</WORD>
+<WORD coords="1140,1171,1235,1130,1162">digits</WORD>
+<WORD coords="1247,1163,1286,1137,1162">or</WORD>
+<WORD coords="1296,1163,1328,1133,1163">to</WORD>
+<WORD coords="1342,1163,1441,1131,1162">make</WORD>
+</LINE>
+<LINE>
+<WORD coords="135,1206,341,1173,1205">corrections</WORD>
+<WORD coords="353,1207,471,1173,1206">before</WORD>
+<WORD coords="482,1215,643,1174,1206">pressing</WORD>
+<WORD coords="657,1207,836,1174,1206">RETURN.</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="133,1297,204,1264,1296">The</WORD>
+<WORD coords="223,1305,369,1272,1297">process</WORD>
+<WORD coords="387,1298,420,1266,1297">of</WORD>
+<WORD coords="438,1307,616,1266,1298">designing</WORD>
+<WORD coords="634,1307,717,1274,1300">your</WORD>
+<WORD coords="731,1299,805,1274,1298">own</WORD>
+<WORD coords="824,1300,950,1267,1299">boards</WORD>
+<WORD coords="969,1300,996,1267,1299">is</WORD>
+<WORD coords="1014,1307,1143,1267,1299">simple.</WORD>
+<WORD coords="1162,1300,1269,1267,1299">There</WORD>
+<WORD coords="1287,1300,1343,1275,1299">are</WORD>
+<WORD coords="1364,1300,1439,1268,1299">nine</WORD>
+</LINE>
+<LINE>
+<WORD coords="134,1343,233,1310,1342">basic</WORD>
+<WORD coords="252,1351,388,1311,1343">shapes</WORD>
+<WORD coords="407,1344,477,1312,1343">that</WORD>
+<WORD coords="499,1344,598,1312,1343">make</WORD>
+<WORD coords="618,1352,664,1319,1344">up</WORD>
+<WORD coords="683,1344,724,1313,1344">all</WORD>
+<WORD coords="745,1345,835,1313,1344">Lode</WORD>
+<WORD coords="857,1345,994,1313,1344">Runner</WORD>
+<WORD coords="1011,1353,1114,1320,1344">game</WORD>
+<WORD coords="1135,1346,1271,1313,1345">boards.</WORD>
+<WORD coords="1295,1346,1386,1314,1345">Each</WORD>
+<WORD coords="1405,1346,1439,1314,1345">of</WORD>
+</LINE>
+<LINE>
+<WORD coords="133,1388,235,1356,1387">these</WORD>
+<WORD coords="252,1396,386,1357,1388">shapes</WORD>
+<WORD coords="402,1389,429,1357,1388">is</WORD>
+<WORD coords="444,1390,625,1358,1389">controlled</WORD>
+<WORD coords="642,1398,684,1358,1390">by</WORD>
+<WORD coords="699,1390,767,1365,1389">one</WORD>
+<WORD coords="782,1390,816,1358,1390">of</WORD>
+<WORD coords="832,1391,908,1358,1390">nine</WORD>
+<WORD coords="926,1391,1066,1359,1390">number</WORD>
+<WORD coords="1080,1399,1162,1359,1390">keys</WORD>
+<WORD coords="1180,1399,1274,1359,1391">(1-9).</WORD>
+<WORD coords="1290,1392,1374,1359,1391">Zero</WORD>
+<WORD coords="1392,1400,1437,1359,1397">(0)</WORD>
+</LINE>
+<LINE>
+<WORD coords="136,1434,256,1402,1433">makes</WORD>
+<WORD coords="272,1434,293,1409,1434">a</WORD>
+<WORD coords="307,1435,416,1402,1434">blank.</WORD>
+<WORD coords="432,1435,479,1402,1434">To</WORD>
+<WORD coords="493,1443,616,1403,1435">design</WORD>
+<WORD coords="631,1436,652,1410,1436">a</WORD>
+<WORD coords="666,1444,768,1410,1435">game</WORD>
+<WORD coords="783,1442,916,1411,1436">screen,</WORD>
+<WORD coords="931,1445,996,1411,1437">you</WORD>
+<WORD coords="1013,1445,1129,1404,1436">simply</WORD>
+<WORD coords="1143,1437,1241,1412,1436">move</WORD>
+<WORD coords="1254,1437,1311,1405,1436">the</WORD>
+<WORD coords="1325,1438,1441,1412,1437">cursor</WORD>
+</LINE>
+<LINE>
+<WORD coords="135,1479,267,1446,1478">around</WORD>
+<WORD coords="289,1479,347,1446,1478">the</WORD>
+<WORD coords="372,1480,499,1454,1479">screen</WORD>
+<WORD coords="521,1480,597,1448,1479">with</WORD>
+<WORD coords="618,1481,676,1448,1480">the</WORD>
+<WORD coords="700,1481,820,1455,1480">cursor</WORD>
+<WORD coords="842,1482,1037,1451,1481">movement</WORD>
+<WORD coords="1060,1489,1146,1450,1481">keys</WORD>
+<WORD coords="1169,1482,1237,1450,1481">and</WORD>
+<WORD coords="1260,1490,1359,1450,1481">place</WORD>
+<WORD coords="1381,1482,1439,1450,1481">the</WORD>
+</LINE>
+<LINE>
+<WORD coords="135,1532,271,1492,1523">shapes</WORD>
+<WORD coords="291,1525,406,1493,1524">where</WORD>
+<WORD coords="428,1533,495,1500,1525">you</WORD>
+<WORD coords="516,1526,606,1496,1525">want</WORD>
+<WORD coords="626,1526,720,1494,1525">them</WORD>
+<WORD coords="742,1534,783,1495,1526">by</WORD>
+<WORD coords="805,1535,964,1495,1526">pressing</WORD>
+<WORD coords="984,1527,1042,1495,1526">the</WORD>
+<WORD coords="1065,1535,1277,1495,1527">appropriate</WORD>
+<WORD coords="1300,1528,1441,1496,1527">number</WORD>
+</LINE>
+<LINE>
+<WORD coords="135,1577,231,1537,1569">keys.</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="137,1661,352,1628,1660">Remember:</WORD>
+<WORD coords="367,1662,438,1629,1661">You</WORD>
+<WORD coords="454,1662,571,1629,1661">MUST</WORD>
+<WORD coords="585,1663,673,1630,1662">have</WORD>
+<WORD coords="687,1663,731,1638,1662">an</WORD>
+<WORD coords="747,1664,915,1631,1662">initialized</WORD>
+<WORD coords="929,1664,1009,1632,1664">data</WORD>
+<WORD coords="1021,1664,1095,1632,1663">disk</WORD>
+<WORD coords="1108,1664,1152,1639,1663">on</WORD>
+<WORD coords="1168,1664,1256,1632,1663">hand</WORD>
+<WORD coords="1271,1664,1290,1632,1663">if</WORD>
+<WORD coords="1303,1672,1367,1639,1664">you</WORD>
+<WORD coords="1382,1664,1440,1639,1663">are</WORD>
+</LINE>
+<LINE>
+<WORD coords="134,1714,235,1673,1704">going</WORD>
+<WORD coords="250,1706,285,1675,1706">to</WORD>
+<WORD coords="301,1707,387,1681,1706">save</WORD>
+<WORD coords="402,1715,485,1681,1706">your</WORD>
+<WORD coords="497,1708,667,1675,1706">creations</WORD>
+<WORD coords="681,1708,715,1678,1708">to</WORD>
+<WORD coords="731,1713,814,1676,1707">disk;</WORD>
+<WORD coords="830,1717,894,1683,1708">you</WORD>
+<WORD coords="910,1709,1034,1679,1708">cannot</WORD>
+<WORD coords="1049,1709,1114,1684,1709">use</WORD>
+<WORD coords="1129,1709,1185,1677,1708">the</WORD>
+<WORD coords="1201,1710,1291,1677,1709">Lode</WORD>
+<WORD coords="1308,1710,1441,1677,1709">Runner</WORD>
+</LINE>
+<LINE>
+<WORD coords="136,1751,262,1720,1750">master</WORD>
+<WORD coords="273,1751,347,1718,1750">disk</WORD>
+<WORD coords="358,1752,408,1719,1751">for</WORD>
+<WORD coords="417,1752,482,1719,1751">this</WORD>
+<WORD coords="495,1761,653,1727,1752">purpose.</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+</PAGECOLUMN>
+<PAGECOLUMN>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="1407,2013,1426,1984,2013">7</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+</PAGECOLUMN>
+</HIDDENTEXT>
+</OBJECT>
+<MAP name="Lode_Runner_disk_version_Broderbund_0008.djvu"/>
+<OBJECT data="file://localhost//var/tmp/autoclean/derive/lode-runner-disk-version-broderbund/Lode_Runner_disk_version_Broderbund.djvu" height="2088" type="image/x.djvu" usemap="Lode_Runner_disk_version_Broderbund_0009.djvu" width="1550">
+<PARAM name="PAGE" value="Lode_Runner_disk_version_Broderbund_0009.djvu"/>
+<PARAM name="DPI" value="300"/>
+<HIDDENTEXT>
+<PAGECOLUMN>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="122,113,403,80,112">IMPORTANT:</WORD>
+<WORD coords="422,114,497,81,114">See</WORD>
+<WORD coords="517,122,582,82,113">tips</WORD>
+<WORD coords="602,114,648,89,113">on</WORD>
+<WORD coords="668,122,791,82,113">saving</WORD>
+<WORD coords="807,122,894,89,114">your</WORD>
+<WORD coords="911,115,1084,82,113">creations</WORD>
+<WORD coords="1103,114,1222,82,113">below.</WORD>
+<WORD coords="1248,114,1318,82,113">You</WORD>
+<WORD coords="1339,114,1431,83,113">must</WORD>
+</LINE>
+<LINE>
+<WORD coords="122,159,211,133,158">save</WORD>
+<WORD coords="230,167,318,134,158">your</WORD>
+<WORD coords="334,167,442,134,158">game</WORD>
+<WORD coords="465,160,556,128,159">each</WORD>
+<WORD coords="578,160,658,127,159">time</WORD>
+<WORD coords="678,168,748,135,160">you</WORD>
+<WORD coords="769,167,839,127,159">quit</WORD>
+<WORD coords="860,160,918,127,159">the</WORD>
+<WORD coords="937,168,1044,135,159">game</WORD>
+<WORD coords="1064,168,1257,129,159">generator,</WORD>
+<WORD coords="1283,160,1373,134,158">even</WORD>
+<WORD coords="1395,159,1429,129,159">to</WORD>
+</LINE>
+<LINE>
+<WORD coords="120,212,276,172,203">playtest.</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="121,296,317,262,295">CURSOR</WORD>
+<WORD coords="338,296,603,263,295">MOVEMENT</WORD>
+<WORD coords="621,297,896,263,296">CONTROLS:</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="122,340,129,309,340">I</WORD>
+<WORD coords="195,335,217,324,338">=</WORD>
+<WORD coords="230,349,274,316,341">up</WORD>
+<WORD coords="287,342,308,317,342">a</WORD>
+<WORD coords="321,341,380,309,340">line</WORD>
+</LINE>
+<LINE>
+<WORD coords="122,385,153,353,385">M</WORD>
+<WORD coords="196,380,217,368,383">=</WORD>
+<WORD coords="230,386,327,354,385">down</WORD>
+<WORD coords="340,387,362,361,387">a</WORD>
+<WORD coords="375,387,436,354,386">line</WORD>
+</LINE>
+<LINE>
+<WORD coords="120,431,141,399,431">J</WORD>
+<WORD coords="196,426,218,414,428">=</WORD>
+<WORD coords="232,432,283,400,431">left</WORD>
+<WORD coords="294,432,316,407,432">a</WORD>
+<WORD coords="328,432,496,400,431">character</WORD>
+</LINE>
+<LINE>
+<WORD coords="122,477,150,445,477">K</WORD>
+<WORD coords="196,472,218,460,474">=</WORD>
+<WORD coords="233,486,307,445,477">right</WORD>
+<WORD coords="320,478,341,453,478">a</WORD>
+<WORD coords="353,479,522,446,478">character</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+</PAGECOLUMN>
+<PAGECOLUMN>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="123,570,247,537,569">LODE</WORD>
+<WORD coords="267,570,461,538,569">RUNNER</WORD>
+<WORD coords="481,571,686,537,570">SHAPES:</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH></PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH></PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="123,673,185,597,673">□</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="236,635,256,603,635">0</WORD>
+<WORD coords="291,630,312,618,633">=</WORD>
+<WORD coords="325,636,422,603,635">blank</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="833,663,884,623,663">X</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="924,639,945,607,639">5</WORD>
+<WORD coords="983,634,1004,622,636">=</WORD>
+<WORD coords="1016,647,1087,610,638">trap</WORD>
+<WORD coords="1098,639,1180,607,638">door</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="129,759,156,728,759">■</WORD>
+<WORD coords="168,760,183,728,760">1</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="129,779,143,762,779">■</WORD>
+<WORD coords="155,779,182,762,779">■</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="237,766,249,736,766">1</WORD>
+<WORD coords="289,762,311,750,765">=</WORD>
+<WORD coords="325,775,481,735,767">diggable</WORD>
+<WORD coords="494,768,576,735,767">floor</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH></PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="925,770,947,739,770">6</WORD>
+<WORD coords="984,764,1005,752,766">=</WORD>
+<WORD coords="1033,770,1152,737,769">ladder</WORD>
+<WORD coords="1175,769,1247,737,768">that</WORD>
+<WORD coords="1274,777,1428,743,768">appears</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="129,793,144,773,793">■</WORD>
+<WORD coords="154,793,182,773,793">■</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH></PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="836,800,885,776,800">i—*</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="1038,816,1119,784,815">after</WORD>
+<WORD coords="1130,824,1252,783,815">getting</WORD>
+<WORD coords="1267,815,1305,783,814">all</WORD>
+<WORD coords="1318,823,1395,782,814">gold</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="127,923,189,849,923">1</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="234,905,255,874,905">2</WORD>
+<WORD coords="289,900,311,888,903">=</WORD>
+<WORD coords="326,915,529,874,905">undiggable</WORD>
+<WORD coords="544,907,626,875,906">floor</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="827,922,889,854,922">D</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="924,906,945,875,906">7</WORD>
+<WORD coords="983,901,1004,890,908">=</WORD>
+<WORD coords="1018,915,1096,874,906">gold</WORD>
+<WORD coords="1110,907,1207,874,906">chest</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="131,1057,177,985,1057">H</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="232,1026,254,995,1026">3</WORD>
+<WORD coords="289,1021,310,1009,1023">=</WORD>
+<WORD coords="325,1027,438,994,1026">ladder</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="837,1050,885,970,1050">%</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="922,1028,944,997,1028">8</WORD>
+<WORD coords="982,1022,1003,1011,1025">=</WORD>
+<WORD coords="1019,1036,1141,1003,1027">enemy</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH></PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="232,1161,255,1131,1161">4</WORD>
+<WORD coords="288,1156,310,1144,1158">=</WORD>
+<WORD coords="324,1162,413,1130,1161">hand</WORD>
+<WORD coords="426,1163,506,1137,1162">over</WORD>
+<WORD coords="518,1163,607,1130,1162">hand</WORD>
+<WORD coords="620,1163,680,1131,1162">bar</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="831,1172,889,1096,1172">*</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="924,1163,945,1132,1163">9</WORD>
+<WORD coords="983,1157,1005,1146,1164">=</WORD>
+<WORD coords="1017,1171,1127,1131,1162">player</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+</PAGECOLUMN>
+<PAGECOLUMN>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="120,1252,228,1220,1251">There</WORD>
+<WORD coords="247,1252,305,1227,1252">are</WORD>
+<WORD coords="324,1253,345,1228,1253">a</WORD>
+<WORD coords="360,1252,426,1221,1252">few</WORD>
+<WORD coords="443,1261,599,1221,1252">practical</WORD>
+<WORD coords="618,1253,803,1221,1252">limitations</WORD>
+<WORD coords="823,1261,997,1222,1252">regarding</WORD>
+<WORD coords="1013,1253,1070,1222,1252">the</WORD>
+<WORD coords="1090,1253,1230,1222,1252">number</WORD>
+<WORD coords="1246,1253,1280,1222,1252">of</WORD>
+<WORD coords="1296,1261,1428,1221,1252">objects</WORD>
+</LINE>
+<LINE>
+<WORD coords="120,1305,184,1272,1297">you</WORD>
+<WORD coords="199,1297,264,1272,1296">can</WORD>
+<WORD coords="280,1298,356,1273,1298">use:</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+</PAGECOLUMN>
+<PAGECOLUMN>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="121,1388,209,1355,1387">YOU</WORD>
+<WORD coords="230,1388,348,1355,1387">MUST</WORD>
+<WORD coords="366,1388,477,1356,1388">HAVE</WORD>
+<WORD coords="497,1389,586,1356,1388">ONE</WORD>
+<WORD coords="605,1388,800,1357,1388">’•PLAYER&quot;</WORD>
+<WORD coords="819,1389,879,1356,1389">ON</WORD>
+<WORD coords="898,1390,1016,1356,1389">YOUR</WORD>
+<WORD coords="1037,1390,1158,1356,1388">GAME</WORD>
+<WORD coords="1178,1389,1323,1356,1388">BOARD</WORD>
+<WORD coords="1345,1389,1428,1356,1388">FOR</WORD>
+</LINE>
+<LINE>
+<WORD coords="121,1434,239,1400,1433">YOUR</WORD>
+<WORD coords="257,1434,379,1401,1433">GAME</WORD>
+<WORD coords="394,1435,452,1402,1434">TO</WORD>
+<WORD coords="469,1434,522,1402,1434">BE</WORD>
+<WORD coords="542,1435,752,1403,1434">PLAYABLE</WORD>
+<WORD coords="768,1425,792,1420,1430">-</WORD>
+<WORD coords="808,1440,871,1403,1435">i.e.,</WORD>
+<WORD coords="891,1435,950,1402,1434">NO</WORD>
+<WORD coords="968,1441,1100,1402,1435">MORE,</WORD>
+<WORD coords="1120,1436,1179,1402,1435">NO</WORD>
+<WORD coords="1196,1436,1300,1402,1435">LESS</WORD>
+<WORD coords="1316,1434,1428,1403,1434">THAN</WORD>
+</LINE>
+<LINE>
+<WORD coords="122,1479,209,1446,1478">ONE</WORD>
+<WORD coords="223,1479,332,1446,1478">LODE</WORD>
+<WORD coords="347,1480,520,1447,1479">RUNNER</WORD>
+<WORD coords="534,1480,781,1447,1479">COMMANDO</WORD>
+<WORD coords="796,1488,945,1447,1480">(SHAPE</WORD>
+<WORD coords="956,1489,1014,1448,1485">#9)</WORD>
+<WORD coords="1030,1481,1144,1447,1480">MUST</WORD>
+<WORD coords="1158,1480,1209,1448,1480">BE</WORD>
+<WORD coords="1224,1480,1429,1447,1479">INCLUDED</WORD>
+</LINE>
+<LINE>
+<WORD coords="124,1524,160,1492,1524">IN</WORD>
+<WORD coords="178,1525,299,1492,1524">YOUR</WORD>
+<WORD coords="318,1526,439,1492,1525">GAME</WORD>
+<WORD coords="459,1526,606,1493,1525">BOARD</WORD>
+<WORD coords="627,1527,794,1493,1526">DESIGN.</WORD>
+<WORD coords="815,1532,1077,1493,1526">OTHERWISE,</WORD>
+<WORD coords="1096,1526,1222,1494,1526">WHEN</WORD>
+<WORD coords="1240,1527,1328,1493,1526">YOU</WORD>
+<WORD coords="1347,1526,1430,1494,1525">TRY</WORD>
+</LINE>
+<LINE>
+<WORD coords="124,1571,294,1538,1570">PLAYING</WORD>
+<WORD coords="307,1572,423,1538,1571">YOUR</WORD>
+<WORD coords="436,1577,563,1539,1571">GAME,</WORD>
+<WORD coords="576,1572,662,1539,1571">YOU</WORD>
+<WORD coords="675,1572,769,1540,1571">WILL</WORD>
+<WORD coords="781,1572,833,1540,1572">BE</WORD>
+<WORD coords="847,1573,1068,1540,1572">RETURNED</WORD>
+<WORD coords="1079,1573,1136,1539,1572">TO</WORD>
+<WORD coords="1149,1573,1266,1540,1572">DEMO</WORD>
+<WORD coords="1280,1572,1407,1539,1571">MODE.</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="121,1662,193,1630,1661">You</WORD>
+<WORD coords="210,1670,286,1637,1661">may</WORD>
+<WORD coords="301,1662,387,1630,1661">have</WORD>
+<WORD coords="405,1667,434,1631,1665">1,</WORD>
+<WORD coords="450,1668,481,1631,1666">2,</WORD>
+<WORD coords="496,1667,529,1632,1665">3,</WORD>
+<WORD coords="545,1662,567,1632,1662">4</WORD>
+<WORD coords="580,1663,617,1638,1662">or</WORD>
+<WORD coords="630,1663,651,1631,1663">5</WORD>
+<WORD coords="666,1670,789,1638,1662">enemy</WORD>
+<WORD coords="803,1671,929,1631,1662">guards</WORD>
+<WORD coords="944,1671,1068,1631,1662">(shape</WORD>
+<WORD coords="1081,1671,1139,1632,1667">#8)</WORD>
+<WORD coords="1154,1663,1198,1638,1662">on</WORD>
+<WORD coords="1214,1663,1235,1638,1663">a</WORD>
+<WORD coords="1249,1663,1363,1631,1662">board.</WORD>
+<WORD coords="1380,1663,1430,1631,1662">No</WORD>
+</LINE>
+<LINE>
+<WORD coords="124,1707,215,1682,1706">more</WORD>
+<WORD coords="227,1708,307,1676,1707">than</WORD>
+<WORD coords="319,1713,394,1675,1707">five,</WORD>
+<WORD coords="410,1708,453,1683,1707">no</WORD>
+<WORD coords="468,1708,539,1676,1707">less</WORD>
+<WORD coords="552,1710,632,1676,1708">than</WORD>
+<WORD coords="645,1709,724,1683,1708">one.</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="123,1798,193,1765,1797">The</WORD>
+<WORD coords="208,1798,303,1766,1798">other</WORD>
+<WORD coords="318,1807,450,1766,1798">shapes</WORD>
+<WORD coords="468,1807,551,1766,1800">(1-7)</WORD>
+<WORD coords="569,1799,644,1767,1798">also</WORD>
+<WORD coords="660,1800,748,1767,1798">have</WORD>
+<WORD coords="765,1800,943,1767,1799">numerical</WORD>
+<WORD coords="959,1805,1062,1767,1799">limits,</WORD>
+<WORD coords="1077,1807,1205,1767,1799">though</WORD>
+<WORD coords="1219,1808,1284,1774,1799">you</WORD>
+<WORD coords="1301,1799,1359,1774,1798">are</WORD>
+<WORD coords="1376,1799,1430,1769,1798">not</WORD>
+</LINE>
+<LINE>
+<WORD coords="125,1852,217,1811,1842">likely</WORD>
+<WORD coords="234,1844,269,1814,1844">to</WORD>
+<WORD coords="289,1844,423,1813,1843">exceed</WORD>
+<WORD coords="442,1845,547,1812,1844">them.</WORD>
+<WORD coords="570,1844,590,1813,1844">If</WORD>
+<WORD coords="609,1853,674,1820,1845">you</WORD>
+<WORD coords="695,1850,751,1813,1845">do,</WORD>
+<WORD coords="771,1845,829,1813,1844">the</WORD>
+<WORD coords="849,1853,1004,1820,1844">program</WORD>
+<WORD coords="1022,1844,1081,1813,1844">will</WORD>
+<WORD coords="1101,1853,1219,1813,1844">simply</WORD>
+<WORD coords="1240,1853,1354,1813,1844">ignore</WORD>
+<WORD coords="1372,1845,1431,1813,1844">the</WORD>
+</LINE>
+<LINE>
+<WORD coords="125,1890,266,1864,1889">excess.</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+</PAGECOLUMN>
+<PAGECOLUMN>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="116,1992,135,1964,1992">8</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+</PAGECOLUMN>
+<PAGECOLUMN></PAGECOLUMN>
+</HIDDENTEXT>
+</OBJECT>
+<MAP name="Lode_Runner_disk_version_Broderbund_0009.djvu"/>
+<OBJECT data="file://localhost//var/tmp/autoclean/derive/lode-runner-disk-version-broderbund/Lode_Runner_disk_version_Broderbund.djvu" height="2088" type="image/x.djvu" usemap="Lode_Runner_disk_version_Broderbund_0010.djvu" width="1550">
+<PARAM name="PAGE" value="Lode_Runner_disk_version_Broderbund_0010.djvu"/>
+<PARAM name="DPI" value="300"/>
+<HIDDENTEXT>
+<PAGECOLUMN>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="95,159,380,126,158">Commodore:</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="97,205,192,172,204">From</WORD>
+<WORD coords="210,204,320,172,203">within</WORD>
+<WORD coords="338,204,396,172,203">the</WORD>
+<WORD coords="415,212,519,178,203">game</WORD>
+<WORD coords="538,212,729,173,202">generator,</WORD>
+<WORD coords="751,211,815,177,202">you</WORD>
+<WORD coords="837,210,913,177,201">may</WORD>
+<WORD coords="933,202,1008,170,201">also</WORD>
+<WORD coords="1027,201,1110,169,200">view</WORD>
+<WORD coords="1129,208,1286,168,200">adjacent</WORD>
+<WORD coords="1306,200,1396,167,199">Lode</WORD>
+</LINE>
+<LINE>
+<WORD coords="97,250,230,218,249">Runner</WORD>
+<WORD coords="241,250,365,218,249">boards</WORD>
+<WORD coords="378,258,420,218,250">by</WORD>
+<WORD coords="433,258,584,217,248">pressing</WORD>
+<WORD coords="598,249,741,215,248">CTRL-F</WORD>
+<WORD coords="754,256,814,216,247">(for</WORD>
+<WORD coords="824,255,970,215,247">forward)</WORD>
+<WORD coords="984,247,1021,222,246">or</WORD>
+<WORD coords="1031,247,1176,214,246">CTRL-B</WORD>
+<WORD coords="1190,254,1249,214,245">(for</WORD>
+<WORD coords="1260,253,1366,213,245">back).</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="96,342,214,309,341">Atari:</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="98,386,193,354,385">From</WORD>
+<WORD coords="211,386,321,354,385">within</WORD>
+<WORD coords="339,386,397,354,385">the</WORD>
+<WORD coords="417,394,520,360,385">game</WORD>
+<WORD coords="540,393,731,355,384">generator,</WORD>
+<WORD coords="752,392,817,360,384">you</WORD>
+<WORD coords="838,392,915,359,383">may</WORD>
+<WORD coords="935,384,1010,351,383">also</WORD>
+<WORD coords="1028,383,1111,351,382">view</WORD>
+<WORD coords="1130,390,1287,350,382">adjacent</WORD>
+<WORD coords="1308,382,1397,349,381">Lode</WORD>
+</LINE>
+<LINE>
+<WORD coords="99,432,233,400,431">Runner</WORD>
+<WORD coords="244,431,368,399,430">boards</WORD>
+<WORD coords="382,439,423,400,431">by</WORD>
+<WORD coords="436,439,589,399,430">pressing</WORD>
+<WORD coords="600,430,658,398,429">the</WORD>
+<WORD coords="669,430,804,398,429">forward</WORD>
+<WORD coords="817,430,855,404,429">or</WORD>
+<WORD coords="864,429,951,398,428">back</WORD>
+<WORD coords="963,429,1063,404,427">arrow</WORD>
+<WORD coords="1076,436,1166,397,427">keys.</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+</PAGECOLUMN>
+<PAGECOLUMN>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="97,568,131,537,567">4.</WORD>
+<WORD coords="161,568,325,535,567">SAVING</WORD>
+<WORD coords="343,568,471,535,567">YOUR</WORD>
+<WORD coords="490,568,762,534,566">CREATIONS</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="98,615,205,582,614">When</WORD>
+<WORD coords="219,623,284,589,615">you</WORD>
+<WORD coords="299,614,396,581,613">finish</WORD>
+<WORD coords="411,622,588,581,613">designing</WORD>
+<WORD coords="604,614,625,588,614">a</WORD>
+<WORD coords="640,614,763,587,612">screen</WORD>
+<WORD coords="776,613,814,587,612">or</WORD>
+<WORD coords="825,613,923,580,612">when</WORD>
+<WORD coords="938,621,1002,587,612">you</WORD>
+<WORD coords="1017,612,1104,581,611">want</WORD>
+<WORD coords="1116,612,1150,581,611">to</WORD>
+<WORD coords="1165,619,1239,578,610">play</WORD>
+<WORD coords="1250,611,1317,580,611">test</WORD>
+<WORD coords="1333,611,1351,578,610">it</WORD>
+<WORD coords="1365,610,1401,584,609">or</WORD>
+</LINE>
+<LINE>
+<WORD coords="97,660,172,628,659">take</WORD>
+<WORD coords="184,660,206,634,660">a</WORD>
+<WORD coords="217,660,379,627,659">break...</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="98,751,184,718,750">YOU</WORD>
+<WORD coords="199,751,314,717,750">MUST</WORD>
+<WORD coords="325,750,432,718,749">SAVE</WORD>
+<WORD coords="443,750,524,718,750">THE</WORD>
+<WORD coords="537,750,679,717,749">BOARD</WORD>
+<WORD coords="692,750,749,716,749">ON</WORD>
+<WORD coords="763,749,878,716,748">YOUR</WORD>
+<WORD coords="892,748,1115,716,747">INITIALIZED</WORD>
+<WORD coords="1129,747,1233,715,747">DATA</WORD>
+<WORD coords="1246,747,1336,714,746">DISK</WORD>
+<WORD coords="1349,746,1401,714,746">BY</WORD>
+</LINE>
+<LINE>
+<WORD coords="98,797,249,763,796">TYPING</WORD>
+<WORD coords="262,797,408,763,796">CTRL-S</WORD>
+<WORD coords="422,804,482,764,795">(for</WORD>
+<WORD coords="492,804,635,763,795">&quot;Save”).</WORD>
+<WORD coords="651,795,684,763,795">IF</WORD>
+<WORD coords="695,796,782,762,795">YOU</WORD>
+<WORD coords="797,795,855,762,794">DO</WORD>
+<WORD coords="868,795,952,761,794">NOT</WORD>
+<WORD coords="964,794,1070,761,793">SAVE</WORD>
+<WORD coords="1082,793,1162,761,793">THE</WORD>
+<WORD coords="1175,794,1292,760,792">GAME</WORD>
+<WORD coords="1304,793,1362,760,792">ON</WORD>
+<WORD coords="1375,792,1402,760,792">A</WORD>
+</LINE>
+<LINE>
+<WORD coords="101,842,211,810,842">DATA</WORD>
+<WORD coords="233,847,338,809,841">DISK,</WORD>
+<WORD coords="361,841,444,810,841">THE</WORD>
+<WORD coords="466,841,613,809,840">BOARD</WORD>
+<WORD coords="633,840,731,809,840">WILL</WORD>
+<WORD coords="752,840,805,809,840">BE</WORD>
+<WORD coords="826,840,934,807,839">LOST</WORD>
+<WORD coords="953,839,1078,807,839">WHEN</WORD>
+<WORD coords="1099,839,1186,807,839">YOU</WORD>
+<WORD coords="1210,838,1300,807,837">EXIT</WORD>
+<WORD coords="1318,838,1401,806,837">THE</WORD>
+</LINE>
+<LINE>
+<WORD coords="99,889,219,855,888">GAME</WORD>
+<WORD coords="232,888,502,855,887">GENERATOR!</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+</PAGECOLUMN>
+<PAGECOLUMN>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="99,1025,132,994,1024">5.</WORD>
+<WORD coords="161,1025,351,991,1023">PLAYING</WORD>
+<WORD coords="368,1024,495,991,1023">YOUR</WORD>
+<WORD coords="513,1024,647,991,1023">GAME</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="99,1071,190,1038,1069">After</WORD>
+<WORD coords="211,1078,278,1045,1070">you</WORD>
+<WORD coords="303,1070,391,1038,1069">have</WORD>
+<WORD coords="416,1070,527,1037,1069">saved</WORD>
+<WORD coords="551,1070,573,1044,1070">a</WORD>
+<WORD coords="595,1070,701,1037,1069">board</WORD>
+<WORD coords="725,1077,839,1037,1068">(using</WORD>
+<WORD coords="862,1076,1037,1035,1067">CTRL-S),</WORD>
+<WORD coords="1060,1076,1139,1038,1068">type</WORD>
+<WORD coords="1162,1067,1318,1033,1066">CTRL-Q</WORD>
+<WORD coords="1341,1074,1404,1035,1065">(for</WORD>
+</LINE>
+<LINE>
+<WORD coords="100,1124,231,1083,1115">&quot;Quit&quot;).</WORD>
+<WORD coords="251,1117,407,1083,1115">CTRL-Q</WORD>
+<WORD coords="426,1116,556,1085,1115">returns</WORD>
+<WORD coords="574,1124,638,1090,1115">you</WORD>
+<WORD coords="657,1115,691,1085,1115">to</WORD>
+<WORD coords="708,1115,767,1083,1114">the</WORD>
+<WORD coords="786,1115,895,1082,1114">Board</WORD>
+<WORD coords="916,1114,1024,1082,1113">Editor</WORD>
+<WORD coords="1041,1114,1174,1088,1113">screen.</WORD>
+<WORD coords="1196,1113,1290,1081,1112">From</WORD>
+<WORD coords="1307,1113,1402,1080,1111">there</WORD>
+</LINE>
+<LINE>
+<WORD coords="100,1170,217,1130,1161">simply</WORD>
+<WORD coords="229,1170,308,1132,1162">type</WORD>
+<WORD coords="325,1161,349,1130,1161">P</WORD>
+<WORD coords="366,1170,427,1130,1161">(for</WORD>
+<WORD coords="440,1170,561,1129,1161">&quot;Play&quot;)</WORD>
+<WORD coords="579,1161,644,1129,1160">and</WORD>
+<WORD coords="662,1161,829,1128,1160">RETURN</WORD>
+<WORD coords="843,1161,877,1130,1161">to</WORD>
+<WORD coords="892,1169,967,1128,1159">play</WORD>
+<WORD coords="980,1160,1037,1127,1159">the</WORD>
+<WORD coords="1051,1168,1152,1134,1159">game</WORD>
+<WORD coords="1167,1159,1271,1126,1158">board</WORD>
+<WORD coords="1285,1167,1402,1127,1158">you&apos;ve</WORD>
+</LINE>
+<LINE>
+<WORD coords="99,1207,251,1175,1206">created.</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+</PAGECOLUMN>
+<PAGECOLUMN>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="100,1343,256,1310,1342">OTHER</WORD>
+<WORD coords="276,1342,378,1311,1342">EDIT</WORD>
+<WORD coords="394,1343,526,1310,1342">MODE</WORD>
+<WORD coords="545,1343,817,1309,1341">COMMANDS</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="100,1389,172,1357,1388">The</WORD>
+<WORD coords="196,1389,297,1356,1388">other</WORD>
+<WORD coords="320,1397,515,1356,1387">single-key</WORD>
+<WORD coords="538,1388,746,1356,1387">commands</WORD>
+<WORD coords="773,1387,940,1355,1386">available</WORD>
+<WORD coords="964,1387,1049,1355,1386">from</WORD>
+<WORD coords="1072,1386,1130,1355,1385">the</WORD>
+<WORD coords="1157,1386,1268,1354,1385">Board</WORD>
+<WORD coords="1295,1385,1404,1353,1384">Editor</WORD>
+</LINE>
+<LINE>
+<WORD coords="102,1442,260,1401,1434">(CTRL-E</WORD>
+<WORD coords="273,1442,405,1402,1433">screen)</WORD>
+<WORD coords="420,1434,476,1409,1433">are</WORD>
+<WORD coords="490,1434,531,1408,1434">as</WORD>
+<WORD coords="543,1434,677,1402,1433">follows:</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="102,1523,126,1492,1523">P</WORD>
+<WORD coords="141,1532,245,1492,1523">(Play)</WORD>
+<WORD coords="258,1514,283,1509,1518">-</WORD>
+<WORD coords="295,1524,371,1492,1523">Lets</WORD>
+<WORD coords="383,1532,448,1499,1524">you</WORD>
+<WORD coords="463,1524,569,1492,1523">select</WORD>
+<WORD coords="582,1531,647,1499,1523">any</WORD>
+<WORD coords="660,1532,760,1498,1522">game</WORD>
+<WORD coords="775,1523,878,1491,1522">board</WORD>
+<WORD coords="890,1531,954,1498,1523">you</WORD>
+<WORD coords="968,1523,1088,1490,1522">desire.</WORD>
+<WORD coords="1103,1522,1189,1490,1521">After</WORD>
+<WORD coords="1201,1529,1353,1490,1521">pressing</WORD>
+<WORD coords="1369,1526,1401,1489,1520">P,</WORD>
+</LINE>
+<LINE>
+<WORD coords="100,1578,165,1545,1570">you</WORD>
+<WORD coords="180,1569,238,1538,1569">will</WORD>
+<WORD coords="255,1570,299,1537,1570">be</WORD>
+<WORD coords="315,1570,425,1538,1569">asked</WORD>
+<WORD coords="440,1570,473,1539,1570">to</WORD>
+<WORD coords="489,1570,585,1539,1569">enter</WORD>
+<WORD coords="598,1570,655,1537,1569">the</WORD>
+<WORD coords="669,1569,764,1538,1568">three</WORD>
+<WORD coords="779,1577,854,1537,1568">digit</WORD>
+<WORD coords="870,1569,1011,1536,1568">number</WORD>
+<WORD coords="1023,1568,1057,1536,1567">of</WORD>
+<WORD coords="1071,1568,1127,1536,1567">the</WORD>
+<WORD coords="1144,1568,1227,1535,1567">level</WORD>
+<WORD coords="1243,1576,1306,1542,1567">you</WORD>
+<WORD coords="1321,1567,1403,1535,1566">wish</WORD>
+</LINE>
+<LINE>
+<WORD coords="100,1616,133,1586,1616">to</WORD>
+<WORD coords="147,1624,221,1583,1615">play</WORD>
+<WORD coords="236,1623,422,1583,1615">(001-150).</WORD>
+<WORD coords="437,1624,528,1583,1615">Type</WORD>
+<WORD coords="542,1614,571,1583,1614">in</WORD>
+<WORD coords="583,1615,641,1583,1614">the</WORD>
+<WORD coords="655,1615,793,1583,1614">number</WORD>
+<WORD coords="805,1615,871,1583,1614">and</WORD>
+<WORD coords="886,1622,985,1589,1613">press</WORD>
+<WORD coords="999,1614,1176,1581,1613">RETURN.</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="103,1706,212,1674,1705">Note:</WORD>
+<WORD coords="227,1705,252,1674,1705">If</WORD>
+<WORD coords="260,1714,330,1681,1706">you</WORD>
+<WORD coords="343,1714,485,1676,1705">attempt</WORD>
+<WORD coords="498,1706,530,1676,1706">to</WORD>
+<WORD coords="546,1706,644,1676,1705">enter</WORD>
+<WORD coords="656,1713,737,1674,1704">Play</WORD>
+<WORD coords="750,1705,851,1674,1704">mode</WORD>
+<WORD coords="866,1713,965,1673,1704">using</WORD>
+<WORD coords="979,1705,1001,1679,1705">a</WORD>
+<WORD coords="1015,1704,1089,1672,1703">disk</WORD>
+<WORD coords="1102,1704,1172,1672,1703">that</WORD>
+<WORD coords="1185,1704,1249,1672,1703">has</WORD>
+<WORD coords="1264,1703,1308,1678,1702">no</WORD>
+<WORD coords="1323,1703,1410,1671,1702">level</WORD>
+</LINE>
+<LINE>
+<WORD coords="105,1756,182,1719,1752">001,</WORD>
+<WORD coords="205,1751,337,1718,1750">control</WORD>
+<WORD coords="355,1751,385,1718,1750">is</WORD>
+<WORD coords="405,1751,566,1718,1750">returned</WORD>
+<WORD coords="584,1750,617,1720,1750">to</WORD>
+<WORD coords="637,1750,742,1718,1749">demo</WORD>
+<WORD coords="763,1750,876,1717,1749">mode.</WORD>
+<WORD coords="903,1749,947,1717,1749">To</WORD>
+<WORD coords="968,1749,1103,1717,1748">resolve</WORD>
+<WORD coords="1124,1753,1196,1716,1748">this,</WORD>
+<WORD coords="1221,1748,1319,1718,1747">enter</WORD>
+<WORD coords="1336,1747,1409,1715,1746">Edit</WORD>
+</LINE>
+<LINE>
+<WORD coords="104,1797,205,1764,1796">mode</WORD>
+<WORD coords="217,1797,289,1764,1796">and</WORD>
+<WORD coords="298,1797,411,1766,1796">create</WORD>
+<WORD coords="422,1797,445,1771,1797">a</WORD>
+<WORD coords="457,1797,524,1764,1795">first</WORD>
+<WORD coords="534,1796,625,1764,1795">level.</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+</PAGECOLUMN>
+<PAGECOLUMN>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="1387,1996,1405,1967,1996">9</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+</PAGECOLUMN>
+<PAGECOLUMN></PAGECOLUMN>
+</HIDDENTEXT>
+</OBJECT>
+<MAP name="Lode_Runner_disk_version_Broderbund_0010.djvu"/>
+<OBJECT data="file://localhost//var/tmp/autoclean/derive/lode-runner-disk-version-broderbund/Lode_Runner_disk_version_Broderbund.djvu" height="2088" type="image/x.djvu" usemap="Lode_Runner_disk_version_Broderbund_0011.djvu" width="1550">
+<PARAM name="PAGE" value="Lode_Runner_disk_version_Broderbund_0011.djvu"/>
+<PARAM name="DPI" value="300"/>
+<HIDDENTEXT>
+<PAGECOLUMN>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="143,113,168,79,113">S</WORD>
+<WORD coords="183,122,314,80,113">(Score)</WORD>
+<WORD coords="328,103,352,98,108">-</WORD>
+<WORD coords="365,115,482,80,113">Clears</WORD>
+<WORD coords="496,123,571,82,113">high</WORD>
+<WORD coords="585,115,706,89,114">scores</WORD>
+<WORD coords="718,115,800,82,114">from</WORD>
+<WORD coords="811,116,868,83,115">the</WORD>
+<WORD coords="882,121,965,83,115">disk;</WORD>
+<WORD coords="978,124,1041,90,115">you</WORD>
+<WORD coords="1057,116,1135,85,115">start</WORD>
+<WORD coords="1149,124,1224,83,115">high</WORD>
+<WORD coords="1237,116,1357,90,115">scores</WORD>
+<WORD coords="1370,116,1451,90,115">over</WORD>
+</LINE>
+<LINE>
+<WORD coords="143,167,239,126,158">again</WORD>
+<WORD coords="250,160,322,127,159">with</WORD>
+<WORD coords="335,160,356,134,160">a</WORD>
+<WORD coords="368,160,462,127,159">clean</WORD>
+<WORD coords="475,161,568,128,160">slate.</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="142,250,171,217,250">C</WORD>
+<WORD coords="183,259,303,217,250">(Clear)</WORD>
+<WORD coords="316,241,341,235,245">-</WORD>
+<WORD coords="353,252,477,219,251">Erases</WORD>
+<WORD coords="489,252,511,226,252">a</WORD>
+<WORD coords="522,260,624,226,251">game</WORD>
+<WORD coords="636,252,739,220,251">board</WORD>
+<WORD coords="751,252,831,220,251">from</WORD>
+<WORD coords="842,253,898,220,252">the</WORD>
+<WORD coords="910,253,982,220,252">disk</WORD>
+<WORD coords="995,261,1123,220,252">(blanks</WORD>
+<WORD coords="1133,253,1189,221,252">the</WORD>
+<WORD coords="1202,261,1327,221,252">board).</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="143,340,175,309,340">M</WORD>
+<WORD coords="189,348,313,308,340">(Move)</WORD>
+<WORD coords="326,330,351,325,335">-</WORD>
+<WORD coords="363,348,490,308,340">Copies</WORD>
+<WORD coords="504,342,525,316,342">a</WORD>
+<WORD coords="537,342,641,309,341">board</WORD>
+<WORD coords="654,342,687,312,341">to</WORD>
+<WORD coords="701,342,840,310,341">another</WORD>
+<WORD coords="852,343,934,310,341">level</WORD>
+<WORD coords="949,343,1095,310,342">number.</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="144,430,250,399,429">Note:</WORD>
+<WORD coords="267,431,337,399,430">You</WORD>
+<WORD coords="351,432,476,402,431">cannot</WORD>
+<WORD coords="489,436,595,399,431">Clear,</WORD>
+<WORD coords="612,437,721,401,431">Move,</WORD>
+<WORD coords="738,432,777,408,431">or</WORD>
+<WORD coords="788,433,860,401,432">Edit</WORD>
+<WORD coords="872,433,927,401,432">the</WORD>
+<WORD coords="939,441,1044,408,432">game</WORD>
+<WORD coords="1057,433,1184,401,432">boards</WORD>
+<WORD coords="1197,433,1242,409,432">on</WORD>
+<WORD coords="1257,433,1312,402,432">the</WORD>
+<WORD coords="1325,433,1455,404,432">master</WORD>
+</LINE>
+<LINE>
+<WORD coords="143,476,224,444,475">disk.</WORD>
+<WORD coords="242,477,352,444,476">These</WORD>
+<WORD coords="366,478,528,445,476">functions</WORD>
+<WORD coords="540,478,598,452,477">are</WORD>
+<WORD coords="610,478,770,446,477">available</WORD>
+<WORD coords="783,478,833,446,477">for</WORD>
+<WORD coords="840,479,906,453,478">use</WORD>
+<WORD coords="919,479,990,446,478">with</WORD>
+<WORD coords="1002,479,1024,453,479">a</WORD>
+<WORD coords="1035,479,1114,446,479">data</WORD>
+<WORD coords="1126,479,1198,446,478">disk</WORD>
+<WORD coords="1209,487,1291,447,478">only.</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="142,569,637,535,568">TROUBLESHOOTING:</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="143,615,335,581,613">Whenever</WORD>
+<WORD coords="348,615,442,583,614">there</WORD>
+<WORD coords="461,615,487,582,614">is</WORD>
+<WORD coords="504,615,525,590,615">a</WORD>
+<WORD coords="541,615,615,583,614">disk</WORD>
+<WORD coords="632,621,728,590,615">error,</WORD>
+<WORD coords="744,616,801,584,615">the</WORD>
+<WORD coords="816,624,919,591,616">game</WORD>
+<WORD coords="933,616,991,584,615">will</WORD>
+<WORD coords="1009,617,1115,586,616">return</WORD>
+<WORD coords="1129,617,1163,586,617">to</WORD>
+<WORD coords="1179,617,1281,584,616">demo</WORD>
+<WORD coords="1300,617,1411,584,616">mode.</WORD>
+<WORD coords="1430,616,1449,585,616">If</WORD>
+</LINE>
+<LINE>
+<WORD coords="141,659,206,626,658">this</WORD>
+<WORD coords="220,667,387,627,659">happens,</WORD>
+<WORD coords="402,660,510,627,659">check</WORD>
+<WORD coords="522,660,556,630,660">to</WORD>
+<WORD coords="570,661,635,635,660">see</WORD>
+<WORD coords="650,660,667,628,659">if</WORD>
+<WORD coords="679,661,736,628,660">the</WORD>
+<WORD coords="752,661,840,628,660">Lode</WORD>
+<WORD coords="856,661,990,629,660">Runner</WORD>
+<WORD coords="1002,662,1128,632,661">master</WORD>
+<WORD coords="1138,662,1210,629,661">disk</WORD>
+<WORD coords="1225,662,1252,629,661">is</WORD>
+<WORD coords="1266,661,1296,629,661">in</WORD>
+<WORD coords="1308,662,1364,630,661">the</WORD>
+<WORD coords="1378,662,1451,630,661">disk</WORD>
+</LINE>
+<LINE>
+<WORD coords="142,705,232,672,703">drive</WORD>
+<WORD coords="249,705,317,673,704">and</WORD>
+<WORD coords="336,704,355,673,704">if</WORD>
+<WORD coords="369,706,427,673,705">the</WORD>
+<WORD coords="443,706,533,673,705">drive</WORD>
+<WORD coords="549,706,635,674,705">door</WORD>
+<WORD coords="650,706,677,674,705">is</WORD>
+<WORD coords="695,707,781,674,706">shut.</WORD>
+<WORD coords="802,706,822,674,705">If</WORD>
+<WORD coords="837,707,901,674,706">this</WORD>
+<WORD coords="917,707,1051,675,706">doesn&apos;t</WORD>
+<WORD coords="1068,707,1199,676,706">resolve</WORD>
+<WORD coords="1215,708,1272,675,707">the</WORD>
+<WORD coords="1289,715,1448,675,707">problem,</WORD>
+</LINE>
+<LINE>
+<WORD coords="142,751,252,718,750">check</WORD>
+<WORD coords="266,751,300,720,751">to</WORD>
+<WORD coords="317,751,382,725,751">see</WORD>
+<WORD coords="400,751,417,718,751">if</WORD>
+<WORD coords="433,760,498,726,752">you</WORD>
+<WORD coords="516,752,604,719,751">have</WORD>
+<WORD coords="620,752,642,727,752">a</WORD>
+<WORD coords="659,752,742,720,751">level</WORD>
+<WORD coords="758,753,819,720,752">001</WORD>
+<WORD coords="840,753,886,727,752">on</WORD>
+<WORD coords="901,761,983,727,752">your</WORD>
+<WORD coords="996,761,1098,728,752">game</WORD>
+<WORD coords="1115,753,1198,721,752">disk.</WORD>
+<WORD coords="1217,752,1236,721,752">If</WORD>
+<WORD coords="1254,758,1318,723,752">not,</WORD>
+<WORD coords="1335,753,1450,723,752">create</WORD>
+</LINE>
+<LINE>
+<WORD coords="143,796,227,771,795">one.</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="146,896,293,855,887">Playtest</WORD>
+<WORD coords="308,896,391,863,888">your</WORD>
+<WORD coords="406,888,481,863,887">own</WORD>
+<WORD coords="499,889,604,857,888">board</WORD>
+<WORD coords="622,889,790,857,888">creations</WORD>
+<WORD coords="806,890,840,860,890">to</WORD>
+<WORD coords="860,890,957,857,889">make</WORD>
+<WORD coords="975,890,1054,865,889">sure</WORD>
+<WORD coords="1071,898,1149,858,889">they</WORD>
+<WORD coords="1166,890,1224,865,889">are</WORD>
+<WORD coords="1241,890,1411,858,889">beatable.</WORD>
+<WORD coords="1431,889,1451,858,889">If</WORD>
+</LINE>
+<LINE>
+<WORD coords="143,940,208,907,932">you</WORD>
+<WORD coords="220,933,309,902,932">want</WORD>
+<WORD coords="321,933,354,903,933">to</WORD>
+<WORD coords="370,933,470,900,932">refine</WORD>
+<WORD coords="483,933,520,908,932">or</WORD>
+<WORD coords="533,941,677,901,933">improve</WORD>
+<WORD coords="690,939,791,902,933">them,</WORD>
+<WORD coords="806,942,922,902,933">simply</WORD>
+<WORD coords="935,934,1040,905,933">return</WORD>
+<WORD coords="1052,935,1086,904,934">to</WORD>
+<WORD coords="1098,935,1155,902,934">the</WORD>
+<WORD coords="1169,935,1279,902,934">editor.</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="146,1029,359,991,1023">Remember,</WORD>
+<WORD coords="375,1024,416,999,1024">as</WORD>
+<WORD coords="431,1025,623,992,1024">mentioned</WORD>
+<WORD coords="638,1024,668,993,1024">in</WORD>
+<WORD coords="682,1025,807,992,1024">&quot;Game</WORD>
+<WORD coords="823,1033,926,993,1024">Play,&quot;</WORD>
+<WORD coords="942,1024,959,994,1024">if</WORD>
+<WORD coords="973,1026,994,1001,1026">a</WORD>
+<WORD coords="1007,1034,1121,994,1025">player</WORD>
+<WORD coords="1133,1026,1298,994,1025">becomes</WORD>
+<WORD coords="1313,1026,1409,994,1025">stuck</WORD>
+<WORD coords="1422,1025,1452,994,1025">in</WORD>
+</LINE>
+<LINE>
+<WORD coords="145,1069,166,1044,1069">a</WORD>
+<WORD coords="180,1069,285,1037,1069">&quot;dead</WORD>
+<WORD coords="301,1070,384,1038,1069">end&quot;</WORD>
+<WORD coords="396,1070,470,1038,1069">with</WORD>
+<WORD coords="486,1071,529,1045,1070">no</WORD>
+<WORD coords="541,1079,616,1045,1070">way</WORD>
+<WORD coords="629,1076,696,1041,1071">out,</WORD>
+<WORD coords="712,1079,812,1046,1070">press</WORD>
+<WORD coords="827,1071,976,1038,1070">CTRL-A</WORD>
+<WORD coords="987,1072,1021,1041,1072">to</WORD>
+<WORD coords="1037,1072,1193,1038,1071">Sacrifice</WORD>
+<WORD coords="1206,1072,1275,1039,1071">that</WORD>
+<WORD coords="1290,1072,1370,1039,1071">&quot;life&quot;</WORD>
+<WORD coords="1385,1072,1452,1040,1071">and</WORD>
+</LINE>
+<LINE>
+<WORD coords="143,1115,176,1085,1115">to</WORD>
+<WORD coords="192,1116,326,1090,1115">resume</WORD>
+<WORD coords="341,1124,425,1083,1115">play.</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+</PAGECOLUMN>
+<PAGECOLUMN></PAGECOLUMN>
+</HIDDENTEXT>
+</OBJECT>
+<MAP name="Lode_Runner_disk_version_Broderbund_0011.djvu"/>
+<OBJECT data="file://localhost//var/tmp/autoclean/derive/lode-runner-disk-version-broderbund/Lode_Runner_disk_version_Broderbund.djvu" height="2088" type="image/x.djvu" usemap="Lode_Runner_disk_version_Broderbund_0012.djvu" width="1550">
+<PARAM name="PAGE" value="Lode_Runner_disk_version_Broderbund_0012.djvu"/>
+<PARAM name="DPI" value="300"/>
+<HIDDENTEXT>
+<PAGECOLUMN>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="383,211,564,181,211">LIMITED</WORD>
+<WORD coords="575,211,819,181,210">WARRANTY</WORD>
+<WORD coords="830,211,1142,179,210">INFORMATION</WORD>
+</LINE>
+<LINE>
+<WORD coords="239,294,577,262,292">BRODERBUND&apos;S</WORD>
+<WORD coords="590,292,771,262,291">LIMITED</WORD>
+<WORD coords="784,291,1038,261,290">NINETY-DAY</WORD>
+<WORD coords="1047,290,1290,260,289">WARRANTY</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="191,367,404,332,363">Brpderbund</WORD>
+<WORD coords="417,363,573,336,362">warrants</WORD>
+<WORD coords="586,362,635,332,362">for</WORD>
+<WORD coords="646,362,663,341,362">a</WORD>
+<WORD coords="677,373,790,331,361">period</WORD>
+<WORD coords="803,362,837,330,361">of</WORD>
+<WORD coords="848,372,960,332,361">ninety</WORD>
+<WORD coords="973,369,1035,331,365">(90)</WORD>
+<WORD coords="1048,371,1129,330,360">days</WORD>
+<WORD coords="1142,370,1308,329,359">following</WORD>
+<WORD coords="1320,359,1374,329,358">the</WORD>
+</LINE>
+<LINE>
+<WORD coords="151,423,286,382,412">original</WORD>
+<WORD coords="304,413,392,381,412">retail</WORD>
+<WORD coords="410,423,570,382,412">purchase</WORD>
+<WORD coords="588,412,623,380,411">of</WORD>
+<WORD coords="638,412,701,381,411">this</WORD>
+<WORD coords="718,422,801,391,411">copy</WORD>
+<WORD coords="818,411,853,380,411">of</WORD>
+<WORD coords="885,415,997,379,414">LodC</WORD>
+<WORD coords="1006,414,1199,378,413">RUtMBT&apos;</WORD>
+<WORD coords="1236,409,1303,378,409">that</WORD>
+<WORD coords="1320,409,1374,378,408">the</WORD>
+</LINE>
+<LINE>
+<WORD coords="152,473,304,441,462">program</WORD>
+<WORD coords="317,462,344,433,461">is</WORD>
+<WORD coords="358,462,423,430,461">free</WORD>
+<WORD coords="438,462,521,430,461">from</WORD>
+<WORD coords="535,462,726,430,460">substantial</WORD>
+<WORD coords="740,461,842,440,460">errors</WORD>
+<WORD coords="856,460,892,440,460">or</WORD>
+<WORD coords="905,460,1028,429,459">defects</WORD>
+<WORD coords="1042,459,1110,429,459">that</WORD>
+<WORD coords="1123,459,1186,428,458">will</WORD>
+<WORD coords="1200,469,1374,427,457">materially</WORD>
+</LINE>
+<LINE>
+<WORD coords="151,512,302,480,511">interfere</WORD>
+<WORD coords="319,511,399,481,511">with</WORD>
+<WORD coords="417,511,472,480,511">the</WORD>
+<WORD coords="489,522,658,482,510">operation</WORD>
+<WORD coords="676,511,711,479,510">of</WORD>
+<WORD coords="727,510,781,479,510">the</WORD>
+<WORD coords="799,521,949,489,509">program</WORD>
+<WORD coords="966,509,1002,489,509">as</WORD>
+<WORD coords="1019,509,1186,478,508">described</WORD>
+<WORD coords="1204,508,1236,479,507">in</WORD>
+<WORD coords="1254,508,1307,477,507">the</WORD>
+<WORD coords="1324,508,1379,487,507">en¬</WORD>
+</LINE>
+<LINE>
+<WORD coords="152,562,262,531,561">closed</WORD>
+<WORD coords="285,562,361,541,561">user</WORD>
+<WORD coords="382,561,659,530,560">documentation.</WORD>
+<WORD coords="686,560,762,530,560">This</WORD>
+<WORD coords="784,571,889,529,559">policy</WORD>
+<WORD coords="910,570,1036,529,559">applies</WORD>
+<WORD coords="1057,559,1089,532,559">to</WORD>
+<WORD coords="1110,558,1164,528,558">the</WORD>
+<WORD coords="1184,558,1282,527,557">initial</WORD>
+<WORD coords="1303,569,1379,537,557">pur¬</WORD>
+</LINE>
+<LINE>
+<WORD coords="151,611,264,580,611">chaser</WORD>
+<WORD coords="276,621,359,580,610">only.</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="193,660,220,629,660">If</WORD>
+<WORD coords="237,671,306,640,660">you</WORD>
+<WORD coords="324,660,452,629,659">believe</WORD>
+<WORD coords="471,671,539,639,659">you</WORD>
+<WORD coords="558,659,643,629,659">have</WORD>
+<WORD coords="663,659,772,628,659">found</WORD>
+<WORD coords="791,669,856,638,658">any</WORD>
+<WORD coords="876,659,958,627,658">such</WORD>
+<WORD coords="978,658,1066,637,657">error</WORD>
+<WORD coords="1084,658,1121,637,657">or</WORD>
+<WORD coords="1140,657,1247,626,657">defect</WORD>
+<WORD coords="1266,656,1300,627,656">in</WORD>
+<WORD coords="1320,656,1375,626,656">the</WORD>
+</LINE>
+<LINE>
+<WORD coords="152,721,309,689,710">program</WORD>
+<WORD coords="327,721,450,679,709">during</WORD>
+<WORD coords="468,709,523,679,709">the</WORD>
+<WORD coords="541,719,707,682,708">warranty</WORD>
+<WORD coords="723,720,852,677,708">period,</WORD>
+<WORD coords="871,708,931,677,708">call</WORD>
+<WORD coords="948,711,1193,676,706">Brpderbund&apos;s</WORD>
+<WORD coords="1207,706,1375,675,705">Technical</WORD>
+</LINE>
+<LINE>
+<WORD coords="152,771,302,729,759">Support</WORD>
+<WORD coords="322,770,544,729,758">Department</WORD>
+<WORD coords="565,767,805,728,758">(415)492-3500</WORD>
+<WORD coords="825,758,980,727,757">between</WORD>
+<WORD coords="1002,757,1057,726,757">the</WORD>
+<WORD coords="1079,756,1182,726,756">hours</WORD>
+<WORD coords="1203,756,1239,725,755">of</WORD>
+<WORD coords="1258,756,1276,726,756">8</WORD>
+<WORD coords="1297,755,1375,735,755">a.m.</WORD>
+</LINE>
+<LINE>
+<WORD coords="152,809,220,779,809">and</WORD>
+<WORD coords="243,810,262,780,815">5</WORD>
+<WORD coords="284,820,367,788,809">p.m.</WORD>
+<WORD coords="393,817,521,777,808">(Pacific</WORD>
+<WORD coords="544,816,647,778,808">time),</WORD>
+<WORD coords="671,819,824,777,807">Monday</WORD>
+<WORD coords="846,818,991,776,807">through</WORD>
+<WORD coords="1012,817,1133,776,806">Friday.</WORD>
+<WORD coords="1159,809,1375,774,805">Brpderbund</WORD>
+</LINE>
+<LINE>
+<WORD coords="153,859,315,828,858">technical</WORD>
+<WORD coords="334,869,515,827,857">personnel</WORD>
+<WORD coords="533,857,599,827,857">will</WORD>
+<WORD coords="617,868,759,831,857">attempt</WORD>
+<WORD coords="777,856,810,831,856">to</WORD>
+<WORD coords="829,867,908,826,856">help</WORD>
+<WORD coords="926,867,993,836,856">you</WORD>
+<WORD coords="1011,856,1134,829,855">correct</WORD>
+<WORD coords="1151,855,1187,835,854">or</WORD>
+<WORD coords="1204,855,1302,824,854">avoid</WORD>
+<WORD coords="1321,854,1376,824,854">the</WORD>
+</LINE>
+<LINE>
+<WORD coords="153,919,315,877,908">problem.</WORD>
+<WORD coords="332,908,359,877,908">If</WORD>
+<WORD coords="369,919,435,887,907">any</WORD>
+<WORD coords="448,908,531,877,907">such</WORD>
+<WORD coords="543,907,632,886,907">error</WORD>
+<WORD coords="644,907,681,886,907">or</WORD>
+<WORD coords="692,907,801,875,906">defect</WORD>
+<WORD coords="812,906,936,879,906">cannot</WORD>
+<WORD coords="947,906,988,875,906">be</WORD>
+<WORD coords="1000,906,1166,874,905">corrected</WORD>
+<WORD coords="1179,905,1216,884,904">or</WORD>
+<WORD coords="1227,904,1380,883,903">reasona¬</WORD>
+</LINE>
+<LINE>
+<WORD coords="152,969,208,927,957">bly</WORD>
+<WORD coords="223,958,369,927,957">avoided</WORD>
+<WORD coords="384,968,428,926,957">by</WORD>
+<WORD coords="445,957,501,926,957">the</WORD>
+<WORD coords="517,961,693,930,956">customer,</WORD>
+<WORD coords="713,960,931,925,955">Brpderbund</WORD>
+<WORD coords="947,955,1013,924,955">will</WORD>
+<WORD coords="1029,955,1150,923,954">inform</WORD>
+<WORD coords="1166,965,1233,933,954">you</WORD>
+<WORD coords="1249,954,1327,923,953">how</WORD>
+<WORD coords="1343,953,1376,927,953">to</WORD>
+</LINE>
+<LINE>
+<WORD coords="154,1008,268,977,1007">obtain</WORD>
+<WORD coords="294,1007,312,987,1007">a</WORD>
+<WORD coords="340,1007,508,976,1006">corrected</WORD>
+<WORD coords="536,1017,691,985,1005">program</WORD>
+<WORD coords="720,1006,794,975,1005">disk</WORD>
+<WORD coords="825,1014,889,976,1005">(or,</WORD>
+<WORD coords="917,1005,949,978,1004">at</WORD>
+<WORD coords="974,1008,1219,973,1003">Brpderbund&apos;s</WORD>
+<WORD coords="1246,1014,1374,974,1002">option,</WORD>
+</LINE>
+<LINE>
+<WORD coords="154,1061,375,1025,1056">Brpderbund</WORD>
+<WORD coords="388,1067,466,1035,1056">may</WORD>
+<WORD coords="478,1056,651,1025,1055">authorize</WORD>
+<WORD coords="664,1055,786,1024,1054">refund</WORD>
+<WORD coords="799,1055,835,1023,1054">of</WORD>
+<WORD coords="846,1065,931,1034,1054">your</WORD>
+<WORD coords="943,1065,1109,1023,1053">purchase</WORD>
+<WORD coords="1122,1064,1232,1023,1052">price).</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="193,1107,272,1076,1106">This</WORD>
+<WORD coords="289,1117,456,1080,1106">warranty</WORD>
+<WORD coords="471,1117,564,1076,1105">gives</WORD>
+<WORD coords="580,1116,648,1084,1105">you</WORD>
+<WORD coords="665,1116,798,1073,1104">specific</WORD>
+<WORD coords="813,1115,898,1073,1104">legal</WORD>
+<WORD coords="914,1115,1029,1073,1103">rights,</WORD>
+<WORD coords="1048,1103,1115,1072,1102">and</WORD>
+<WORD coords="1131,1114,1198,1082,1102">you</WORD>
+<WORD coords="1215,1113,1291,1082,1102">may</WORD>
+<WORD coords="1307,1102,1377,1071,1101">also</WORD>
+</LINE>
+<LINE>
+<WORD coords="153,1156,239,1126,1156">have</WORD>
+<WORD coords="252,1167,357,1125,1156">rights</WORD>
+<WORD coords="370,1155,482,1125,1155">which</WORD>
+<WORD coords="494,1166,574,1134,1154">vary</WORD>
+<WORD coords="588,1155,672,1123,1154">from</WORD>
+<WORD coords="686,1154,769,1127,1154">state</WORD>
+<WORD coords="783,1154,816,1128,1154">to</WORD>
+<WORD coords="830,1154,923,1127,1153">state.</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+</PAGECOLUMN>
+<PAGECOLUMN>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="475,1365,579,1334,1364">DISK</WORD>
+<WORD coords="593,1364,904,1333,1363">REPLACEMENT</WORD>
+<WORD coords="915,1363,1069,1332,1362">POLICY</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="197,1435,224,1404,1435">If</WORD>
+<WORD coords="236,1446,303,1415,1435">any</WORD>
+<WORD coords="316,1435,392,1404,1434">disk</WORD>
+<WORD coords="406,1446,564,1403,1434">supplied</WORD>
+<WORD coords="578,1434,660,1403,1434">with</WORD>
+<WORD coords="674,1434,739,1403,1433">this</WORD>
+<WORD coords="753,1444,896,1402,1433">product</WORD>
+<WORD coords="909,1433,981,1401,1432">fails</WORD>
+<WORD coords="995,1432,1077,1401,1432">with</WORD>
+<WORD coords="1091,1442,1206,1403,1431">ninety</WORD>
+<WORD coords="1220,1439,1284,1401,1435">(90)</WORD>
+<WORD coords="1298,1441,1381,1400,1430">days</WORD>
+</LINE>
+<LINE>
+<WORD coords="157,1485,192,1454,1485">of</WORD>
+<WORD coords="209,1496,375,1454,1484">purchase</WORD>
+<WORD coords="394,1484,445,1453,1484">for</WORD>
+<WORD coords="462,1495,528,1463,1484">any</WORD>
+<WORD coords="546,1484,667,1463,1483">reason</WORD>
+<WORD coords="685,1484,781,1453,1483">other</WORD>
+<WORD coords="799,1483,880,1452,1482">than</WORD>
+<WORD coords="899,1482,1049,1451,1481">accident</WORD>
+<WORD coords="1067,1482,1104,1461,1481">or</WORD>
+<WORD coords="1121,1481,1247,1451,1480">misuse</WORD>
+<WORD coords="1264,1491,1307,1450,1480">by</WORD>
+<WORD coords="1326,1480,1381,1449,1480">the</WORD>
+</LINE>
+<LINE>
+<WORD coords="157,1540,334,1508,1534">customer,</WORD>
+<WORD coords="357,1545,470,1503,1534">please</WORD>
+<WORD coords="489,1534,602,1507,1533">return</WORD>
+<WORD coords="622,1533,678,1503,1533">the</WORD>
+<WORD coords="698,1533,860,1502,1532">defective</WORD>
+<WORD coords="880,1532,955,1501,1532">disk</WORD>
+<WORD coords="974,1543,1127,1500,1531">together</WORD>
+<WORD coords="1145,1530,1225,1500,1530">with</WORD>
+<WORD coords="1244,1530,1261,1510,1530">a</WORD>
+<WORD coords="1280,1530,1380,1499,1529">dated</WORD>
+</LINE>
+<LINE>
+<WORD coords="157,1595,255,1553,1584">proof</WORD>
+<WORD coords="273,1584,309,1553,1584">of</WORD>
+<WORD coords="327,1595,492,1553,1583">purchase</WORD>
+<WORD coords="513,1583,546,1557,1583">to</WORD>
+<WORD coords="565,1587,784,1552,1582">Brpderbund</WORD>
+<WORD coords="803,1585,1100,1551,1581">Software-Direct,</WORD>
+<WORD coords="1123,1580,1159,1551,1580">17</WORD>
+<WORD coords="1176,1580,1254,1549,1579">Paul</WORD>
+<WORD coords="1272,1584,1381,1549,1578">Drive,</WORD>
+</LINE>
+<LINE>
+<WORD coords="157,1634,223,1603,1633">San</WORD>
+<WORD coords="248,1639,370,1602,1633">Rafael,</WORD>
+<WORD coords="397,1634,457,1603,1633">CA</WORD>
+<WORD coords="480,1637,681,1603,1632">94903-2101,</WORD>
+<WORD coords="708,1632,758,1601,1632">for</WORD>
+<WORD coords="781,1632,798,1611,1632">a</WORD>
+<WORD coords="822,1631,890,1601,1631">free</WORD>
+<WORD coords="914,1642,1148,1601,1630">replacement.</WORD>
+<WORD coords="1173,1629,1250,1599,1629">This</WORD>
+<WORD coords="1275,1640,1382,1598,1628">policy</WORD>
+</LINE>
+<LINE>
+<WORD coords="157,1694,287,1652,1682">applies</WORD>
+<WORD coords="301,1682,335,1657,1682">to</WORD>
+<WORD coords="348,1682,403,1652,1682">the</WORD>
+<WORD coords="417,1693,556,1651,1681">original</WORD>
+<WORD coords="569,1692,752,1651,1680">purchaser</WORD>
+<WORD coords="764,1691,850,1650,1680">only.</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="199,1736,418,1701,1731">Brpderbund</WORD>
+<WORD coords="432,1731,499,1700,1731">will</WORD>
+<WORD coords="512,1742,642,1700,1731">replace</WORD>
+<WORD coords="656,1742,811,1710,1730">program</WORD>
+<WORD coords="825,1730,918,1699,1729">disks</WORD>
+<WORD coords="931,1740,1098,1698,1729">damaged</WORD>
+<WORD coords="1113,1728,1162,1697,1728">for</WORD>
+<WORD coords="1174,1738,1240,1707,1727">any</WORD>
+<WORD coords="1253,1732,1382,1707,1727">reason,</WORD>
+</LINE>
+<LINE>
+<WORD coords="157,1782,311,1751,1781">whether</WORD>
+<WORD coords="337,1792,461,1751,1781">during</WORD>
+<WORD coords="487,1781,524,1760,1780">or</WORD>
+<WORD coords="550,1781,633,1749,1780">after</WORD>
+<WORD coords="659,1780,715,1749,1780">the</WORD>
+<WORD coords="741,1790,857,1751,1779">ninety</WORD>
+<WORD coords="884,1787,948,1749,1783">(90)</WORD>
+<WORD coords="974,1789,1040,1748,1778">day</WORD>
+<WORD coords="1067,1778,1133,1747,1778">free</WORD>
+<WORD coords="1160,1788,1383,1746,1776">replacement</WORD>
+</LINE>
+<LINE>
+<WORD coords="158,1843,287,1801,1831">period,</WORD>
+<WORD coords="304,1832,355,1800,1831">for</WORD>
+<WORD coords="367,1835,406,1800,1836">$5</WORD>
+<WORD coords="419,1842,479,1810,1830">per</WORD>
+<WORD coords="491,1831,567,1800,1830">disk</WORD>
+<WORD coords="579,1841,656,1799,1830">plus</WORD>
+<WORD coords="669,1830,687,1809,1830">a</WORD>
+<WORD coords="700,1841,841,1803,1829">postage</WORD>
+<WORD coords="854,1829,922,1798,1829">and</WORD>
+<WORD coords="935,1839,1099,1797,1828">handling</WORD>
+<WORD coords="1112,1838,1231,1797,1827">charge</WORD>
+<WORD coords="1244,1827,1279,1796,1826">of</WORD>
+<WORD coords="1290,1830,1383,1796,1827">$2.50</WORD>
+</LINE>
+<LINE>
+<WORD coords="158,1892,218,1861,1881">per</WORD>
+<WORD coords="233,1892,379,1855,1881">request,</WORD>
+<WORD coords="396,1881,432,1860,1880">as</WORD>
+<WORD coords="448,1891,528,1850,1880">long</WORD>
+<WORD coords="542,1880,579,1859,1880">as</WORD>
+<WORD coords="595,1880,651,1849,1880">the</WORD>
+<WORD coords="667,1891,822,1858,1879">program</WORD>
+<WORD coords="837,1879,864,1849,1878">is</WORD>
+<WORD coords="879,1879,942,1847,1878">still</WORD>
+<WORD coords="956,1889,1057,1847,1877">being</WORD>
+<WORD coords="1071,1877,1325,1845,1876">manufactured</WORD>
+<WORD coords="1340,1886,1383,1845,1876">by</WORD>
+</LINE>
+<LINE>
+<WORD coords="160,1935,388,1900,1930">Brpderbund.</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+</PAGECOLUMN>
+<PAGECOLUMN></PAGECOLUMN>
+</HIDDENTEXT>
+</OBJECT>
+<MAP name="Lode_Runner_disk_version_Broderbund_0012.djvu"/>
+<OBJECT data="file://localhost//var/tmp/autoclean/derive/lode-runner-disk-version-broderbund/Lode_Runner_disk_version_Broderbund.djvu" height="2088" type="image/x.djvu" usemap="Lode_Runner_disk_version_Broderbund_0013.djvu" width="1550">
+<PARAM name="PAGE" value="Lode_Runner_disk_version_Broderbund_0013.djvu"/>
+<PARAM name="DPI" value="300"/>
+<HIDDENTEXT>
+<PAGECOLUMN>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="494,200,774,170,199">LIMITATIONS</WORD>
+<WORD coords="787,200,852,170,200">ON</WORD>
+<WORD coords="864,201,1110,171,200">WARRANTY</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="229,270,481,239,269">Unauthorized</WORD>
+<WORD coords="504,281,797,242,270">representations:</WORD>
+<WORD coords="822,275,1038,240,270">Brpderbund</WORD>
+<WORD coords="1061,272,1222,245,271">warrants</WORD>
+<WORD coords="1243,282,1322,241,271">only</WORD>
+<WORD coords="1343,271,1413,241,271">that</WORD>
+</LINE>
+<LINE>
+<WORD coords="189,319,244,288,318">the</WORD>
+<WORD coords="260,330,414,298,318">program</WORD>
+<WORD coords="430,319,495,289,318">will</WORD>
+<WORD coords="511,330,659,288,319">perform</WORD>
+<WORD coords="674,320,710,300,320">as</WORD>
+<WORD coords="725,321,898,289,320">described</WORD>
+<WORD coords="913,320,947,291,320">in</WORD>
+<WORD coords="963,321,1019,290,320">the</WORD>
+<WORD coords="1034,321,1112,300,321">user</WORD>
+<WORD coords="1125,321,1411,290,320">documentation.</WORD>
+</LINE>
+<LINE>
+<WORD coords="188,368,242,338,368">No</WORD>
+<WORD coords="271,368,366,337,368">other</WORD>
+<WORD coords="394,380,610,338,368">advertising,</WORD>
+<WORD coords="642,381,857,339,369">description,</WORD>
+<WORD coords="888,370,926,349,370">or</WORD>
+<WORD coords="953,381,1229,341,370">representation,</WORD>
+<WORD coords="1260,371,1412,340,370">whether</WORD>
+</LINE>
+<LINE>
+<WORD coords="188,417,287,387,417">made</WORD>
+<WORD coords="309,428,353,387,417">by</WORD>
+<WORD coords="375,417,392,397,417">a</WORD>
+<WORD coords="416,422,635,388,417">Brpderbund</WORD>
+<WORD coords="659,424,779,388,418">dealer,</WORD>
+<WORD coords="805,424,1006,389,419">distributor,</WORD>
+<WORD coords="1031,431,1142,394,419">agent,</WORD>
+<WORD coords="1167,420,1204,400,419">or</WORD>
+<WORD coords="1225,431,1412,390,419">employee,</WORD>
+</LINE>
+<LINE>
+<WORD coords="188,467,271,436,466">shall</WORD>
+<WORD coords="284,467,325,436,467">be</WORD>
+<WORD coords="337,478,478,436,466">binding</WORD>
+<WORD coords="491,478,586,447,467">upon</WORD>
+<WORD coords="599,472,818,438,468">Brpderbund</WORD>
+<WORD coords="831,469,868,448,468">or</WORD>
+<WORD coords="880,469,963,438,469">shall</WORD>
+<WORD coords="975,480,1105,438,469">change</WORD>
+<WORD coords="1118,469,1174,439,469">the</WORD>
+<WORD coords="1186,470,1288,443,469">terms</WORD>
+<WORD coords="1300,469,1335,438,469">of</WORD>
+<WORD coords="1347,469,1411,438,469">this</WORD>
+</LINE>
+<LINE>
+<WORD coords="188,528,358,490,516">warranty.</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="229,566,392,536,566">IMPLIED</WORD>
+<WORD coords="404,568,672,537,566">WARRANTIES</WORD>
+<WORD coords="686,568,860,538,567">LIMITED:</WORD>
+<WORD coords="877,569,1026,538,568">EXCEPT</WORD>
+<WORD coords="1037,569,1088,538,568">AS</WORD>
+<WORD coords="1103,569,1252,539,568">STATED</WORD>
+<WORD coords="1264,574,1411,539,568">ABOVE,</WORD>
+</LINE>
+<LINE>
+<WORD coords="189,616,476,585,615">BRODERBUND</WORD>
+<WORD coords="492,617,637,586,616">MAKES</WORD>
+<WORD coords="655,617,721,587,617">NO</WORD>
+<WORD coords="738,618,881,587,617">OTHER</WORD>
+<WORD coords="895,624,1145,588,617">WARRANTY,</WORD>
+<WORD coords="1165,619,1337,588,618">EXPRESS</WORD>
+<WORD coords="1353,619,1412,588,618">OR</WORD>
+</LINE>
+<LINE>
+<WORD coords="188,670,367,635,664">IMPLIED,</WORD>
+<WORD coords="396,666,645,635,665">REGARDING</WORD>
+<WORD coords="669,667,763,636,666">THIS</WORD>
+<WORD coords="787,668,994,637,667">PRODUCT.</WORD>
+<WORD coords="1023,668,1313,637,667">BRODERBUND</WORD>
+<WORD coords="1337,668,1416,638,668">DIS¬</WORD>
+</LINE>
+<LINE>
+<WORD coords="187,715,345,684,714">CLAIMS</WORD>
+<WORD coords="359,715,449,685,715">ANY</WORD>
+<WORD coords="460,716,702,685,715">WARRANTY</WORD>
+<WORD coords="712,716,824,686,716">THAT</WORD>
+<WORD coords="834,717,916,687,716">THE</WORD>
+<WORD coords="930,717,1156,686,717">SOFTWARE</WORD>
+<WORD coords="1170,718,1204,687,717">IS</WORD>
+<WORD coords="1217,717,1277,688,717">FIT</WORD>
+<WORD coords="1289,718,1372,687,717">FOR</WORD>
+<WORD coords="1383,717,1413,688,717">A</WORD>
+</LINE>
+<LINE>
+<WORD coords="187,765,448,734,764">PARTICULAR</WORD>
+<WORD coords="467,770,666,735,765">PURPOSE,</WORD>
+<WORD coords="687,766,783,736,765">AND</WORD>
+<WORD coords="801,766,892,736,766">ANY</WORD>
+<WORD coords="909,766,1080,736,766">IMPLIED</WORD>
+<WORD coords="1098,767,1339,737,766">WARRANTY</WORD>
+<WORD coords="1357,768,1411,737,767">OF</WORD>
+</LINE>
+<LINE>
+<WORD coords="187,815,587,784,814">MERCHANTABILITY</WORD>
+<WORD coords="602,815,739,785,815">SHALL</WORD>
+<WORD coords="756,815,802,786,815">BE</WORD>
+<WORD coords="820,816,991,786,815">LIMITED</WORD>
+<WORD coords="1005,816,1062,786,816">TO</WORD>
+<WORD coords="1075,816,1158,786,816">THE</WORD>
+<WORD coords="1174,817,1331,787,816">NINETY</WORD>
+<WORD coords="1346,826,1410,787,821">(90)</WORD>
+</LINE>
+<LINE>
+<WORD coords="187,863,272,833,862">DAY</WORD>
+<WORD coords="285,864,508,834,863">DURATION</WORD>
+<WORD coords="523,864,577,834,864">OF</WORD>
+<WORD coords="588,864,682,834,864">THIS</WORD>
+<WORD coords="696,865,866,835,864">LIMITED</WORD>
+<WORD coords="879,865,1051,835,865">EXPRESS</WORD>
+<WORD coords="1063,866,1305,836,865">WARRANTY</WORD>
+<WORD coords="1315,866,1411,836,866">AND</WORD>
+</LINE>
+<LINE>
+<WORD coords="186,912,220,882,912">IS</WORD>
+<WORD coords="236,913,478,882,912">OTHERWISE</WORD>
+<WORD coords="493,914,717,883,913">EXPRESSLY</WORD>
+<WORD coords="729,914,825,884,914">AND</WORD>
+<WORD coords="839,915,1125,884,914">SPECIFICALLY</WORD>
+<WORD coords="1139,916,1410,885,915">DISCLAIMED.</WORD>
+</LINE>
+<LINE>
+<WORD coords="186,962,303,931,962">SOME</WORD>
+<WORD coords="316,963,460,932,962">STATES</WORD>
+<WORD coords="473,963,536,933,962">DO</WORD>
+<WORD coords="549,963,639,933,963">NOT</WORD>
+<WORD coords="649,964,802,933,963">ALLOW</WORD>
+<WORD coords="813,965,1083,934,964">LIMITATIONS</WORD>
+<WORD coords="1095,965,1160,935,965">ON</WORD>
+<WORD coords="1171,965,1278,935,964">HOW</WORD>
+<WORD coords="1288,965,1410,935,965">LONG</WORD>
+</LINE>
+<LINE>
+<WORD coords="185,1011,247,982,1011">AN</WORD>
+<WORD coords="262,1012,431,982,1011">IMPLIED</WORD>
+<WORD coords="443,1013,684,983,1012">WARRANTY</WORD>
+<WORD coords="696,1018,831,983,1013">LASTS,</WORD>
+<WORD coords="847,1014,901,983,1014">SO</WORD>
+<WORD coords="912,1014,995,984,1014">THE</WORD>
+<WORD coords="1007,1014,1149,984,1014">ABOVE</WORD>
+<WORD coords="1163,1015,1410,984,1014">LIMITATION</WORD>
+</LINE>
+<LINE>
+<WORD coords="186,1061,279,1031,1060">MAY</WORD>
+<WORD coords="290,1062,380,1031,1061">NOT</WORD>
+<WORD coords="391,1062,520,1032,1061">APPLY</WORD>
+<WORD coords="529,1063,586,1032,1062">TO</WORD>
+<WORD coords="597,1063,695,1032,1062">YOU.</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="226,1111,289,1080,1111">NO</WORD>
+<WORD coords="301,1118,653,1081,1111">CONSEQUENTIAL</WORD>
+<WORD coords="664,1113,876,1082,1112">DAMAGES:</WORD>
+<WORD coords="889,1114,1170,1083,1113">BRODERBUND</WORD>
+<WORD coords="1181,1114,1313,1083,1113">SHALL</WORD>
+<WORD coords="1324,1114,1412,1084,1114">NOT</WORD>
+</LINE>
+<LINE>
+<WORD coords="186,1160,231,1130,1160">BE</WORD>
+<WORD coords="248,1161,386,1131,1160">LIABLE</WORD>
+<WORD coords="402,1161,481,1131,1161">FOR</WORD>
+<WORD coords="497,1167,672,1131,1161">SPECIAL,</WORD>
+<WORD coords="692,1168,952,1132,1162">INCIDENTAL,</WORD>
+<WORD coords="972,1170,1334,1133,1163">CONSEQUENTIAL,</WORD>
+<WORD coords="1353,1164,1411,1134,1164">OR</WORD>
+</LINE>
+<LINE>
+<WORD coords="187,1210,324,1179,1209">OTHER</WORD>
+<WORD coords="341,1216,554,1180,1210">DAMAGES,</WORD>
+<WORD coords="574,1211,681,1182,1211">EVEN</WORD>
+<WORD coords="698,1211,731,1182,1211">IF</WORD>
+<WORD coords="746,1213,1027,1182,1212">BRODERBUND</WORD>
+<WORD coords="1043,1213,1076,1182,1212">IS</WORD>
+<WORD coords="1092,1213,1269,1183,1212">ADVISED</WORD>
+<WORD coords="1286,1214,1338,1183,1213">OF</WORD>
+<WORD coords="1353,1214,1411,1183,1213">OR</WORD>
+</LINE>
+<LINE>
+<WORD coords="188,1259,332,1230,1258">AWARE</WORD>
+<WORD coords="346,1259,397,1230,1259">OF</WORD>
+<WORD coords="408,1260,487,1231,1259">THE</WORD>
+<WORD coords="501,1260,737,1230,1260">POSSIBILITY</WORD>
+<WORD coords="749,1261,801,1231,1261">OF</WORD>
+<WORD coords="813,1261,925,1231,1261">SUCH</WORD>
+<WORD coords="937,1262,1150,1232,1261">DAMAGES.</WORD>
+<WORD coords="1163,1262,1254,1233,1262">THIS</WORD>
+<WORD coords="1265,1263,1410,1233,1262">MEANS</WORD>
+</LINE>
+<LINE>
+<WORD coords="187,1308,294,1278,1307">THAT</WORD>
+<WORD coords="310,1310,590,1279,1308">BRODERBUND</WORD>
+<WORD coords="606,1310,738,1279,1309">SHALL</WORD>
+<WORD coords="753,1311,841,1280,1310">NOT</WORD>
+<WORD coords="855,1310,900,1281,1310">BE</WORD>
+<WORD coords="916,1311,1184,1281,1310">RESPONSIBLE</WORD>
+<WORD coords="1200,1312,1258,1282,1311">OR</WORD>
+<WORD coords="1273,1312,1410,1282,1312">LIABLE</WORD>
+</LINE>
+<LINE>
+<WORD coords="187,1358,266,1327,1357">FOR</WORD>
+<WORD coords="284,1358,382,1328,1358">LOSS</WORD>
+<WORD coords="399,1359,452,1328,1358">OF</WORD>
+<WORD coords="469,1359,631,1329,1358">PROFITS</WORD>
+<WORD coords="649,1360,706,1329,1359">OR</WORD>
+<WORD coords="723,1366,943,1330,1360">REVENUES,</WORD>
+<WORD coords="964,1361,1022,1331,1360">OR</WORD>
+<WORD coords="1037,1361,1118,1331,1360">FOR</WORD>
+<WORD coords="1134,1362,1336,1331,1361">DAMAGES</WORD>
+<WORD coords="1354,1362,1411,1332,1362">OR</WORD>
+</LINE>
+<LINE>
+<WORD coords="187,1407,314,1377,1407">COSTS</WORD>
+<WORD coords="333,1408,543,1378,1407">INCURRED</WORD>
+<WORD coords="560,1409,610,1378,1408">AS</WORD>
+<WORD coords="628,1408,656,1379,1408">A</WORD>
+<WORD coords="674,1409,820,1379,1408">RESULT</WORD>
+<WORD coords="836,1410,888,1379,1409">OF</WORD>
+<WORD coords="905,1410,1003,1380,1410">LOSS</WORD>
+<WORD coords="1021,1410,1073,1380,1410">OF</WORD>
+<WORD coords="1087,1416,1194,1381,1410">TIME,</WORD>
+<WORD coords="1215,1416,1333,1381,1410">DATA,</WORD>
+<WORD coords="1354,1412,1411,1381,1411">OR</WORD>
+</LINE>
+<LINE>
+<WORD coords="188,1456,261,1426,1456">USE</WORD>
+<WORD coords="275,1457,327,1427,1456">OF</WORD>
+<WORD coords="337,1457,415,1427,1457">THE</WORD>
+<WORD coords="429,1463,657,1427,1457">SOFTWARE,</WORD>
+<WORD coords="673,1459,730,1428,1458">OR</WORD>
+<WORD coords="743,1459,858,1429,1458">FROM</WORD>
+<WORD coords="869,1459,957,1430,1459">ANY</WORD>
+<WORD coords="968,1460,1106,1430,1459">OTHER</WORD>
+<WORD coords="1118,1461,1251,1430,1460">CAUSE</WORD>
+<WORD coords="1263,1461,1412,1430,1460">EXCEPT</WORD>
+</LINE>
+<LINE>
+<WORD coords="186,1506,265,1476,1505">THE</WORD>
+<WORD coords="284,1507,449,1476,1506">ACTUAL</WORD>
+<WORD coords="468,1508,574,1477,1507">COST</WORD>
+<WORD coords="591,1508,643,1478,1507">OF</WORD>
+<WORD coords="659,1508,749,1478,1508">THIS</WORD>
+<WORD coords="768,1509,966,1478,1508">PRODUCT.</WORD>
+<WORD coords="988,1509,1031,1480,1509">IN</WORD>
+<WORD coords="1050,1510,1113,1479,1509">NO</WORD>
+<WORD coords="1132,1510,1263,1480,1510">EVENT</WORD>
+<WORD coords="1279,1511,1410,1480,1510">SHALL</WORD>
+</LINE>
+<LINE>
+<WORD coords="188,1557,499,1526,1556">BRODERBUND&apos;S</WORD>
+<WORD coords="517,1557,708,1527,1557">LIABILITY</WORD>
+<WORD coords="725,1558,881,1528,1558">EXCEED</WORD>
+<WORD coords="896,1559,976,1529,1558">THE</WORD>
+<WORD coords="994,1560,1209,1529,1559">PURCHASE</WORD>
+<WORD coords="1227,1561,1340,1530,1560">PRICE</WORD>
+<WORD coords="1358,1561,1410,1530,1560">OF</WORD>
+</LINE>
+<LINE>
+<WORD coords="186,1605,276,1575,1604">THIS</WORD>
+<WORD coords="299,1606,496,1576,1605">PRODUCT.</WORD>
+<WORD coords="521,1607,635,1576,1607">SOME</WORD>
+<WORD coords="656,1608,797,1577,1607">STATES</WORD>
+<WORD coords="818,1608,879,1578,1608">DO</WORD>
+<WORD coords="900,1608,987,1578,1608">NOT</WORD>
+<WORD coords="1006,1609,1155,1579,1608">ALLOW</WORD>
+<WORD coords="1170,1609,1250,1580,1609">THE</WORD>
+<WORD coords="1270,1611,1415,1580,1609">EXCLU¬</WORD>
+</LINE>
+<LINE>
+<WORD coords="187,1655,284,1624,1654">SION</WORD>
+<WORD coords="305,1655,362,1625,1655">OR</WORD>
+<WORD coords="382,1656,619,1626,1655">LIMITATION</WORD>
+<WORD coords="641,1657,693,1627,1656">OF</WORD>
+<WORD coords="713,1658,963,1627,1657">INCIDENTAL</WORD>
+<WORD coords="983,1658,1040,1628,1658">OR</WORD>
+<WORD coords="1059,1665,1410,1628,1659">CONSEQUENTIAL</WORD>
+</LINE>
+<LINE>
+<WORD coords="188,1708,399,1673,1703">DAMAGES,</WORD>
+<WORD coords="420,1705,472,1674,1704">SO</WORD>
+<WORD coords="489,1705,568,1675,1704">THE</WORD>
+<WORD coords="586,1706,723,1675,1705">ABOVE</WORD>
+<WORD coords="741,1707,980,1676,1706">LIMITATION</WORD>
+<WORD coords="998,1707,1056,1677,1706">OR</WORD>
+<WORD coords="1073,1708,1305,1677,1707">EXCLUSION</WORD>
+<WORD coords="1322,1708,1413,1678,1708">MAY</WORD>
+</LINE>
+<LINE>
+<WORD coords="187,1753,274,1723,1752">NOT</WORD>
+<WORD coords="284,1753,408,1723,1753">APPLY</WORD>
+<WORD coords="418,1754,472,1724,1753">TO</WORD>
+<WORD coords="483,1755,578,1724,1754">YOU.</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="227,1802,295,1772,1801">The</WORD>
+<WORD coords="312,1803,389,1782,1802">user</WORD>
+<WORD coords="404,1803,439,1773,1803">of</WORD>
+<WORD coords="455,1804,519,1773,1803">this</WORD>
+<WORD coords="536,1815,678,1774,1803">product</WORD>
+<WORD coords="694,1805,777,1774,1804">shall</WORD>
+<WORD coords="793,1805,834,1775,1805">be</WORD>
+<WORD coords="850,1806,988,1775,1805">entitled</WORD>
+<WORD coords="1005,1806,1039,1780,1805">to</WORD>
+<WORD coords="1055,1806,1116,1786,1806">use</WORD>
+<WORD coords="1132,1807,1187,1776,1806">the</WORD>
+<WORD coords="1203,1818,1345,1777,1806">product</WORD>
+<WORD coords="1360,1808,1411,1777,1807">for</WORD>
+</LINE>
+<LINE>
+<WORD coords="187,1851,238,1821,1851">his</WORD>
+<WORD coords="260,1852,297,1831,1851">or</WORD>
+<WORD coords="318,1852,377,1822,1852">her</WORD>
+<WORD coords="397,1852,476,1832,1852">own</WORD>
+<WORD coords="498,1858,569,1833,1853">use,</WORD>
+<WORD coords="594,1854,653,1823,1853">but</WORD>
+<WORD coords="675,1854,757,1823,1854">shall</WORD>
+<WORD coords="779,1855,838,1829,1854">not</WORD>
+<WORD coords="858,1855,899,1824,1855">be</WORD>
+<WORD coords="920,1856,1058,1825,1855">entitled</WORD>
+<WORD coords="1080,1856,1113,1830,1856">to</WORD>
+<WORD coords="1134,1856,1192,1825,1856">sell</WORD>
+<WORD coords="1213,1856,1250,1836,1856">or</WORD>
+<WORD coords="1270,1857,1411,1826,1856">transfer</WORD>
+</LINE>
+<LINE>
+<WORD coords="187,1912,446,1871,1901">reproductions</WORD>
+<WORD coords="465,1902,500,1872,1902">of</WORD>
+<WORD coords="511,1903,566,1872,1902">the</WORD>
+<WORD coords="580,1904,735,1872,1903">software</WORD>
+<WORD coords="748,1904,785,1884,1903">or</WORD>
+<WORD coords="797,1905,932,1875,1904">manual</WORD>
+<WORD coords="945,1905,979,1879,1905">to</WORD>
+<WORD coords="991,1906,1087,1875,1905">other</WORD>
+<WORD coords="1099,1917,1220,1877,1905">parties</WORD>
+<WORD coords="1234,1906,1267,1877,1906">in</WORD>
+<WORD coords="1279,1918,1345,1886,1906">any</WORD>
+<WORD coords="1357,1919,1438,1887,1907">way,</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+</PAGECOLUMN>
+<PAGECOLUMN></PAGECOLUMN>
+</HIDDENTEXT>
+</OBJECT>
+<MAP name="Lode_Runner_disk_version_Broderbund_0013.djvu"/>
+<OBJECT data="file://localhost//var/tmp/autoclean/derive/lode-runner-disk-version-broderbund/Lode_Runner_disk_version_Broderbund.djvu" height="2088" type="image/x.djvu" usemap="Lode_Runner_disk_version_Broderbund_0014.djvu" width="1550">
+<PARAM name="PAGE" value="Lode_Runner_disk_version_Broderbund_0014.djvu"/>
+<PARAM name="DPI" value="300"/>
+<HIDDENTEXT>
+<PAGECOLUMN>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="163,190,225,169,189">nor</WORD>
+<WORD coords="239,190,273,163,189">to</WORD>
+<WORD coords="287,189,361,163,189">rent</WORD>
+<WORD coords="375,189,411,168,189">or</WORD>
+<WORD coords="424,189,513,158,189">lease</WORD>
+<WORD coords="527,189,583,158,189">the</WORD>
+<WORD coords="597,200,740,159,189">product</WORD>
+<WORD coords="754,189,787,163,189">to</WORD>
+<WORD coords="800,190,913,158,189">others</WORD>
+<WORD coords="927,189,1071,159,189">without</WORD>
+<WORD coords="1085,189,1140,158,189">the</WORD>
+<WORD coords="1154,200,1242,160,188">prior</WORD>
+<WORD coords="1255,189,1386,160,188">written</WORD>
+</LINE>
+<LINE>
+<WORD coords="163,251,367,209,239">permission</WORD>
+<WORD coords="379,239,415,208,239">of</WORD>
+<WORD coords="426,243,655,208,238">Brpderbund.</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="203,289,263,259,288">For</WORD>
+<WORD coords="281,289,442,257,288">technical</WORD>
+<WORD coords="459,299,602,262,288">support</WORD>
+<WORD coords="618,288,664,267,288">on</WORD>
+<WORD coords="681,288,746,258,288">this</WORD>
+<WORD coords="763,288,799,268,288">or</WORD>
+<WORD coords="815,299,881,268,288">any</WORD>
+<WORD coords="897,288,994,257,288">other</WORD>
+<WORD coords="1010,292,1227,257,287">Brpderbund</WORD>
+<WORD coords="1245,299,1386,257,287">product</WORD>
+</LINE>
+<LINE>
+<WORD coords="162,339,222,308,338">call</WORD>
+<WORD coords="236,346,486,308,338">(415)492-3500.</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+</PAGECOLUMN>
+<PAGECOLUMN></PAGECOLUMN>
+</HIDDENTEXT>
+</OBJECT>
+<MAP name="Lode_Runner_disk_version_Broderbund_0014.djvu"/>
+<OBJECT data="file://localhost//var/tmp/autoclean/derive/lode-runner-disk-version-broderbund/Lode_Runner_disk_version_Broderbund.djvu" height="2088" type="image/x.djvu" usemap="Lode_Runner_disk_version_Broderbund_0015.djvu" width="1550">
+<PARAM name="PAGE" value="Lode_Runner_disk_version_Broderbund_0015.djvu"/>
+<PARAM name="DPI" value="300"/>
+<HIDDENTEXT>
+<PAGECOLUMN>
+<REGION>
+<PARAGRAPH>
+<LINE>
+<WORD coords="750,1739,880,1655,1707">t§7</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="634,1827,1032,1739,1825">Broderbund*</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="315,1897,552,1867,1893">BR0DERBUND,</WORD>
+<WORD coords="568,1893,600,1868,1893">17</WORD>
+<WORD coords="611,1893,673,1867,1892">Paul</WORD>
+<WORD coords="685,1897,766,1866,1892">Drive,</WORD>
+<WORD coords="777,1893,833,1866,1892">San</WORD>
+<WORD coords="845,1897,944,1866,1892">Rafael,</WORD>
+<WORD coords="956,1892,1091,1866,1891">California</WORD>
+<WORD coords="1100,1892,1267,1866,1890">94903-2101</WORD>
+</LINE>
+<LINE>
+<WORD coords="631,1930,732,1904,1929">©1987</WORD>
+<WORD coords="742,1937,775,1904,1929">by</WORD>
+<WORD coords="788,1929,963,1903,1929">Broderbund</WORD>
+</LINE>
+</PARAGRAPH>
+<PARAGRAPH>
+<LINE>
+<WORD coords="285,1968,464,1942,1968">Commodore</WORD>
+<WORD coords="476,1968,497,1942,1968">is</WORD>
+<WORD coords="508,1968,526,1949,1968">a</WORD>
+<WORD coords="536,1975,681,1942,1967">registered</WORD>
+<WORD coords="692,1968,839,1941,1967">trademark</WORD>
+<WORD coords="848,1967,876,1942,1967">of</WORD>
+<WORD coords="886,1967,1064,1941,1966">Commodore</WORD>
+<WORD coords="1078,1966,1233,1940,1966">Electronics</WORD>
+<WORD coords="1246,1966,1296,1940,1966">Ltd.</WORD>
+</LINE>
+<LINE>
+<WORD coords="472,2005,539,1979,2004">Atari</WORD>
+<WORD coords="552,2005,573,1979,2004">is</WORD>
+<WORD coords="585,2005,603,1986,2005">a</WORD>
+<WORD coords="614,2011,760,1978,2004">registered</WORD>
+<WORD coords="771,2004,920,1978,2004">trademark</WORD>
+<WORD coords="930,2004,958,1978,2004">of</WORD>
+<WORD coords="968,2008,1042,1978,2003">Atari,</WORD>
+<WORD coords="1056,2003,1106,1977,2003">Inc.</WORD>
+</LINE>
+</PARAGRAPH>
+</REGION>
+</PAGECOLUMN>
+<PAGECOLUMN></PAGECOLUMN>
+</HIDDENTEXT>
+</OBJECT>
+<MAP name="Lode_Runner_disk_version_Broderbund_0015.djvu"/>
+</BODY>
+</DjVuXML>

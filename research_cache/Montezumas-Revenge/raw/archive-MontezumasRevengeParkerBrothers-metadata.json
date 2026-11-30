@@ -1,0 +1,206 @@
+{
+  "alternate_locations": {
+    "servers": [
+      {
+        "server": "dn760007.eu.archive.org",
+        "dir": "/0/items/MontezumasRevengeParkerBrothers"
+      }
+    ],
+    "workable": [
+      {
+        "server": "dn760007.eu.archive.org",
+        "dir": "/0/items/MontezumasRevengeParkerBrothers"
+      }
+    ]
+  },
+  "created": 1795839487,
+  "d1": "ia601908.us.archive.org",
+  "d2": "ia801908.us.archive.org",
+  "dir": "/19/items/MontezumasRevengeParkerBrothers",
+  "files": [
+    {
+      "name": "MontezumasRevengeParkerBrothers_archive.torrent",
+      "source": "metadata",
+      "btih": "49b378e5e58052076335458487ee8ba8fedce469",
+      "mtime": "1767851934",
+      "size": "4122",
+      "md5": "05ef199385b770b72fbe3057977c9fa3",
+      "crc32": "f5fa70a1",
+      "sha1": "5eba04dfd7f9dc9788ef9ff2b7739d0878e2d80c",
+      "format": "Archive BitTorrent"
+    },
+    {
+      "name": "MontezumasRevengeParkerBrothers_files.xml",
+      "source": "original",
+      "format": "Metadata",
+      "md5": "82b4cb680af1a46c29f98c3898c804d7",
+      "summation": "md5"
+    },
+    {
+      "name": "MontezumasRevengeParkerBrothers_meta.sqlite",
+      "source": "original",
+      "mtime": "1543749959",
+      "size": "12288",
+      "md5": "2b5163de516029f347e78bbba9fb7248",
+      "crc32": "31e82f71",
+      "sha1": "ad305d34f1db2f9e0ab57062b34a2bcb749167b6",
+      "format": "Metadata"
+    },
+    {
+      "name": "MontezumasRevengeParkerBrothers_meta.xml",
+      "source": "original",
+      "mtime": "1767851932",
+      "size": "1763",
+      "format": "Metadata",
+      "md5": "0929ee904c7c39fef1a18325b31ef5d7",
+      "crc32": "4619ce11",
+      "sha1": "2ea37c0fff031fa0847cdb69b1039be53c05795d"
+    },
+    {
+      "name": "Montezumas_Revenge_Parker_Brothers.pdf",
+      "source": "original",
+      "mtime": "1543749938",
+      "size": "21684171",
+      "md5": "3835cd89ee13b3af1a8f16d0cb559aad",
+      "crc32": "bf2e21ae",
+      "sha1": "88bc69f275443e6ef4e5390c1cb86c5e4212f770",
+      "format": "Image Container PDF"
+    },
+    {
+      "name": "Montezumas_Revenge_Parker_Brothers_abbyy.gz",
+      "source": "derivative",
+      "format": "Abbyy GZ",
+      "original": "Montezumas_Revenge_Parker_Brothers_jp2.zip",
+      "mtime": "1543750357",
+      "size": "227248",
+      "md5": "fba9ca46fb433bf4b0e0f111add17a1b",
+      "crc32": "ef9a724b",
+      "sha1": "ca1b8f049fead57553ad0f02693a596849294f97"
+    },
+    {
+      "name": "Montezumas_Revenge_Parker_Brothers_djvu.txt",
+      "source": "derivative",
+      "format": "DjVuTXT",
+      "original": "Montezumas_Revenge_Parker_Brothers_djvu.xml",
+      "mtime": "1543750367",
+      "size": "16492",
+      "md5": "f8cb2cbde6817e66be638e63b2efce9a",
+      "crc32": "e8a51e01",
+      "sha1": "1384b5cf6695da907cf2a956fd0ae72e7f2f51bd"
+    },
+    {
+      "name": "Montezumas_Revenge_Parker_Brothers_djvu.xml",
+      "source": "derivative",
+      "format": "Djvu XML",
+      "original": "Montezumas_Revenge_Parker_Brothers_abbyy.gz",
+      "mtime": "1543750364",
+      "size": "171036",
+      "md5": "ba4cf6c37e3565e961e60b6afc6e18bc",
+      "crc32": "36736b6b",
+      "sha1": "2e2dde051cd46d4ea86c35f39965a57e9c580baa"
+    },
+    {
+      "name": "Montezumas_Revenge_Parker_Brothers_jp2.zip",
+      "source": "derivative",
+      "format": "Single Page Processed JP2 ZIP",
+      "original": "Montezumas_Revenge_Parker_Brothers.pdf",
+      "mtime": "1543750327",
+      "size": "2281673",
+      "md5": "e8b68df24d6d85de26c75938bc4f7347",
+      "crc32": "d13fc276",
+      "sha1": "b491491619256f89ca81589df45c57bb3db831e5",
+      "filecount": "16"
+    },
+    {
+      "name": "Montezumas_Revenge_Parker_Brothers_scandata.xml",
+      "source": "derivative",
+      "format": "Scandata",
+      "original": "Montezumas_Revenge_Parker_Brothers_djvu.xml",
+      "mtime": "1543750368",
+      "size": "5017",
+      "md5": "a35478465704f9936ccfd5e43eb98515",
+      "crc32": "72ba0eba",
+      "sha1": "8c78502aaafb30881cd203b9b35bfee8c9834427"
+    },
+    {
+      "name": "Montezumas_Revenge_Parker_Brothers_text.pdf",
+      "source": "derivative",
+      "format": "Additional Text PDF",
+      "original": "Montezumas_Revenge_Parker_Brothers_abbyy.gz",
+      "mtime": "1543750387",
+      "size": "207707",
+      "md5": "b83735cf2b3962838b613ca8feb6ebb2",
+      "crc32": "1e8668f4",
+      "sha1": "c4021fb67d44a58bd9a04e9dc2aa9a6ff1a3b724"
+    },
+    {
+      "name": "__ia_thumb.jpg",
+      "source": "original",
+      "mtime": "1751240584",
+      "size": "15357",
+      "md5": "a0209c229ee545c9472a7590bb432a50",
+      "crc32": "3828b101",
+      "sha1": "1dd23bc84841e78adf3ee111805feec6ae982fb3",
+      "format": "Item Tile",
+      "rotation": "0"
+    }
+  ],
+  "files_count": 12,
+  "item_last_updated": 1767851934,
+  "item_size": 24626874,
+  "metadata": {
+    "identifier": "MontezumasRevengeParkerBrothers",
+    "mediatype": "texts",
+    "collection": [
+      "gamemanuals",
+      "manuals"
+    ],
+    "creator": "Robert Jaeger",
+    "date": "1984",
+    "description": "Parker Brothers Montezuma's Revenge manual for the Atari 8-bit computers, Atari 5200 and Commodore 64 computers.",
+    "scanner": "Internet Archive HTML5 Uploader 1.6.3",
+    "subject": [
+      "Parker",
+      "Brothers",
+      "Montezuma's",
+      "Revenge",
+      "manual",
+      "game",
+      "Atari",
+      "5200",
+      "Commodore",
+      "64",
+      "C64",
+      "400",
+      "800",
+      "1200XL",
+      "800XL",
+      "130XE",
+      "XEGS",
+      "XL",
+      "XE"
+    ],
+    "title": "Parker Brothers Montezuma's Revenge manual",
+    "publicdate": "2018-12-02 11:25:38",
+    "uploader": "atari_5200@sbcglobal.net",
+    "addeddate": "2018-12-02 11:25:38",
+    "curation": "[curator]validator@archive.org[/curator][date]20181202113140[/date][comment]checked for malware[/comment]",
+    "language": "English",
+    "identifier-access": "http://archive.org/details/MontezumasRevengeParkerBrothers",
+    "identifier-ark": "ark:/13960/t0tr39k1s",
+    "ppi": "300",
+    "ocr": "ABBYY FineReader 11.0 (Extended OCR)",
+    "coverleaf": "0",
+    "backup_location": "ia906804_32",
+    "collection_added": [
+      "manuals",
+      "additional_collections"
+    ]
+  },
+  "server": "ia801908.us.archive.org",
+  "uniq": 1068817542,
+  "workable_servers": [
+    "ia801908.us.archive.org",
+    "ia601908.us.archive.org"
+  ]
+}

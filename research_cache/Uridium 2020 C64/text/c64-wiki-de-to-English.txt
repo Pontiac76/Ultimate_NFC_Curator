@@ -1,0 +1,59 @@
+# Uridium — full English translation of the C64-Wiki article
+Source: https://www.c64-wiki.de/wiki/Uridium (retrieved 2026-11-28)
+
+## Game details
+Game no. 223; rating 7.67 from 42 votes. Developer: Andrew Braybrook. Company: Graftgold. Publishers: Hewson Consultants Ltd and Blockbusters. Music: Steve Turner. Release: 1986. Platforms listed: C64, C128, C64DTV, NES. Genre: shoot-'em-up. Single-player and alternating two-player modes. Successor version: Uridium+. Official NES version: The Last Starfighter.
+
+## Description
+Fifteen carrier spacecraft have occupied your galaxy, and each is trying to steal a valuable metal. Destroy each ship's defenses, then land on it to complete your mission.
+
+Uridium is a well-known shoot-'em-up in which the player flies over the surfaces of spacecraft and tries to shoot down defense towers and enemy ships. Unlike similar games, the aim is not simply to fly through a level and face a large enemy at its end. Instead, destroy the enemy fleet parked on a carrier and, at the end of the level, destroy the carrier itself. Meanwhile, waves of attackers and defensive guns must also be fought off. Once the enemy ships are destroyed, fly to the carrier's right end and land on the runway when “Land Now” appears. A bonus sequence follows, offering extra points. Then the ship begins to explode while you escape in your fighter.
+
+## Graphics and presentation
+The article praises the striking views and the design of both the player's ship and enemy spacecraft. It cautions that the graphics are not as elaborate as those in games such as Katakis, because Uridium has different priorities. The turning and rotating animation of the player's ship is singled out as especially impressive; the game runs smoothly.
+
+Image captions include “...the launch of a Manta glider...” and “...and its quick end...”
+
+## Hints and play
+Carriers contain obstacles that can quickly cost you a Manta. Some targets are behind obstacles, so you may need to turn around and fly back to destroy them. Other structures can also be destroyed. Some gun emplacements cannot be destroyed and launch drones that pursue you. The article's advice: “Shoot at anything that stands out from the background!”
+
+When the carrier's defenses are disabled, “Land Now” flashes at the top of the screen. Fly to the carrier's right side, then make a left-to-right pass over the runway to land. This takes you to the reactor chamber to complete your mission. Press fire at the right moments. Finish before the countdown at the top reaches zero.
+
+## Title-screen options
+- F1: one player, one joystick; either joystick port.
+- F2: two players sharing one joystick; either port.
+- F3: two players, two joysticks.
+- F5: increase music volume.
+- F6: decrease music volume.
+- F7: color mode.
+- F8: monochrome mode.
+
+## Controls
+Press fire to start. Move the joystick up or down to move the Manta fighter vertically. Move left or right to decrease or increase its speed. Hold the joystick opposite the direction of travel until speed falls below its minimum; the Manta performs a backward loop and flies in the opposite direction. This briefly raises the fighter, which can help evade enemy drones.
+
+Fire activates the laser. It destroys ground targets on the carrier and enemy fighters.
+
+Hold fire and move the joystick up or down to perform a 90-degree roll, turning the fighter on its side. This makes it a smaller target and lets it pass through narrow openings.
+
+## Scoring
+- Destroy a small surface structure: 10 points.
+- Destroy a large surface structure: 25 points.
+- Enemy fighter on the runway: 100 points.
+- Enemy fighter: 100–1,000 points.
+- Formation-destruction bonus: 100 points per formation.
+- An extra Manta is awarded every 10,000 points.
+
+While a carrier is breaking apart, shoot any remaining structures for extra points.
+
+## Cheats and versions
+The Remember versions of Uridium and Uridium+ include trainers, the manual, and a saveable high-score table.
+
+Uridium+ (also called Heavy Metal Uridium) was released in the US by Mindscape. Its levels were redesigned and are in some places more challenging. Unlike the original, it is not necessary to wait for “Land Now”; the Manta can land on the runway at any time.
+
+## Ratings and reviews
+C64-Wiki users: 7.67/10 from 42 votes (rank 198). Other ratings listed include C64Games 10, Lemon64 7.7, Kultboy 10, Gamebase64 9 (“Very Good”), ASM 8/10, Happy Computer 92%, and ZZap64 94%.
+
+User comments praise the technical quality, smooth fast scrolling, graphics, and sound effects, while noting that the game is difficult.
+
+## Miscellaneous
+Uridium received the 1986 British Golden Joystick Award for Arcade-Style Game of the Year. The article says it became available for download on the Nintendo Wii Virtual Console on 28 March 2008. It also includes cover art, a fast-loader section, high-score tables, and links to C64Games, Lemon64, Gamebase64, CSDb, Kultboy, ZZap64, TheLegacy, MobyGames, FRGCB, and paul-kitching.uk.

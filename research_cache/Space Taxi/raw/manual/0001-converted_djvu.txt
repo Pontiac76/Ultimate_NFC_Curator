@@ -1,0 +1,404 @@
+MUSE 
+
+
+SOFTWARE 
+
+
+COPYRIGHT © 1984 
+by JOHN KUTCHER 
+
+
+Ail Rights Reserved 
+
+
+Published By: 
+
+
+SOFTWARE 
+
+
+347 N. Charles Street 
+‘Baltimore, Marytand 21201 
+
+
+For Commodore-64 
+_ and VIC-1541 disk drive 
+Recommended tor use 
+only with color display 
+
+
+SPACE TAXI™ 
+Table of Contents 
+
+
+SUBJECT PAGE 
+PAWOGVCUGN caciseaivin dans meivas wd bbws aw raweweeuwedivedmusaae 1 
+LOAING SPACE TARE ae yenssicsstimasealsaw rte senaenatwenemeane 2 
+CSBUING BERMEG wo vse sees cere ts wane ives baba @ FETs wake Tre 3 
+Number of Players ......0.. 200-0040 ime @ 
+SHINS esau cna eamenvai mus we iad aden wai ae 3 
+PIG | cots ata d eg eed nds eee eR wR EET RULE Ca TI eee 4 
+Scoring and Other Features ....... det wiLwe aioe ie Te ee eR 5 
+RUAG i te ben iierny wedeormery sxemeradee 5 
+Getting An Extra Taxi .... ccc usec eee eee 5 
+Controlling Your Taxi ........-.cc esses § 
+PUG) orang ewenwer mene sees ne ne sna weenie e 5. 
+Contret PANG oso cinareuiyarswivwesmens a 
+Freezing the Action .......5. 0 cece ce eee 4 
+
+
+tmmortal Cabbies ......0.. ccc c vac s cee creccuacuantcvrpsgune . & 
+
+
+INTRODUCTION 
+
+
+Hey, just because you were a hot shot pilot in the galactic fleet, don't 
+think it’s easy bein’ ahack ina space taxi. Five bucks aride —ten ifyou go 
+between screens — plus whatever tips you get if you hustle, and let me teil 
+ya, those riders can be picky. They won't even tip you if they think your 
+driving isn't good enough. 
+
+
+Let me tell ya, it’s murder driving in traffic these days, too. You have to 
+be alert at all times. No goofin’ off. You never know what's gonna get in 
+your way. It might be magnets, lasers, shooting stars, force fields, mine 
+fields, black holes that suck you in, strange routes that change when you 
+try to drive back the way you came, and who knows what all, on top ofthat 
+you have to make sure you don't run out of gas. 
+
+
+I'm tellin’ ya, just operating one of these cabs is no piece of cake. 
+Besides the gas gauge, you've got to watch all those other meters on the 
+dash — you gatta know if you're going too fast to land and if it’s okay to 
+takeoff. 
+
+
+But then again, it's an exciting job, | tell ya, some days you can make a 
+bundle. If you make three hundred bucks they even give you an extra 
+cab. Hey, i'm tellin’ ya — if you're reatly good you can even become an 
+immortal Cabbie! 
+
+
+Anyway, here is your license if ya want to give it a try. Oh by the way, 
+you have a fare waitin’. GOOD LUCK — I'm tellin’ ya, you're gonna need 
+it. 
+
+
+LOADING SPACE TAXI" 
+
+
+Plug your joystick into Port #2. Turn on your disk drive, then your 
+computer, Now, insert your Space Taxi™ disk into the disk drive with the 
+label up. Never turn the computer or the disk drive on or off when the disk _ 
+is in the drive 1 On your screen the cursor will be positioned under the 
+word READY. Type the characters: 
+
+
+LOAD “*”,8,1 
+
+
+This instructs the computer to joad the first file it finds. The title page 
+will appear, after about a minute, giving you three options: 
+
+
+1, Move the joystick UP to see the list of high scores (Immortal 
+Cabbies). , 
+
+
+2. Move the joystick DOWN to read the instructions screen. 
+
+
+3. Press the FIRE Button on your joystick to begin the game. 
+
+
+INSERT OR REMOVE THE DISK ONLY WHEN THE RED WARNING 
+LIGHT IS OFF ! 
+
+
+REPLACEMENT - If this disk becomes worn or damaged, Muse® 
+Software will gladly replace it. Send the damaged disk with proof of 
+purchase and $10.00 to: 
+
+
+GETTING STARTED 
+
+
+The object of SPACE TAXI™ is to complete your shift with a fleet of six 
+taxi cabs, accumulating as much money as you can from fares and tips. 
+The number of cabs remaining is displayed in the lower left corner ofeach 
+game screen. 
+
+
+NUMBER OF PLAYERS 
+
+
+After pressing the joystick to start the game, you must select the number 
+of players. As many as four can play. Move the joystick LEFT or RIGHT 
+and press the FIRE Button to select the number. 
+
+
+When choosing more than one player, each player in turn uses the 
+Same joystick to play the same screen, The play rotates through each 
+player until each player has successfully completed the shift or has fost 
+all his cabs. {f the player successfully completes a screen, when his turn 
+comes around again his cab will be inthe next screen with a passenger in 
+the cab and the tip meter showing the amount it had when the previous 
+screen was completed. 
+
+
+SHIFTS 
+
+
+After selecting the number of players, you must select the shift (diffi- 
+culty level) you want. Select your shift by moving the joystick UP or 
+DOWN and pressing the FIRE Button. There are five shifts fram which to 
+choose. The first three consist of eight screens. The last two allow youto 
+play all twenty-four, and if you are able to do so successfully, you will get 
+to try the MYSTERY SCREEN. The Standard Twenty-Four Hour Shift 
+proceeds in order from the first screen in the Morning Shift to the last 
+screen in the Night Shift. In the Random Twenty-four Hour Shift, the 
+dispatcher randomly selects the screens through which you will drive, 
+
+
+PLAYING 
+
+
+After selecting the shift, the name af the screen is displayed, followed 
+by the scene. You will see a series of numbered tanding pads and 
+different obstacles and hazards that endanger your taxi. 
+
+
+When the game starts, a man is beamed onio one of the pads, where he 
+shouts, “Hey, taxi!" (the message also appears on the bottom of the 
+screen) and waves for a cab. At the same time the tip indicator in the 
+lower right of the screen starts to run down, beginning anywhere from 
+$11.06 to $19.00. You must land your taxi on the pad with the man onit. If 
+you land on the passenger, ten dollars will be subtracted from your total 
+earnings, if not the passenger will walk over to the taxi, climb aboard and 
+tell you where he wants to go (“Pad Five, please!" far example). You must 
+deliver your passenger to the appropriate pad, avoiding any obstactes. 
+Your taxi will very rarely survive when it is struck by a flying object. The 
+general rule is to avoid bouncing bails, falling stars, etc. 
+
+
+When you deliver your passenger, you must remain on the pad while he 
+gets out and thanks you. The amaunt of money remaining on the tip 
+indicator will be added to your total ifthe passenger decides he liked your 
+driving. Within each scene you receive five dollars for every passenger 
+you successfully deliver. Another passenger on a different pad will then 
+hail you (“Hey, Taxil"}, and you must go through the cycle again. If the 
+new passenger is beamed to the part of the pad where your taxi is parked, 
+he will shout, “Hey!” because you are sitting on his stand, and you will 
+lose ten dollars. The passenger will coritinue to shout, “Hey!” until you 
+move the cab, and $10.00 will be subtracted from your score each time he 
+does. 
+
+
+After you have made a successful delivery to or pick up from every pad 
+in aseene, your last passenger will say, “Up, Please!” The force field at the 
+- top of the screen disappears, and you must move the cab up through the 
+opening. When the next scene appears, the passenger will specify the 
+pad he wants, and you will raceive ten dollars (plus tip) for a successful 
+landing. 
+
+
+SCORING AND 
+OTHER FEATURES 
+
+
+SCORING 
+
+
+per ride for delivering passengers to pads in the same 
+game screen. 
+
+
+per ride for delivering passengers between screens. 
+
+
+the tip indicator starts between $11.00 and $19.00 
+and runs down. You get whatever remains if the 
+passenger thinks the ride was worth it. 
+
+
+ASE 
+
+
+GETTING AN EXTRA TAXI 
+
+
+if you have earned $300, an extra taxi will be added to your fleet, free of 
+charge. 
+
+
+CONTROLLING YOUR TAXI 
+
+
+Use the joystick to thrust your taxi in any direction. In most screens 
+your taxi will sink toward the bottom and you must thrust UP. 
+
+
+The FIRE Button causes the taxi's landing gear to come out. The taxi’s 
+legs must be out in the order to land safely. You will take off again by 
+moving the joystick UP. When you do, the legs automatically retract, 
+
+
+FUEL 
+
+Each taxi in your fleet starts out with a full tank. At the beginning of 
+each new screen your taxi will also have a full tank. Your fuel supply 
+decreases. whenever your taxi isin mation; no fuel is used when the taxi is 
+onalanding pad. The fuel gauge at the bottom of the screen indicates the 
+amount of fuel you have left. You may buy fuel at a fueling pad whenever 
+you want. if your fuel is running low, atone will soundto warn you to get 
+more. The cost of fuel will be automatically deducted from your total 
+
+
+earnings. If your taxi runs out of fuel before you get to the fuel pad, your 
+taxi will crash arid you will have to use a new cab, if any remain in your 
+fleet. 
+
+
+CONTROL PANEL 
+
+
+There are eight different indicators in the control panel at the bottom of 
+the screen. 
+
+
+A. Number of Remaining Cabs 
+
+
+The number of cabs remaining in your fleet is indicated by the 
+number of icons in the box. 
+
+
+B. Speed Indicator 
+
+
+When the light is blue, landing is permitted. When it is yellow, 
+caution is advised. If the speed indicator is red, you will crash 
+if you attempt to land. 
+
+
+Cc. Fuel Gauge 
+The fuel gauge ranges from (E)mpty to (F)ull and indicates the 
+amount of fuel in the current cab. 
+
+0. Takeoff Indicater 
+
+
+If this light is red, you cannot takeoff from a pad. Hitis. yetlow, 
+you can, 
+
+
+E. Screen Indicator 
+
+
+This tells you which hour (screen) of your shift you are in, 
+labelled 1:00 through 24:00. If you select the morning, day or 
+night shift you will play eight screens, or eight hours. 
+
+
+F, Total Earning Meter 
+
+
+The total amount of money earned, trom both fares and tips, is 
+shown here. 
+
+
+G. Messages 
+
+
+The words spoken by the passenger — “Hey, Taxi”, “Up, 
+Please”, etc. —appear in this portion of the screen. 
+
+
+H. Tip Meter 
+
+
+The tip meter indicates the amount of the tip. It is reset for 
+each new rider to an amount between $11.00 and $19.00 and 
+runs down. The amount shown when the passenger leaves the 
+taxi is the amount of your tip. 
+
+
+FREEZING THE ACTION 
+
+
+Pressing the SHIFT LOCK key will freeze the action. Press SHIFT 
+LOCK again to restart SPACE TAXI™. 
+
+
+CAUTION: Pressing the RUN/STOP key at any time will end the current 
+game and return you to the title screen. 
+
+
+IMMORTAL CABBIES 
+
+
+tf you make more than $50.00 and your score is one of the ten highest 
+on the game disk, you will be able to enter your name in the list of 
+immortal Cabbies. 
+
+
+TO ERASE ALL PREVIOUSLY RECORDED IMMORTAL CABBIES 
+AND THEIR SCORES, press the f8 function key while the Instructions 
+screen is being displayed. 
+
+
+COPYRIGHT 
+The SPACE TAXI™ software package, including program and docu- 
+mentation is copyrighted. This program may not be copied or dupli- 
+cated, in part or in whoie. Willful violations of the Copyright Law of the 
+United States can result in civil damages of up to $50,000 in addition to 
+actual damages, plus criminal penalties up to one year imprisonment 
+and/or a $10,000 fine. 
+
+
+COPYRIGHT © 1984 
+by John Kutcher 
+All Rights Reserved 
+
+
+ou used to be the hottest pilot in the 
+galactic fleet, but now you make your 
+living zipping through the crazy in- 
+tricacies of a twenty-third century city. You’re 
+learning that one short hop in this job can 
+pack more challenge into your piloting skills 
+than all the missions you flew with the fleet 
+put together. And the money can be good, 
+too, especially if your passengers think you're 
+fast and smooth and deserve a tip. 
+
+
+The Features 
+
+
+Space Taxi™ presents exciting full-color - 
+graphics, sound effects you can believe, 
+music that celebrates your success, and 
+passengers with veices that actually talk to 
+you, Plus controls so precise your skill with 
+the joystick will be sharpened to a finer 
+edge than you ever thought possible. All on 
+an amazing array of twenty-four screens. 
+
+
+The Surprise 
+Get good enough and you'll fly through 
+an additional mystery screen that combines 
+the best of arcade action and fantasy 
+adventure. 
+Here’s your license! Your Passenger is 
+waiting! 
+
+
+SOFTWARE 
+
+
+347 N. CHARLES STREET BALTIMORE, MD. 21201 = (301) 659-7212 
+
+

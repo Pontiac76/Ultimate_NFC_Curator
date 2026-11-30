@@ -1,0 +1,22 @@
+# Space Taxi — C64-Wiki English research translation
+Source: https://www.c64-wiki.de/wiki/Space_Taxi
+
+## Description
+You work as a taxi pilot in a 23rd-century city, earning money by carrying passengers through the city. Complete all 24 levels (representing the hours of a day) quickly and well to reach a bonus level, "Mystery Screen," and a final screen. Carry passengers from platform to platform or to the next level. Land carefully: hard landings, striking obstacles/signs, or collisions with flying objects such as balls and comets cause a crash. Land on flat platforms. To pick up a passenger, land beside them rather than running into them. Deliver passengers promptly to their requested destinations for payment. Time and fuel are limited; some levels have refueling platforms. Later levels add customers, platforms, tighter routes, puzzles, and hazards; level names hint at what is ahead.
+
+## Modes and HUD
+Up to four players; five play variants:
+1. Morning Shift: beginner levels 1–8, starting at Short-n-Sweet.
+2. Day Shift: intermediate levels 9–16, starting at Crossfire.
+3. Night Shift: expert levels 17–24, starting at Interference.
+4. Play all 24 levels.
+5. Play all 24 in random order.
+
+HUD: remaining taxis/lives and money at lower left; landing indicator (green/yellow indicates success, red failure); fuel gauge (E empty, F full); passenger destination requests; level count and a countdown payment for the current fare. Striking a passenger costs $10. Deliveries earn money; taxi refueling on the F platform costs money.
+
+## Controls
+Title screen: joystick forward shows high scores; joystick back shows the information screen; fire starts.
+In game: joystick in a direction provides thrust in that direction; fire extends landing gear. RUN/STOP ends the game; Shift Lock pauses.
+
+## Completion bonus
+Completing all 24 levels in one run opens a secret 25th level, "Welcome to... MUSEWORLD," with references to other Muse Software games.

@@ -1,0 +1,24 @@
+Miner 2049'er was created by Bill Hogue and set new standards for computer games at the time through its arcade-quality action, excellent 1983 sound, and outstanding graphics.
+
+Across ten screens, the game follows Bounty Bob, a member of the famous Royal Canadian Mounted Police, as he pursues the villain Yukon Yohan. Yukon is hiding in a huge mine that once belonged to Nuclear Ned. The story takes place in the year 2049.
+
+As the player works from one screen to the next, the mine introduces conveyor belts, hydraulic lifts, and even a cannon that can transport Bounty Bob to the highest level of the final screen. Every mine shaft is guarded by mutants who are deadly to Bob.
+
+The challenge combines climbing and maze-game elements. The goal is to search the different levels in all ten mine shafts step by step. Once Bounty Bob has completely searched the final level of a screen—by changing the final scaffold section through walking across it—the game automatically advances to the next level.
+
+The player is then confronted with new problems. The maze element becomes important when Bob must find an object that temporarily neutralizes the mutants so he can pass safely. Despite borrowing ideas from other games, Miner 2049'er is an original game overall.
+
+The game is displayed in detailed high-resolution graphics without a depth effect. Each of the ten single-screen levels contains different enemies and obstacles that make the police officer's pursuit difficult. Each level requires its own strategy. As with early platform games, precise jumping is essential.
+
+Controls and special movement equipment identified in the article:
+
+- The joystick controls Bounty Bob's movement.
+- The fire button makes him jump in the direction he is moving.
+- To climb a ladder, stand directly in front of it and push the joystick up or down. A ladder can only be left at its upper or lower end.
+- To use a slide, walk onto the scaffold where the slide begins; gravity handles the rest.
+- Walking beyond the end of a scaffold causes Bob to fall. He survives only short drops.
+- Transmitters appear in levels 3 and 7. Bob must stand completely inside one and press fire. A transmitter is unavailable while red.
+- The lift is important in level 8. Jump onto it, press fire to activate it, then steer it horizontally or vertically with the joystick. Press fire again to leave lift control.
+- The cannon is used in level 10 to reach higher platforms. Collect enough TNT first. Each TNT canister contains 10 tons, and 10 tons are required for each height difference. Climb the ladder and fall into the cannon, then press fire to launch it. The cannon returns to its original position after firing.
+
+The article also records a cheat for the original program: enter POKE 2652,165 and start the game; holding the space bar for several seconds during play advances to the next level. This is not intended for visitor help content.

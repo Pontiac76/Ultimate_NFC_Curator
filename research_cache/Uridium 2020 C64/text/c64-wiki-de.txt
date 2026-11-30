@@ -1,0 +1,959 @@
+
+
+
+Uridium
+
+
+Titelbild vom Spiel
+
+
+Spiel Nr.
+
+223
+
+
+Bewertung
+
+7.67 Punkte bei 42 Stimmen
+
+
+Entwickler
+
+Andrew Braybrook
+
+
+Firma
+
+Graftgold
+
+
+Verleger
+
+Hewson Consultants Ltd, Blockbusters
+
+
+Musiker
+
+Steve Turner
+
+
+HVSC-Datei
+
+/MUSICIANS/T/Turner_Steve/ Uridium.sid
+
+
+Release
+
+1986
+
+
+Plattform(en)
+
+C64, C128, C64DTV, NES
+
+
+Genre
+
+Shoot'em Up, Uridium
+
+
+Spielmodi
+
+Einzelspieler 
+2 Spieler (abwechselnd) 
+
+
+
+Steuerung
+
+ 
+
+
+Medien
+
+
+
+
+Sprache
+
+
+
+
+Information
+
+Nachfolgeversion: "Uridium+"
+
+
+Offizielle NES-Version: "The Last Starfighter"
+
+
+
+
+
+
+
+
+
+Inhaltsverzeichnis
+
+
+
+1 Beschreibung
+
+
+2 Gestaltung
+
+
+3 Hinweise
+
+
+4 Lösung
+
+
+5 Cheats
+
+
+6 Bewertung
+
+
+7 Kritik
+
+
+8 Sonstiges
+
+
+8.1 Auszeichnung
+
+
+8.2 Uridium+
+
+
+8.3 Trivia
+
+
+8.4 Cover
+
+
+8.5 Schnelllader
+
+
+
+
+
+9 Highscore
+
+
+10 Weblinks
+
+
+10.1 Videos
+
+
+
+
+
+
+
+
+Beschreibung[Bearbeiten | Quelltext bearbeiten]
+
+
+15 Trägerraumschiffe haben Ihre Galaxis besetzt, und jedes dieser Schiffe versucht, ein wertvolles Metall zu stehlen. Vernichten Sie die Verteidigungskräfte jedes Schiffes, und landen Sie dann auf diesen, um den Auftrag abzuschließen!
+
+
+Uridium ist ein bekanntes Shoot'em'up Game, bei dem der Spieler über Raumschiffoberflächen fliegt und dort versuchen muss, Abwehrtürme und feindliche Raumschiffe abzuschießen. Im Gegensatz zu Genrevertretern ist das Ziel bei Uridium nicht ein Level zu durchfliegen und am Ende des Levels einem großen Gegner gegenüber zu stehen. Vielmehr versucht man eine Flotte auf einem Raumschiffträger zu zerstören und am Ende eines Levels auch den Raumschiffträger. Hierzu muss man die gesamte Flotte des Gegners, welche friedlich auf der Oberfläche geparkt ist, vernichten. Nebenbei muss man sich noch Wellen von Angreifern und Abwehrgeschützen erwehren. Hat man die feindliche Flotte von Raumschiffen vernichtet, muss man an das rechte Ende des Raumschiffträgers fliegen und dort auf einer Landebahn nach der Auforderung "land now" landen. Danach beginnt eine Bonus-Sequenz, bei der man noch Extrapunkte holen kann. Nach dieser beginnt das Schiff zu explodieren, während man mit seinem Raumschiff flüchtet.
+
+
+
+Gestaltung[Bearbeiten | Quelltext bearbeiten]
+
+
+
+
+
+
+
+
+... der Start eines Manta-Gleiters ...
+
+... und sein schnelles Ende ...
+
+
+
+
+
+
+
+Für das Auge bietet Uridium einiges an aufregenden Aussichten. Alleine das Spielerraumschiff ist eine Augenweide. Die gegnerischen Raumschiffe sind ebenfalls sehr ansprechend umgesetzt. Allzu viel sollte man dennoch nicht erwarten. Mit Genrevertretern wie Katakis kann das Spiel auf keinen Fall mithalten. Bei Uridium lagen die Prioritäten auch etwas anders. Die Animation des sich wendenden und drehenden Raumschiffs ist eine besondere Augenweide. Das ganze läuft im Spiel auch angenehm flüssig ab.
+
+
+
+Hinweise[Bearbeiten | Quelltext bearbeiten]
+
+
+Auf den Raumschiffen befinden sich mehrere Hindernisse die Ihnen schnell ein Manta-Schiff kosten können. Manche Ziele, die Sie zerstören müssen, befinden sich hinter Hindernissen. Sie müssen daher öfters zurück fliegen, um diese Ziele zu vernichten. Darüber hinaus gibt es noch weitere Aufbauten, die Sie zerstören können. Es gibt auch Geschütze, die nicht zerstört werden können, und Drohnen losschicken, die Sie verfolgen. Daher zählt die Devise: "Auf alles schießen, was sich vom Hintergrund abhebt!"
+
+
+Sobald die Verteidigungsanlagen der Panzerschiffe ausgeschaltet sind, blinkt "Land Now" (jetzt landen) auf dem oberen Bildschirmrand. Fliegen Sie nun zur rechten Seite des Panzerschiffs und dann von links nach rechts über das Rollfeld, um zu landen. 
+
+
+Das bringt Sie zur Brennelementekammer, wo Sie Ihren Auftrag abschließen. Drücken Sie den Feuerknopf nun immer im richtigen Moment. Sie müssen den Auftrag abgeschlossen haben bevor der Countdown im oberen Teil des Bildschirms Null erreicht
+
+
+Spiel-Optionen
+
+
+Sie können während der Titel-Sequence folgendes wählen:
+
+
+
+ F1   : ein Spieler, ein Joystick, Joystickport egal
+
+
+ F2   : zwei Spieler, teilen sich einen Joystick, Joystickport egal
+
+
+ F3   : zwei Spieler, zwei Joysticks
+
+
+ F5   : Musik lauter
+
+
+ F6   : Musik leiser
+
+
+ F7   : Farb-Modus
+
+
+ F8   : Monochrom Modus
+
+
+
+
+Bedienung
+
+
+
+Mit dem Feuerknopf  wird das Spiel gestartet. Bewegen Sie den Joystick nach oben und unten  /  um Ihren Manta-Fighter auf dem Bildschirm zu bewegen. Bewegen Sie den Joystick nach links und rechts  /  um die Geschwindigkeit des Fighters zu vermindern/erhöhen. Wenn Sie den Joystickhebel solange entgegen der Flugrichtung halten bis die Mindestgeschwindigkeit unterschritten wird, wird der Manta-Fighter eine Rolle rückwärts vollziehen und in die entgegengesetzte Richtung fliegen. Durch dieses Manöver wird kurzzeitig die Flughöhe erhöht, was ausgenutzt werden kann, um gegnerischen Drohnen auszuweichen.
+
+
+Mit dem Feuerknopf  aktivieren Sie den Laser. Der Laser kann Bodenziele auf dem Trägerschiff und auch die feindlichen Kampfflieger eliminieren.
+
+
+Halten Sie den Feuerknopf gedrückt, und bewegen Sie den Joystick nach oben oder unten,  /  um eine 90-Grad-Rolle zu fliegen (also den Fighter hochkant zu stellen), somit ein kleineres Ziel abzugeben und durch enge Passagen zu gelangen.
+
+
+Punktevergabe
+
+
+
+Kleines zerstörtes Oberflächenteil - 10 Punkte.
+
+
+Großes zerstörtes Oberflächenteil - 25 Punkte.
+
+
+Feindlicher Fighter auf der Startbahn - 100 Punkte.
+
+
+Feindlicher Fighter - 100-1000 Punkte.
+
+
+Formation-Vernichtungsbonus - 100 Punkte pro Formation.
+
+
+Ein Bonus-Manta wird alle 10,000 Punkte zugeteilt.
+
+
+Lösung[Bearbeiten | Quelltext bearbeiten]
+
+
+Während sich ein Trägerraumschiff in seine Einzelteile auflöst, können noch einige übrig gebliebene Aufbauten abgeschossen, und so Punkte gesammelt werden.
+
+
+
+Cheats[Bearbeiten | Quelltext bearbeiten]
+
+
+Die Versionen von "Uridium" und "Uridium+" von "Remember" beinhalten neben verschiedenen Trainern auch das Manual und eine speicherbare Highscoreliste.
+
+
+
+Bewertung[Bearbeiten | Quelltext bearbeiten]
+
+
+
+
+
+Bewertung der C64-Wiki-Benutzer (10=die beste Note):
+
+
+7.67 Punkte bei 42 Stimmen (Rang 198).
+Zur Stimmabgabe musst Du angemeldet sein.
+
+
+C64Games
+
+10
+
+28. Juli 2007 - "Highlight" -  7071 downs
+
+
+Lemon64
+
+7,7
+
+28. Juli 2007 - 93 votes
+
+
+Kultboy.com
+
+10
+
+28. Juli 2007 - 5 votes
+
+
+Gamebase64
+
+9
+
+5/5 "Very Good"
+
+
+ASM
+
+8/10
+
+Ausgabe 5/86
+
+
+Happy Computer
+
+92%
+
+Spiele-Sonderheft 2/86
+
+
+ZZap64
+
+94%
+
+Ausgabe 86/03
+
+
+
+
+
+
+
+Kritik[Bearbeiten | Quelltext bearbeiten]
+
+
+Robotron2084: "Jaaaaaaa! Uridium!!! Geil !!!! Zzzzzzzappp! Ka-Boooooom! Bratatatatatatatata! Shwiiiing! Srrrrrrrrt! Wowowowowowowowow! Broooaaaach! Zooooooom! 9 von 10 Punkten!!!"
+
+
+blubarju: "Technisch ist Uridium eine Klasse für sich. Butterweiches, schnelles Scrolling, gute Grafik und nette SoundFX. Wäre es etwas leichter, würde ich glatt 9 Punkte vergeben, aber auch so sind es immer noch gute 8 Punkte von mir."
+
+
+Jodigi: "Eines meiner ersten Spiele, die mich ebenfalls begeistert haben. Einfach war Uridium allerdings nicht!"
+
+
+
+Sonstiges[Bearbeiten | Quelltext bearbeiten]
+
+
+Auszeichnung[Bearbeiten | Quelltext bearbeiten]
+
+
+Das Spiel wurde im Jahre 1986 mit dem britischen Golden Joystick Award in der Kategorie Arcade-Style Game of the Year ausgezeichnet.
+
+
+Uridium+[Bearbeiten | Quelltext bearbeiten]
+
+
+"Uridium+" (aka: "Heavy Metal Uridium") wurde in US von Mindscape released und besitzt folgende Änderungen:
+
+
+
+Die Level wurden neu gestaltet und sind teilweise noch etwas anspruchsvoller.
+
+
+Es muss NICHT mehr gewartet werden bis die Meldung "land now" erscheint, sondern es kann jederzeit mit dem Manta-Gleiter auf der Landebahn aufgesetzt werden.
+
+
+Trivia[Bearbeiten | Quelltext bearbeiten]
+
+
+Seit 28.03.2008 ist das Spiel für die Nintendo Wii Virtual Console als Download erhältlich.
+
+
+
+Cover[Bearbeiten | Quelltext bearbeiten]
+
+
+
+
+
+
+
+
+"Cover"
+
+
+
+
+
+
+
+
+
+
+
+
+"Cover"Kassette Front ...
+
+
+
+
+Schnelllader[Bearbeiten | Quelltext bearbeiten]
+
+
+Die Kassettenversion von "Uridium" verwendet einen integrierten Software-Schnelllader, der beim Laden automatisch aktiviert wird und den Ladevorgang um etwa den Faktor 5,5 beschleunigt.
+
+
+Der Schnelllader ist in der Lage, nacheinander beliebig viele Programmteile an beliebige Stellen im Speicher nachzuladen. Jedem solchen Programmteil geht eine 4 Byte lange Datenstruktur mit der Start- und Endadresse des nachfolgenden Datenblocks voraus; auf den Block folgt dann noch eine Checksumme, die sich durch Exklusiv-Oder-Verknüpfung aller Datenbytes errechnet. Durch eine optimierte Codierung (kürzere Intervalle für 0- und 1-Bits, keine doppelte Speicherung der Programmdaten) benötigt das Laden von "Uridium" weniger als drei Minuten, während die Datassettenroutinen des KERNAL für eine Datei dieser Größe mehr als eine Viertelstunde brauchen würden.
+
+
+Der Schnelllader ist weitgehend identisch mit dem Lader von Paradroid. Er besteht hauptsächlich aus einer Interruptroutine, die starke Ähnlichkeit mit derjenigen von Novaload aufweist: Über einen BCC-Befehl, der dank wechselnder Offsets als zentraler Sprungverteiler fungiert, durchläuft die Routine selbständig alle zum Laden eines Datenblocks notwendigen Teilschritte und teilt dann über ein Flag an Adresse $0002 dem Vordergrundprogramm mit, dass ein Datenblock bereitsteht. Im Fall von "Uridium" stellt das Vordergrundprogramm währenddessen einen animierten Ladebildschirm dar (siehe nachfolgendes Bild), dessen Fortschrittsanzeige auf dem aktuellen Schreibzeiger für die Kassettendaten basiert. Für die Anzeige wird die Multicolor-Textdarstellung des VIC genutzt (Video-RAM an Adresse $E400-$E7FF, Zeichensatz an $E800-$EFFF); der Farbwechsel kommt allein dadurch zustande, dass die Inhalte der Register für die Hintergrundfarbe und die Multicolor-Farben an den Adressen $D021, $D022 und $D023 periodisch rotieren.
+
+
+Die Autoren des Schnellladers haben keine Mühe darauf verwendet, die Arbeitsweise ihres Programms zu verschleiern: Nacheinander wird je ein Programmblock mit dem Ladebildschirm (3 kByte an Adresse $E000-$EBFF) und mit dem Spiel (45,5 kByte an Adresse $0900-$BEFF) geladen; beide Programmteile sind unabhängig voneinander ausführbar. Der Ladebildschirm wird durch einen Sprung an Adresse $E000 (bei ausgeblendeten ROMs) gestartet, das Spiel "Uridium" selbst durch einen indirekten Sprung über den Vektor an $8000, der auf die Einsprungadresse $0900 zeigt.
+
+
+Die genaue Funktionsweise des Schnellladers ist aus dem kommentierten Assemblerlisting ersichtlich.
+
+
+
+
+
+
+
+
+Am besten während des Ladens nicht zu genau hinschauen! Hör auf miiich... vertraue miiir...
+
+
+
+
+
+
+
+
+
+
+
+
+Highscore[Bearbeiten | Quelltext bearbeiten]
+
+
+Die Hiscore beziehen sich auf die "Uridium plus-Version" von Remember...
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Topscore von Robotron2084
+
+
+Robotron2084 – 157.930 – Lukanol (15.06.2007)
+
+
+Roland – 113.800 – Quadracite (16.06.2007)
+
+
+Rio – 86.520 – Mangorium (15.06.2007)
+
+
+Hellmaster – 72.735 – Mangorium (08.06.2007)
+
+
+FXXS – 58.375 – Ahro (06.06.2007)
+
+
+Endurion – 47.400 – Basilon (08.06.2007)
+
+
+Keule – 14.100 – Lead (16.06.2023)
+
+
+Shakermaker303 – 9.020 – Lead (13.05.2026)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+2. Platz von Roland
+
+
+
+3. Platz von Rio
+
+
+
+
+		
+
+			
+			4. Platz von Hellmaster
+		
+
+		
+
+			
+			5. Platz von FXXS
+		
+
+		
+
+			
+			6. Platz von Endurion
+		
+
+		
+
+			
+			7. Platz von Keule
+		
+
+		
+
+			
+			8. Platz von Shakermaker303
+		
+
+
+
+
+
+
+
+
+
+Weblinks[Bearbeiten | Quelltext bearbeiten]
+
+
+
+
+
+Wikipedia: Uridium 
+
+
+C64Games.de - Spiel Nr. 184
+
+
+C64Games.de - Spiel Nr. 185 (Uridium+)
+
+
+Lemon64 - Spiel Nr. 2766
+
+
+Gamebase64.com - Spiel Nr. 8331 
+
+
+Gamebase64.com - Spiel Nr. 8332  (Uridium+)
+
+
+Kultboy.com - Testbericht Nr. 1558
+
+
+ZZap64 Testbericht 
+
+
+Eintrag bei TheLegacy - 5776
+
+
+Uridium auf MobyGames.com 
+
+
+FRGCB 
+
+
+Weitere Infos zum Spiel bei paul-kitching.uk 
+
+
+Videos[Bearbeiten | Quelltext bearbeiten]
+
+
+Video-Download 119.0 MB von C64 Longplays
+
+
+
+
+
+
+Abgerufen von „https://www.c64-wiki.de/index.php?title=Uridium&oldid=313536“
+				Kategorien: 
+Spiel
+
+Shoot'em Up
+
+Uridium
+
+1986
+
+Attract Mode
+
+				
+				
+			
+		
+		
+	
+	
+		
+Navigationsmenü
+
+		
+			
+Seitenaktionen
+
+			
+				
+				
+Seite
+
+Diskussion
+
+Lesen
+
+Bearbeiten
+
+Quelltext bearbeiten
+
+Versionsgeschichte
+
+				
+				
+			
+		
+		
+
+	
+Seitenaktionen
+
+	
+		
+Seite
+
+Diskussion
+
+Mehr
+
+Werkzeuge
+
+In anderen Sprachen
+
+		
+	
+
+
+		
+			
+Meine Werkzeuge
+
+			
+				
+				
+Nicht angemeldet
+
+Diskussionsseite
+
+Beiträge
+
+Benutzerkonto erstellen
+
+Anmelden
+
+				
+			
+		
+		
+			
+		
+		
+		
+
+	
+Navigation
+
+	
+		
+Hauptseite
+
+Letzte Änderungen
+
+Zufällige Seite
+
+Artikel nach Score
+
+Kategoriensuche
+
+Suchassistent
+
+		
+	
+
+
+		
+			
+Suche
+
+			
+				 
+			
+		
+		
+
+	
+Hilfen/Feedback
+
+	
+		
+Hilfe/FAQ
+
+Regelbuch
+
+Forum
+
+Admins
+
+Gästebuch
+
+Vorlagen
+
+		
+	
+
+
+
+	
+C64-Spiele
+
+	
+		
+Spieleportal
+
+Golden Games
+
+Highscore-Galerie
+
+		
+	
+
+
+
+	
+Portale
+
+	
+		
+Hauptportal
+
+Anwendungen
+
+C264
+
+Emulatoren
+
+Firmen und Personen
+
+Glossar
+
+Grafik und Musik
+
+Hardware
+
+Literatur und Medien
+
+Programmierung
+
+Links
+
+Sonstiges
+
+		
+	
+
+
+
+	
+Werkzeuge
+
+	
+		
+Links auf diese Seite
+
+Änderungen an verlinkten Seiten
+
+Spezialseiten
+
+Druckversion
+
+Permanenter Link
+
+Seiten­­informationen
+
+		
+	
+
+
+		
+
+	
+In anderen Sprachen
+
+	
+		
+English
+
+		
+	
+
+
+		
+		
+		
+		
+	
+	
+	
+	
+		
+			
+		
+		
+			
+		
+		
+			
+ Diese Seite wurde zuletzt am 13. Mai 2026 um 15:35 Uhr bearbeitet.
+
+Der Inhalt ist verfügbar unter der Lizenz GFDL, sofern nicht anders angegeben.
+
+Diese Seite wurde bisher 39.906-mal abgerufen.
+
+			
+Datenschutz
+
+Über C64-Wiki
+
+Haftungsausschluss
+
+Mobile Ansicht
+
+		
+	
+
+
+currentTableSort = new Array();
+
+function initTableSort() {
+	var allTH = document.getElementsByTagName('th');
+	for (var i = 0; i <= allTH.length; i++) {
+		if (allTH[i]) {
+			if (allTH[i].getAttribute('colspan') <= 1) {
+				allTH[i].innerHTML = '<a onclick="tableSortClick(' + i + ');">' + allTH[i].innerHTML + '</a>';
+			}
+			currentTableSort[i] = 0;
+		}
+	}
+}
+function fnrowsort(a, b) {
+	return (a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : a[2] - b[2]);
+}
+function tableSortClick(idx) {
+	var oldStatus = window.status;
+	window.status = 'Sorting...';
+	currentTableSort[idx] = 1 - currentTableSort[idx];
+	var th = document.getElementsByTagName('th')[idx];
+	var tr;
+	for (tr = th; tr.tagName != 'TR'; tr = tr.parentNode);
+//	var table;
+//	for (table = tr; table.tagName != 'TABLE'; table = table.parentNode);
+	var sn = tr.childNodes;
+	var col = 0;
+	for (var i = 0; i < sn.length; i++) {
+		if (sn[i] == th) col = i;
+	}
+	var container = tr.parentNode;
+	var isNum = 1;
+	for (i = 1; i < container.childNodes.length; i++) {
+		if (container.childNodes[i].tagName == 'TR') {
+			if (isNaN(Number(container.childNodes[i].childNodes[col].innerHTML.replace(/,/, '.')))) {
+				if ((container.childNodes[i].childNodes[col].innerHTML != '-') &&
+				    (container.childNodes[i].childNodes[col].innerHTML != '') &&
+				    (container.childNodes[i].childNodes[col].innerHTML != ' ') &&
+				    (container.childNodes[i].childNodes[col].innerHTML != 'X') &&
+				    (container.childNodes[i].childNodes[col].innerHTML != '/') &&
+				    (container.childNodes[i].childNodes[col].innerHTML != '&nbsp;') &&
+				    (container.childNodes[i].childNodes[col].innerHTML != '?')) {
+				  //alert(container.childNodes[i].childNodes[col].innerHTML);
+					isNum = 0;
+					i = container.childNodes.length;
+				}
+			}
+		}
+	}
+	var sortRows = new Array();
+	for (i = 1; i < container.childNodes.length; i++) {
+		if (container.childNodes[i].tagName == 'TR') {
+			var data = container.childNodes[i].childNodes[col].innerHTML;
+			if (isNum) {
+				data = Number(data.replace(/,/, '.'));
+				if (isNaN(data)) data = 0;
+			}
+			sortRows[sortRows.length] = new Array(data, container.childNodes[i], i);
+		}
+	}
+	sortRows.sort(fnrowsort);
+	if (currentTableSort[idx] != 1) sortRows.reverse();
+	for (i = 1; i < sortRows.length; i++) {
+		container.appendChild(sortRows[i][1]);
+	}
+	window.status = oldStatus;
+}
+window.onload = initTableSort;
+
+
+(RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgBackendResponseTime":208,"wgPageParseReport":{"limitreport":{"cputime":"0.082","walltime":"0.117","ppvisitednodes":{"value":1173,"limit":1000000},"postexpandincludesize":{"value":14362,"limit":2097152},"templateargumentsize":{"value":4990,"limit":2097152},"expansiondepth":{"value":9,"limit":100},"expensivefunctioncount":{"value":0,"limit":100},"unstrip-depth":{"value":1,"limit":20},"unstrip-size":{"value":7409,"limit":5000000},"timingprofile":["100.00%   71.326      1 -total"," 12.20%    8.703      1 Vorlage:Infobox_Spiel","  3.55%    2.530      8 Vorlage:Joy","  1.57%    1.117      1 Vorlage:Port2","  1.46%    1.039      6 Vorlage:Link-Bild","  1.29%    0.919      1 Vorlage:Joystick","  1.18%    0.843      7 Vorlage:Taste","  1.17%    0.836      1 Vorlage:Spieler","  1.14%    0.810      1 Vorlage:WikipediaEN","  1.09%    0.775      1 Vorlage:Disk"]},"cachereport":{"timestamp":"20261128053835","ttl":86400,"transientcontent":false}}});});
+
+

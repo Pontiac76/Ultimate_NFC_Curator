@@ -1,0 +1,28 @@
+
+
+Als Vorposten der Erde liegt auf dem Planet Jupiter die Raumstation Jupiter. Außerirdische Lebewesen aus einem entfernten Sonnensystem wollen nun wieder einmal die Raumstation einnehmen. Als Nachfolger vom Super-Geheimagenten " Jumpman " ist es Ihre Aufgabe als " Jumpman Junior " die Bomben der Aliens in 12 Bereichen ( Levels ) einzusammeln, bevor diese die Raumstation zerstören. Als einzige Waffe gegen die Aliens besitzen Sie Geschwindigkeit, enorme Sprungkraft und Ihren Mut.
+Das Spiel wird fast genauso gespielt wie der Vorgänger Jumpman . Auch hier beinhaltet der Name des Levels, was so passieren wird. Einige Ideen und Gestaltung der Levels sind neu. Die Anzahl der Spieler wird im Titelbildschirm gewählt, sowie die Geschwindigkeit (1 die schnellste bis 8 die langsamste) des Jumpman Juniors, die nicht während des Spiels veränderbar ist! Ebenfalls gibt es nur eine Punkteliste für die Highscore.
+Die Levels sind recht einfach, d. h. einfarbig, aber bunt, gestaltet. Lebewesen, insbesondere der Jumpman, sind animiert. Einfache Soundgeräusche wie das Springen und Laufen des Jumpmans, Bewegung von Lebewesen, die Geschoßkugeln oder Bomben untermalen das Spiel. Bei Lebensverlust, Levelende und bei Spielende ertönt eine kurze Melodie.
+Nach dem Durchspielen der ersten 12 Levels erscheinen weitere Levels als Zufallslevel aus den ersten 12. Nach dem erstmaligem Durchspielen von Level 12 tanzt Jumpman für den erfolgreichen Finisher auf einem "WELL DONE", bevor die Zufallslevel starten.
+Jede eingesammelte Bombe bringt 100 Punkte. Bei Vervollständigung gibt es für die Schnelligkeit einen Zeitbonus und für jedes übrige Leben ebenfalls einen Bonus, der sich mit 25*Levelzahl*Leben berechnet. Also maximal 300 Bonuspunkte für jedes Leben in Level 12, danach bei den Zufallsleveln dann wieder jeweils der vorherige levelspezifische Bonus.
+Man fängt mit 4 Leben an, bei jeweils 7.500 Punkte gibt es einen zusätzliches Leben.
+Im Spiel gibt es 2 Arten von Seilen, an denen der Jumpman Junior automatisch hoch- oder herunterklettert. Von oder auf die Seile kann auch gesprungen werden!
+Achtung: Die Geschwindigkeit des Jumpman Juniors wirkt sich auch auf die Lebewesen aus!
+
+
+Jodigi : "Ebenfalls einer meiner ersten Spiele. Recht schwierig zu spielen, aber wenn man weiß wie es zu spielen ist, hat es seinen Reiz."
+Robotron2084 : "Mindestens so gut wie der Vorgänger Jumpman . Die verbesserte Steuerung erhöht den Spielspaß zusätzlich. 7.5 von 10 Punkten."
+Shakermaker303 : "Update: Gefällige Grafik, hätte man vielleicht noch etwas witziger und schöner machen können - speziell die Farbverwendung. Dafür sind die Levels abwechslungsreich gemacht. Bewegungen und Sound für 1983 auf jeden Fall voll in Ordnung, Spielidee und Spielbarkeit ebenso. 7 von 10 Punkte"
+Rombachs C64-Spieleführer : "Das ist eine kürzere Version von Jumpman , die nur fünf Bilder enthält. Grafik und Sound sind ähnlich wie bei Jumpman (Urteil 2)." [ 1 ]
+Pattensen Power : "Hammerspiel! Was für geniale Ideen in den verschiedenen Levels. Hurricanes, Feuerausbrüche, Zig-Zagger, totale Blackouts. Jedes Level liebevoll umgesetzt, aber auf knallhartem Schwierigkeitsgrad. Ich liebe es. Eine echte Herausforderung, die aber sehr viel Spaß macht. Schade nur, dass die eigentliche Königsdisziplin bereits in Level 5 wartet (Figurits Revenge, eine Anspielung auf das Level Figurits aus dem Vorgängerspiel). Dennoch klar: mindestens 10 Punkte von mir - WELL DONE!"
+Es gibt eine italienische Version "Salta Max", wobei unklar ist, ob dies ein offizieller Release, ein kommerziell vertriebener Bootleg oder lediglich ein Crack mit Übersetzung der Gruppe 2703 Group war.
+
+
+
+
+
+
+Nicht alle Melodien des Spiels lassen sich im üblichen Notenschema erfassen, da insbesondere die Notenlängen teilweise sehr unsystematisch gewählt sind. Die nachfolgende Galerie zeigt alle geeigneten Melodien in der üblichen Notenschreibweise: Links die die Titelmelodie, im mittleren Bild die Begleitmusik bei Spielstart, beim Verlust eines Lebens und bei Spielende und rechts die Sequenzen beim Wechsel des Levels. Für eine kreative Weiterverwendung der Melodien stehen die Noten auch als PDF-Dokument ( Datei:JumpmanJr Theme PDF.pdf ) und in der ABC-Musiknotation ( Datei:JumpmanJr Theme.abc.txt ) zur Verfügung.
+
+
+

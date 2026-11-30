@@ -1,0 +1,39 @@
+Paperboy is an isometric 2.5D scrolling arcade game in which the player assumes the role of a paperboy delivering The Sun newspaper.
+
+The Daily Sun, roughly the Anglo-Saxon version of the Bild newspaper, has a new paperboy. The player takes on the role of this paperboy, riding a BMX bicycle through the daily route and hurling newspapers across the street to the subscribers' doors. The papers are thrown with flair either in front of their yellow-marked houses or artfully directly into the mailbox, if available.
+
+For non-customers, the player attempts to convert them to subscribers by diligently littering their gardens with newspapers or even breaking their windows. Bonus points are awarded for this, added to the score at the end of the level.
+
+If the player throws a paper into a customer's mailbox, the customer will cancel their subscription humorlessly. This also applies if the player rides past a yellow house without delivering the beloved newspaper.
+
+The Paperboy is equipped with two reserve lives and eight newspapers. Newspaper supply boxes are found on the sidewalk.
+
+The job is made more difficult by pedestrians who run in front of the bicycle, varying from construction workers, dogs, rolling tires, remote-controlled toy cars, wild lawnmowers, children in soapbox cars, skateboarders, limousine snobs, Harley-rockers, and even the Grim Reaper. We would rather not talk about curbs, curbstones, and manhole covers, which are not the friend of a bicycle rider—treacherously, they are often located near supply boxes.
+
+From the perspective of our BMX protagonist, it is practical that at the end of the route to the boss, an obstacle course bonus level must be overcome. If the player crashes on the BMX track or fails to meet the countdown time, the bonus is lost, but a life is not lost in a crash. However, if the player stays on the saddle, they can even score points by throwing newspapers at gravestones and other objects.
+
+Newspapers are refilled to eight when driving over the arrow-marked ramps.
+
+Speaking of gravestones: they are also plentiful in the gardens of neighborhood residents. The developers apparently had a rather morbid sense of humor.
+
+At the end of the level, scoring is calculated. First, the time bonus of the BMX track is converted to score, if the player made it within the time and without crashing. Next, the bonus for broken window panes and other strange hits is added. Then, which customers were delivered to is shown. Customers who did not receive a newspaper cancel their subscription. If no customer was delivered to at all, the player is fired. If all customers were delivered to, a "Re-Subscriber" bonus is awarded—a new subscriber who wants to be delivered to the next day.
+
+For each of the seven days of the week, there is one level. The levels are color-distinguished.
+
+Controls: During the tour, no panic—pushing the joystick down slows the speed to a crawl, allowing time to observe the surroundings and the movement patterns of the enemy sprites.
+
+Not all newspapers should be thrown just to increase the bonus. This can backfire if a supply package is missed and customers cannot be delivered to. Having two newspapers in reserve is good practice.
+
+A customer already delivered to at the house entrance brings additional points if the mailbox is also hit afterward, if one exists.
+
+Highscore hunters take note: even if the Paperboy has enough newspapers, the supply packages should not be ignored. Collecting them not only fills the newspaper bag but also earns score.
+
+In addition to windows, lamps can also be broken. Besides throwing gravestones, mushrooms and trash cans can also be targeted.
+
+The obstacle course: Watch the time and do not forget to throw newspapers. Supply is obtained by driving over ramps marked with arrows. The easiest route is the left path. The right side has more dangers, e.g., in the form of dead ends, but also more points in the form of circles/targets that can be shot.
+
+A small cheat: if the paperboy has thrown too early while crawling, the newspaper would normally miss the target. Simply pull the joystick forward, and the flying newspaper also gets a little momentum and lands where it should.
+
+Another trick/bug: 99 bonus points from a single throw? This works with a low bonus display by throwing a paper at a customer after delivering to them. Instead of a deduction, you suddenly have 99 bonus on your account. Of course, no more bonus points should be collected now to avoid going back to 0, since the bug also works in the other direction. The 99 will be deducted at the end of the level, and a perfect delivery is not jeopardized if the order of operations is observed, since the customer with the broken window was already delivered to.
+
+Various crack versions on the relevant sites contain trainers.

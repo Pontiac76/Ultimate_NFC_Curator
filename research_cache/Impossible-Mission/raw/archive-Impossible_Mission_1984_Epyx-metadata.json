@@ -1,0 +1,1009 @@
+{
+  "alternate_locations": {
+    "servers": [
+      {
+        "server": "dn760100.eu.archive.org",
+        "dir": "/0/items/Impossible_Mission_1984_Epyx"
+      }
+    ],
+    "workable": [
+      {
+        "server": "dn760100.eu.archive.org",
+        "dir": "/0/items/Impossible_Mission_1984_Epyx"
+      }
+    ]
+  },
+  "created": 1795826413,
+  "d1": "ia903200.us.archive.org",
+  "d2": "ia803200.us.archive.org",
+  "dir": "/30/items/Impossible_Mission_1984_Epyx",
+  "files": [
+    {
+      "name": "Impossible_Mission_1984_Epyx.d64",
+      "source": "original",
+      "mtime": "1536069137",
+      "size": "174848",
+      "md5": "92ff2d6cee234a16765e8430b98d8dfa",
+      "crc32": "3cf20fe8",
+      "sha1": "8098d80a2aa2619a560d08a231f63a34a49e89fd",
+      "format": "Unknown"
+    },
+    {
+      "name": "Impossible_Mission_1984_Epyx.epub",
+      "source": "derivative",
+      "hocr_epub_module_version": "0.0.1",
+      "hocr_epub_hocr_version": "1.1.66",
+      "format": "EPUB",
+      "original": "Impossible_Mission_1984_Epyx_hocr.html",
+      "mtime": "1761168345",
+      "size": "601799",
+      "md5": "06e500ab2cf6be44c5f9e127bd233dd4",
+      "crc32": "c297d3fd",
+      "sha1": "79844a89ff7033587e366a34b005a6f8742eb567"
+    },
+    {
+      "name": "Impossible_Mission_1984_Epyx.pdf",
+      "source": "original",
+      "format": "Image Container PDF",
+      "mtime": "1369281206",
+      "size": "2377373",
+      "md5": "8ebcb83681bddd5cfd1928da3c220b09",
+      "crc32": "6087e9fd",
+      "sha1": "9173cc71ce917adb5b814b8baab0ea9940fd2d03"
+    },
+    {
+      "name": "Impossible_Mission_1984_Epyx.pdf_meta.txt",
+      "source": "original",
+      "format": "Metadata",
+      "mtime": "1369281206",
+      "size": "694",
+      "md5": "720d97dcdc2351916a3de0e115ad0bb8",
+      "crc32": "4edfe490",
+      "sha1": "c9e547319bbc0198025c6e213de345216386357f"
+    },
+    {
+      "name": "Impossible_Mission_1984_Epyx_archive.torrent",
+      "source": "metadata",
+      "btih": "8577219730c79cf58e9c961eee8f6d7156d16b44",
+      "mtime": "1767520394",
+      "size": "5056",
+      "md5": "58bff720ad1e057764aae54b876a3544",
+      "crc32": "4f6f5eb0",
+      "sha1": "f3b30722fa1953475298b5211a3cf4ff7376e832",
+      "format": "Archive BitTorrent"
+    },
+    {
+      "name": "Impossible_Mission_1984_Epyx_chocr.html.gz",
+      "source": "derivative",
+      "ocr": "tesseract 5.3.0-6-g76ae",
+      "ocr_parameters": "lang-eng;two-pass-disabled;pass-dpi-disabled;autonomous-mode-disabled;binarisation-method-otsu",
+      "ocr_module_version": "0.0.21",
+      "ocr_detected_script": "Latin",
+      "ocr_detected_script_conf": "1.0000",
+      "ocr_detected_lang": "en",
+      "ocr_detected_lang_conf": "1.0000",
+      "format": "chOCR",
+      "original": "Impossible_Mission_1984_Epyx_jp2.zip",
+      "mtime": "1761168287",
+      "size": "275769",
+      "md5": "00acf17f3f19b0469d711ee16fbf07c8",
+      "crc32": "0e91bdd3",
+      "sha1": "72f2251e7285b86caf75087b6493c1b8e599c9f4"
+    },
+    {
+      "name": "Impossible_Mission_1984_Epyx_cloth_detection.log",
+      "source": "derivative",
+      "format": "Cloth Cover Detection Log",
+      "original": "Impossible_Mission_1984_Epyx_scandata.xml",
+      "mtime": "1761168396",
+      "size": "577",
+      "md5": "1cf342adfb188b52aefb3e8a5f1dcdf0",
+      "crc32": "d74b72d8",
+      "sha1": "39a46c4a0889746c43b123891ac1e5fbc060f443"
+    },
+    {
+      "name": "Impossible_Mission_1984_Epyx_djvu.txt",
+      "source": "derivative",
+      "format": "DjVuTXT",
+      "original": "Impossible_Mission_1984_Epyx_djvu.xml",
+      "mtime": "1761168355",
+      "size": "20777",
+      "md5": "d968827f60e3bf5ab236eec40184afe8",
+      "crc32": "8be1713b",
+      "sha1": "77d2dbb73c3bb1521f81c0659e9abff29179b847"
+    },
+    {
+      "name": "Impossible_Mission_1984_Epyx_djvu.xml",
+      "source": "derivative",
+      "format": "Djvu XML",
+      "original": "Impossible_Mission_1984_Epyx_hocr.html",
+      "mtime": "1761168311",
+      "size": "277569",
+      "md5": "6440c90209b8ee5255a4bf0ac8e3fb6c",
+      "crc32": "8631582a",
+      "sha1": "9a80e2be6b7eb0b37ce8aac9925ed91a511350e5"
+    },
+    {
+      "name": "Impossible_Mission_1984_Epyx_files.xml",
+      "source": "original",
+      "format": "Metadata",
+      "md5": "1f9e3295babb3462e9f30ba65ecb17fc",
+      "summation": "md5"
+    },
+    {
+      "name": "Impossible_Mission_1984_Epyx_hocr.html",
+      "source": "derivative",
+      "hocr_char_to_word_module_version": "1.3.0",
+      "hocr_char_to_word_hocr_version": "1.1.56",
+      "ocr_parameters": "lang-eng;two-pass-disabled;pass-dpi-disabled;autonomous-mode-disabled;binarisation-method-otsu",
+      "ocr_module_version": "0.0.21",
+      "ocr_detected_script": "Latin",
+      "ocr_detected_script_conf": "1.0000",
+      "ocr_detected_lang": "en",
+      "ocr_detected_lang_conf": "1.0000",
+      "format": "hOCR",
+      "original": "Impossible_Mission_1984_Epyx_chocr.html.gz",
+      "mtime": "1761168302",
+      "size": "515572",
+      "md5": "c054ec8d53bdabecc28dc40865147e3b",
+      "crc32": "5a002edd",
+      "sha1": "96f820408258b4fd584e2eae0de360c80eaf727a"
+    },
+    {
+      "name": "Impossible_Mission_1984_Epyx_hocr_pageindex.json.gz",
+      "source": "derivative",
+      "hocr_pageindex_module_version": "1.1.0",
+      "hocr_pageindex_hocr_version": "1.1.56",
+      "format": "OCR Page Index",
+      "original": "Impossible_Mission_1984_Epyx_hocr.html",
+      "mtime": "1761168317",
+      "size": "164",
+      "md5": "3f1d7ef294121adad041d3a871be064e",
+      "crc32": "fa68335c",
+      "sha1": "b696da8a4331fc28e8bf935d9f1e8fe4e41bcfb3"
+    },
+    {
+      "name": "Impossible_Mission_1984_Epyx_hocr_searchtext.txt.gz",
+      "source": "derivative",
+      "hocr_fts_text_module_version": "1.2.0",
+      "hocr_fts_text_hocr_version": "1.1.56",
+      "word_conf_0_10": "18",
+      "word_conf_11_20": "14",
+      "word_conf_21_30": "9",
+      "word_conf_31_40": "18",
+      "word_conf_41_50": "19",
+      "word_conf_51_60": "12",
+      "word_conf_61_70": "15",
+      "word_conf_71_80": "40",
+      "word_conf_81_90": "70",
+      "word_conf_91_100": "3239",
+      "format": "OCR Search Text",
+      "original": "Impossible_Mission_1984_Epyx_hocr.html",
+      "mtime": "1761168331",
+      "size": "8256",
+      "md5": "c52209fed0511742c30241bb610cef48",
+      "crc32": "539f6583",
+      "sha1": "5c026ad25c2ba1d0be804cdac99b8deeb920bdd5"
+    },
+    {
+      "name": "Impossible_Mission_1984_Epyx_imgonly_pdfmeta.json",
+      "source": "derivative",
+      "pdf_metadata_json_module_version": "1.0.1",
+      "format": "Image-Only PDF Metadata JSON",
+      "original": "Impossible_Mission_1984_Epyx.pdf",
+      "mtime": "1761168192",
+      "size": "15977",
+      "md5": "3e7b79a4c86d895a7e4c4327e6f3afc4",
+      "crc32": "ba1f65ac",
+      "sha1": "d0f9c6b96c5bd50479aff919ce4cab9efbdfbd59"
+    },
+    {
+      "name": "Impossible_Mission_1984_Epyx_jp2.zip",
+      "source": "derivative",
+      "format": "Single Page Processed JP2 ZIP",
+      "original": "Impossible_Mission_1984_Epyx_imgonly_pdfmeta.json",
+      "mtime": "1761168235",
+      "size": "3380832",
+      "md5": "d8f512c2094e0880ffebb5968a835c3f",
+      "crc32": "e0ec41ce",
+      "sha1": "1d0f1f5119d7e222ef71633b688cb4d3fd599dbc",
+      "filecount": "12"
+    },
+    {
+      "name": "Impossible_Mission_1984_Epyx_meta.sqlite",
+      "source": "original",
+      "mtime": "1536069148",
+      "size": "9216",
+      "format": "Metadata",
+      "md5": "f35775fa5336f7b1bdf4e097680dde51",
+      "crc32": "9cd6153e",
+      "sha1": "6b04a7f7db16bc56c67c34e3a6e4c3188ce8c0d5"
+    },
+    {
+      "name": "Impossible_Mission_1984_Epyx_meta.xml",
+      "source": "original",
+      "format": "Metadata",
+      "mtime": "1767520392",
+      "size": "2310",
+      "md5": "8a68d27c75abd19fa95834903f39c013",
+      "crc32": "b93c2870",
+      "sha1": "72061b0e291042a65e1d701e11a9e4f631c811b3"
+    },
+    {
+      "name": "Impossible_Mission_1984_Epyx_page_numbers.json",
+      "source": "derivative",
+      "hocr_pagenumber_module_version": "1.0.5",
+      "hocr_pagenumber_hocr_version": "1.1.54",
+      "hocr_pagenumber_confidence": "0",
+      "format": "Page Numbers JSON",
+      "original": "Impossible_Mission_1984_Epyx_hocr.html",
+      "mtime": "1761168373",
+      "size": "2183",
+      "md5": "9d3bbb8bb8b316cd43f6bb8a9ae5b1b7",
+      "crc32": "70418ded",
+      "sha1": "4c58f890f9b1301855cfee437059c5206a529d0d"
+    },
+    {
+      "name": "Impossible_Mission_1984_Epyx_scandata.xml",
+      "source": "derivative",
+      "format": "Scandata",
+      "original": "Impossible_Mission_1984_Epyx_djvu.xml",
+      "mtime": "1761168373",
+      "size": "4110",
+      "md5": "93df28184fefe1a191c8cf4e714169e0",
+      "crc32": "9d4d8e40",
+      "sha1": "04ed3bcdc3c5d92dfad016d23634394a794fec22"
+    },
+    {
+      "name": "Impossible_Mission_1984_Epyx_text.pdf",
+      "source": "derivative",
+      "pdf_module_version": "0.0.25",
+      "pdf_degraded": "invalid-jp2-headers",
+      "format": "Additional Text PDF",
+      "original": "Impossible_Mission_1984_Epyx_page_numbers.json",
+      "mtime": "1761168453",
+      "size": "1477550",
+      "md5": "a836ff9a282a679c2145d5e73ecd0ea9",
+      "crc32": "c719f7c3",
+      "sha1": "a80dd02fc4b114522bee14a86727e8049df0883c"
+    },
+    {
+      "name": "__ia_thumb.jpg",
+      "source": "original",
+      "mtime": "1761168485",
+      "size": "12959",
+      "md5": "065bdbc0a7dd51af9e039cab71bc263f",
+      "crc32": "97e97385",
+      "sha1": "54b3445b6061b0dfe4cab9f10aa81e354207a78f",
+      "format": "Item Tile",
+      "rotation": "0"
+    }
+  ],
+  "files_count": 21,
+  "imgonly_pdfmeta": {
+    "version": {
+      "analysis": "0.0.1",
+      "spec": "0.0.1",
+      "pymupdf": "1.21.0",
+      "mupdf": "1.21.0"
+    },
+    "page_count": 12,
+    "page_data": [
+      {
+        "page_number": 0,
+        "page_rotation": 0,
+        "page_language": null,
+        "page_rect": [
+          0.0,
+          0.0,
+          396.3599853515625,
+          603.719970703125
+        ],
+        "estimated_scale": 4.17,
+        "estimated_ppi": 300,
+        "estimated_default_render_res": [
+          0.0,
+          0.0,
+          1651.5,
+          2515.5
+        ],
+        "has_text_layer": true,
+        "image_data": [
+          {
+            "xref": 67,
+            "width": 1101,
+            "height": 1677,
+            "depth": 8,
+            "label": "Im1",
+            "bbox": [
+              0.0,
+              0.0,
+              396.36,
+              603.72
+            ],
+            "transform": [
+              396.36,
+              0.0,
+              -0.0,
+              603.72,
+              0.0,
+              0.0
+            ],
+            "mode": "RGB",
+            "mask": null
+          }
+        ],
+        "page_without_images_color_mode": "Bitonal"
+      },
+      {
+        "page_number": 1,
+        "page_rotation": 0,
+        "page_language": null,
+        "page_rect": [
+          0.0,
+          0.0,
+          396.3599853515625,
+          603.719970703125
+        ],
+        "estimated_scale": 4.17,
+        "estimated_ppi": 300,
+        "estimated_default_render_res": [
+          0.0,
+          0.0,
+          1651.5,
+          2515.5
+        ],
+        "has_text_layer": true,
+        "image_data": [
+          {
+            "xref": 5,
+            "width": 1101,
+            "height": 1677,
+            "depth": 8,
+            "label": "Im1",
+            "bbox": [
+              0.0,
+              0.0,
+              396.36,
+              603.72
+            ],
+            "transform": [
+              396.36,
+              0.0,
+              -0.0,
+              603.72,
+              0.0,
+              0.0
+            ],
+            "mode": "RGB",
+            "mask": null
+          }
+        ],
+        "page_without_images_color_mode": "Bitonal"
+      },
+      {
+        "page_number": 2,
+        "page_rotation": 0,
+        "page_language": null,
+        "page_rect": [
+          0.0,
+          0.0,
+          396.3599853515625,
+          603.719970703125
+        ],
+        "estimated_scale": 4.17,
+        "estimated_ppi": 300,
+        "estimated_default_render_res": [
+          0.0,
+          0.0,
+          1651.5,
+          2515.5
+        ],
+        "has_text_layer": true,
+        "image_data": [
+          {
+            "xref": 10,
+            "width": 1101,
+            "height": 1677,
+            "depth": 8,
+            "label": "Im1",
+            "bbox": [
+              0.0,
+              0.0,
+              396.36,
+              603.72
+            ],
+            "transform": [
+              396.36,
+              0.0,
+              -0.0,
+              603.72,
+              0.0,
+              0.0
+            ],
+            "mode": "RGB",
+            "mask": null
+          }
+        ],
+        "page_without_images_color_mode": "Bitonal"
+      },
+      {
+        "page_number": 3,
+        "page_rotation": 0,
+        "page_language": null,
+        "page_rect": [
+          0.0,
+          0.0,
+          396.3599853515625,
+          603.719970703125
+        ],
+        "estimated_scale": 4.17,
+        "estimated_ppi": 300,
+        "estimated_default_render_res": [
+          0.0,
+          0.0,
+          1651.5,
+          2515.5
+        ],
+        "has_text_layer": true,
+        "image_data": [
+          {
+            "xref": 15,
+            "width": 1101,
+            "height": 1677,
+            "depth": 8,
+            "label": "Im1",
+            "bbox": [
+              0.0,
+              0.0,
+              396.36,
+              603.72
+            ],
+            "transform": [
+              396.36,
+              0.0,
+              -0.0,
+              603.72,
+              0.0,
+              0.0
+            ],
+            "mode": "RGB",
+            "mask": null
+          }
+        ],
+        "page_without_images_color_mode": "Bitonal"
+      },
+      {
+        "page_number": 4,
+        "page_rotation": 0,
+        "page_language": null,
+        "page_rect": [
+          0.0,
+          0.0,
+          396.3599853515625,
+          603.719970703125
+        ],
+        "estimated_scale": 4.17,
+        "estimated_ppi": 300,
+        "estimated_default_render_res": [
+          0.0,
+          0.0,
+          1651.5,
+          2515.5
+        ],
+        "has_text_layer": true,
+        "image_data": [
+          {
+            "xref": 20,
+            "width": 1101,
+            "height": 1677,
+            "depth": 8,
+            "label": "Im1",
+            "bbox": [
+              0.0,
+              0.0,
+              396.36,
+              603.72
+            ],
+            "transform": [
+              396.36,
+              0.0,
+              -0.0,
+              603.72,
+              0.0,
+              0.0
+            ],
+            "mode": "RGB",
+            "mask": null
+          }
+        ],
+        "page_without_images_color_mode": "Bitonal"
+      },
+      {
+        "page_number": 5,
+        "page_rotation": 0,
+        "page_language": null,
+        "page_rect": [
+          0.0,
+          0.0,
+          396.3599853515625,
+          603.719970703125
+        ],
+        "estimated_scale": 4.17,
+        "estimated_ppi": 300,
+        "estimated_default_render_res": [
+          0.0,
+          0.0,
+          1651.5,
+          2515.5
+        ],
+        "has_text_layer": true,
+        "image_data": [
+          {
+            "xref": 25,
+            "width": 1101,
+            "height": 1677,
+            "depth": 8,
+            "label": "Im1",
+            "bbox": [
+              0.0,
+              0.0,
+              396.36,
+              603.72
+            ],
+            "transform": [
+              396.36,
+              0.0,
+              -0.0,
+              603.72,
+              0.0,
+              0.0
+            ],
+            "mode": "RGB",
+            "mask": null
+          }
+        ],
+        "page_without_images_color_mode": "Bitonal"
+      },
+      {
+        "page_number": 6,
+        "page_rotation": 0,
+        "page_language": null,
+        "page_rect": [
+          0.0,
+          0.0,
+          396.3599853515625,
+          603.719970703125
+        ],
+        "estimated_scale": 4.17,
+        "estimated_ppi": 300,
+        "estimated_default_render_res": [
+          0.0,
+          0.0,
+          1651.5,
+          2515.5
+        ],
+        "has_text_layer": true,
+        "image_data": [
+          {
+            "xref": 30,
+            "width": 1101,
+            "height": 1677,
+            "depth": 8,
+            "label": "Im1",
+            "bbox": [
+              0.0,
+              0.0,
+              396.36,
+              603.72
+            ],
+            "transform": [
+              396.36,
+              0.0,
+              -0.0,
+              603.72,
+              0.0,
+              0.0
+            ],
+            "mode": "RGB",
+            "mask": null
+          }
+        ],
+        "page_without_images_color_mode": "Bitonal"
+      },
+      {
+        "page_number": 7,
+        "page_rotation": 0,
+        "page_language": null,
+        "page_rect": [
+          0.0,
+          0.0,
+          396.3599853515625,
+          603.719970703125
+        ],
+        "estimated_scale": 4.17,
+        "estimated_ppi": 300,
+        "estimated_default_render_res": [
+          0.0,
+          0.0,
+          1651.5,
+          2515.5
+        ],
+        "has_text_layer": true,
+        "image_data": [
+          {
+            "xref": 35,
+            "width": 1101,
+            "height": 1677,
+            "depth": 8,
+            "label": "Im1",
+            "bbox": [
+              0.0,
+              0.0,
+              396.36,
+              603.72
+            ],
+            "transform": [
+              396.36,
+              0.0,
+              -0.0,
+              603.72,
+              0.0,
+              0.0
+            ],
+            "mode": "RGB",
+            "mask": null
+          }
+        ],
+        "page_without_images_color_mode": "Bitonal"
+      },
+      {
+        "page_number": 8,
+        "page_rotation": 0,
+        "page_language": null,
+        "page_rect": [
+          0.0,
+          0.0,
+          396.3599853515625,
+          603.719970703125
+        ],
+        "estimated_scale": 4.17,
+        "estimated_ppi": 300,
+        "estimated_default_render_res": [
+          0.0,
+          0.0,
+          1651.5,
+          2515.5
+        ],
+        "has_text_layer": true,
+        "image_data": [
+          {
+            "xref": 40,
+            "width": 1101,
+            "height": 1677,
+            "depth": 8,
+            "label": "Im1",
+            "bbox": [
+              0.0,
+              0.0,
+              396.36,
+              603.72
+            ],
+            "transform": [
+              396.36,
+              0.0,
+              -0.0,
+              603.72,
+              0.0,
+              0.0
+            ],
+            "mode": "RGB",
+            "mask": null
+          }
+        ],
+        "page_without_images_color_mode": "Bitonal"
+      },
+      {
+        "page_number": 9,
+        "page_rotation": 0,
+        "page_language": null,
+        "page_rect": [
+          0.0,
+          0.0,
+          396.3599853515625,
+          603.719970703125
+        ],
+        "estimated_scale": 4.17,
+        "estimated_ppi": 300,
+        "estimated_default_render_res": [
+          0.0,
+          0.0,
+          1651.5,
+          2515.5
+        ],
+        "has_text_layer": true,
+        "image_data": [
+          {
+            "xref": 45,
+            "width": 1101,
+            "height": 1677,
+            "depth": 8,
+            "label": "Im1",
+            "bbox": [
+              0.0,
+              0.0,
+              396.36,
+              603.72
+            ],
+            "transform": [
+              396.36,
+              0.0,
+              -0.0,
+              603.72,
+              0.0,
+              0.0
+            ],
+            "mode": "RGB",
+            "mask": null
+          }
+        ],
+        "page_without_images_color_mode": "Bitonal"
+      },
+      {
+        "page_number": 10,
+        "page_rotation": 0,
+        "page_language": null,
+        "page_rect": [
+          0.0,
+          0.0,
+          396.3599853515625,
+          603.719970703125
+        ],
+        "estimated_scale": 4.17,
+        "estimated_ppi": 300,
+        "estimated_default_render_res": [
+          0.0,
+          0.0,
+          1651.5,
+          2515.5
+        ],
+        "has_text_layer": true,
+        "image_data": [
+          {
+            "xref": 50,
+            "width": 1101,
+            "height": 1677,
+            "depth": 8,
+            "label": "Im1",
+            "bbox": [
+              0.0,
+              0.0,
+              396.36,
+              603.72
+            ],
+            "transform": [
+              396.36,
+              0.0,
+              -0.0,
+              603.72,
+              0.0,
+              0.0
+            ],
+            "mode": "RGB",
+            "mask": null
+          }
+        ],
+        "page_without_images_color_mode": "Bitonal"
+      },
+      {
+        "page_number": 11,
+        "page_rotation": 0,
+        "page_language": null,
+        "page_rect": [
+          0.0,
+          0.0,
+          396.3599853515625,
+          603.719970703125
+        ],
+        "estimated_scale": 4.17,
+        "estimated_ppi": 300,
+        "estimated_default_render_res": [
+          0.0,
+          0.0,
+          1651.5,
+          2515.5
+        ],
+        "has_text_layer": true,
+        "image_data": [
+          {
+            "xref": 55,
+            "width": 1101,
+            "height": 1677,
+            "depth": 8,
+            "label": "Im1",
+            "bbox": [
+              0.0,
+              0.0,
+              396.36,
+              603.72
+            ],
+            "transform": [
+              396.36,
+              0.0,
+              -0.0,
+              603.72,
+              0.0,
+              0.0
+            ],
+            "mode": "RGB",
+            "mask": null
+          }
+        ],
+        "page_without_images_color_mode": "Bitonal"
+      }
+    ],
+    "imagestack_image_format": "RGB"
+  },
+  "item_last_updated": 1767520394,
+  "item_size": 9163591,
+  "metadata": {
+    "identifier": "Impossible_Mission_1984_Epyx",
+    "date": "1984",
+    "description": "Commodore C64 Manual: Impossible Mission (1984)(Epyx)",
+    "language": "eng",
+    "mediatype": "texts",
+    "title": "Commodore C64 Manual: Impossible Mission (1984)(Epyx)",
+    "year": "1984",
+    "collection": [
+      "commodore_c64_manuals",
+      "folkscanomy_computer",
+      "folkscanomy",
+      "manuals_commodore",
+      "manuals"
+    ],
+    "publicdate": "2013-05-23 03:53:26",
+    "uploader": "computerbooks@textfiles.com",
+    "addeddate": "2013-05-23 03:53:26",
+    "identifier-access": "http://archive.org/details/Impossible_Mission_1984_Epyx",
+    "identifier-ark": "ark:/13960/t7dr4fp6s",
+    "ppi": "200",
+    "repub_state": "4",
+    "subject": [
+      "joystick",
+      "elvin",
+      "puzzle",
+      "password",
+      "pocket",
+      "stronghold",
+      "pieces",
+      "computer",
+      "press",
+      "glove",
+      "fire button",
+      "missile attack",
+      "pocket computer",
+      "selected puzzle",
+      "puzzle piece",
+      "joystick forward",
+      "control room",
+      "puzzle pieces",
+      "lift init"
+    ],
+    "backup_location": "ia905701_5",
+    "imagecount": "12",
+    "foldoutcount": "0",
+    "collection_added": [
+      "manuals_commodore",
+      "manuals"
+    ],
+    "ocr": "tesseract 5.3.0-6-g76ae",
+    "ocr_parameters": "-l eng",
+    "ocr_module_version": "0.0.21",
+    "ocr_detected_script": "Latin",
+    "ocr_detected_script_conf": "1.0000",
+    "ocr_detected_lang": "en",
+    "ocr_detected_lang_conf": "1.0000",
+    "page_number_confidence": "0",
+    "page_number_module_version": "1.0.5",
+    "pdf_degraded": "invalid-jp2-headers",
+    "pdf_module_version": "0.0.25"
+  },
+  "page_numbers": {
+    "identifier": "Impossible_Mission_1984_Epyx",
+    "format-version": "2",
+    "archive-hocr-tools-version": "1.1.54",
+    "confidence": 0,
+    "pages": [
+      {
+        "leafNum": 0,
+        "confidence": null,
+        "pageNumber": "",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 1,
+        "confidence": null,
+        "pageNumber": "",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 2,
+        "confidence": null,
+        "pageNumber": "",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 3,
+        "confidence": null,
+        "pageNumber": "",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 4,
+        "confidence": null,
+        "pageNumber": "",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 5,
+        "confidence": null,
+        "pageNumber": "",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 6,
+        "confidence": null,
+        "pageNumber": "",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 7,
+        "confidence": null,
+        "pageNumber": "",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 8,
+        "confidence": null,
+        "pageNumber": "",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 9,
+        "confidence": null,
+        "pageNumber": "",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 10,
+        "confidence": null,
+        "pageNumber": "",
+        "pageProb": null,
+        "wordConf": null
+      },
+      {
+        "leafNum": 11,
+        "confidence": null,
+        "pageNumber": "",
+        "pageProb": null,
+        "wordConf": null
+      }
+    ]
+  },
+  "server": "ia903200.us.archive.org",
+  "uniq": 1961682025,
+  "workable_servers": [
+    "ia903200.us.archive.org",
+    "ia803200.us.archive.org"
+  ]
+}

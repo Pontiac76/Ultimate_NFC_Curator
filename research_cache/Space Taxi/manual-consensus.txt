@@ -1,0 +1,21 @@
+SPACE TAXI — manual OCR consensus (Internet Archive OCR text)
+Item: https://archive.org/details/0001Converted
+OCR source: raw/manual/0001-converted_djvu.txt (3-sheet manual, 1984)
+
+## Objective and play
+Complete a shift with a fleet of six taxis and earn as much as possible from fares and tips. Up to four players can take turns using one joystick. Select the shift using joystick up/down and fire. The manual describes five shift choices: the morning, day, and night shifts (eight screens apiece), a standard 24-hour shift, and a random 24-hour shift. Completing either 24-screen shift successfully leads to the Mystery Screen.
+
+A passenger appears on a numbered landing pad and calls for a taxi. Land on that pad; landing on the passenger costs $10. The passenger boards and requests a numbered destination pad. Avoid hazards and deliver them safely. Stay on the pad while the passenger exits. A same-screen delivery pays $5 plus any tip; a between-screen delivery pays $10 plus tip. The tip meter starts at $11–$19 and counts down; the remaining amount is added if the passenger approves of the ride. After serving each pad in a scene, the last passenger says “Up, Please!”; go through the opening at the top to proceed. Hitting a passenger who appears where the cab is parked costs $10 each time they call until the cab moves.
+
+Earn $300 to receive an extra taxi. Each cab starts with a full tank. Fuel is used while moving, not while parked on a landing pad. Fuel can be purchased at a fueling pad and its cost is deducted from earnings. A warning tone sounds when fuel is low; running out before refueling crashes the taxi.
+
+## Controls and indicators
+Use joystick directions to thrust in any direction. In most screens the taxi sinks, so thrust upward to stay aloft. Fire extends the landing gear; the legs must be extended to land safely. Thrust upward to take off; the gear retracts automatically. The joystick is connected to Port 2. On the title screen: joystick up shows high scores, down opens instructions, fire starts.
+
+The bottom control panel includes remaining taxis, a speed/landing indicator (blue permits landing, yellow warns, red means a landing attempt will crash), fuel (E to F), takeoff indicator (yellow permits takeoff; red does not), screen/hour, total earnings, passenger messages, and tip meter.
+
+## Pause / end
+OCR transcription identifies RUN/STOP as ending play and Shift Lock as freezing/pausing the action (the last section is beyond the extracted range here; verify against full scan before using any more detailed wording).
+
+## OCR caveats
+The available derivative is OCR rather than a verified manual text layer. Table of contents and some section labels are badly garbled. The facts above come from readable body passages; exact wording is lightly normalized. Verify against scanned pages if precise phrasing matters.

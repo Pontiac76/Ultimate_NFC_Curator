@@ -1,0 +1,33 @@
+Montezuma's Revenge follows Panama Joe, a fearless devil's son known for his cunning, wisdom, and stealth.
+
+His mission is to navigate a treacherous maze inside a fortress to find Montezuma's legendary treasure. Along the way, he must avoid deadly creatures and collect treasures and other items he will need later.
+
+The game starts with the first 3 screens introducing the story.
+
+Player starts with 6 lives (6 Panama Joes). An extra life is awarded every 10,000 points in levels 1-3, and every 20,000 points from level 4 onward.
+
+Scoring system:
+
+- 50 points: key or sword
+- 100 points: amulet
+- 300 points: opening a door
+- 1000 points: jewel
+- 2000 points: eliminating a skull
+- 3000 points: eliminating a scorpion
+- 3000 points: eliminating a torch
+
+Key gameplay elements:
+
+- Avoid falls (death by falling)
+- Joe cannot touch fire (death by fire)
+- Navigate through mazes and traps
+- Collect keys, swords, amulets, and jewels
+- Open doors to progress
+- Eliminate enemies including skulls, scorpions, and torches
+
+The article also records cheats for the original program:
+
+- Continue after Game Over: If you have not yet completed a level as single player, rapidly press the fire button on the Game Over screen to refill all lives. You lose your current high score but keep all collected items. This trick only works until a level is first completed.
+- Unlimited Lives: POKE 36190,230. Enter after loading or resetting the game to get new lives after each death.
+
+These cheats are not intended for visitor help content.

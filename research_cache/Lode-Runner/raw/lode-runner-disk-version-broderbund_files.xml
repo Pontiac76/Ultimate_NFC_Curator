@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<files>
+  <file name="Lode_Runner_disk_version_Broderbund.pdf" source="original">
+    <mtime>1587941517</mtime>
+    <size>4450357</size>
+    <md5>72e8627642f9ef54c8c1e9cd2b6ea7be</md5>
+    <crc32>6a5347cc</crc32>
+    <sha1>fdc247c6abdff41e101caea53fc9bfd797b6f1e4</sha1>
+    <format>Image Container PDF</format>
+  </file>
+  <file name="Lode_Runner_disk_version_Broderbund_abbyy.gz" source="derivative">
+    <format>Abbyy GZ</format>
+    <original>Lode_Runner_disk_version_Broderbund_jp2.zip</original>
+    <mtime>1587942230</mtime>
+    <size>252396</size>
+    <md5>a33fe059b0556791846d3fc642d083ed</md5>
+    <crc32>277bebee</crc32>
+    <sha1>986e8d3a3272bd29438845074aaf0a1921d4f317</sha1>
+  </file>
+  <file name="Lode_Runner_disk_version_Broderbund_djvu.txt" source="derivative">
+    <format>DjVuTXT</format>
+    <original>Lode_Runner_disk_version_Broderbund_djvu.xml</original>
+    <mtime>1587942246</mtime>
+    <size>17542</size>
+    <md5>d9c62d174485736ef4f8aad253b8adfd</md5>
+    <crc32>e97e862a</crc32>
+    <sha1>3e7a6941457ecb8e91f719ca2da6fd921da67c3e</sha1>
+  </file>
+  <file name="Lode_Runner_disk_version_Broderbund_djvu.xml" source="derivative">
+    <format>Djvu XML</format>
+    <original>Lode_Runner_disk_version_Broderbund_abbyy.gz</original>
+    <mtime>1587942239</mtime>
+    <size>194285</size>
+    <md5>9204a5fc31fae8a601b3b0387edc5bcc</md5>
+    <crc32>74ddc00b</crc32>
+    <sha1>f042ceb4fbc74f1a43a01d28146e6791b78d005b</sha1>
+  </file>
+  <file name="Lode_Runner_disk_version_Broderbund_jp2.zip" source="derivative">
+    <format>Single Page Processed JP2 ZIP</format>
+    <original>Lode_Runner_disk_version_Broderbund.pdf</original>
+    <mtime>1587942200</mtime>
+    <size>4883602</size>
+    <md5>5dcae26d149839156b5bfc495f9c6169</md5>
+    <crc32>2ce0bd56</crc32>
+    <sha1>97e8574d68ec76b7b3e326ba1dc327af6b6c9867</sha1>
+    <filecount>16</filecount>
+  </file>
+  <file name="Lode_Runner_disk_version_Broderbund_page_numbers.json" source="derivative">
+    <format>Page Numbers JSON</format>
+    <original>Lode_Runner_disk_version_Broderbund_djvu.xml</original>
+    <mtime>1587942317</mtime>
+    <size>2928</size>
+    <md5>4501bdca6071409c9d1f16c97c3d2bb8</md5>
+    <crc32>5360b703</crc32>
+    <sha1>24b8467cbf172b41862b5e2ae4391f566c3a21c2</sha1>
+  </file>
+  <file name="Lode_Runner_disk_version_Broderbund_scandata.xml" source="derivative">
+    <format>Scandata</format>
+    <original>Lode_Runner_disk_version_Broderbund_djvu.xml</original>
+    <mtime>1587942317</mtime>
+    <size>5488</size>
+    <md5>b4e275c584d44e81ccb004e5a6081f01</md5>
+    <crc32>a9be5307</crc32>
+    <sha1>d1448f18f37c7497f10ca24a5536f40a8722923e</sha1>
+  </file>
+  <file name="Lode_Runner_disk_version_Broderbund_text.pdf" source="derivative">
+    <format>Additional Text PDF</format>
+    <original>Lode_Runner_disk_version_Broderbund_abbyy.gz</original>
+    <mtime>1587942314</mtime>
+    <size>273224</size>
+    <md5>90366efa5c291635324fe5382d408d80</md5>
+    <crc32>1441dfbb</crc32>
+    <sha1>81b6287817d244866ca60cf9d0c2b14c68369244</sha1>
+  </file>
+  <file name="__ia_thumb.jpg" source="original">
+    <mtime>1751241098</mtime>
+    <size>14971</size>
+    <md5>a9175b489b8ad464450a734a98556141</md5>
+    <crc32>5291e992</crc32>
+    <sha1>99b5a308bfe3c74474c2173161c10d35ee06177a</sha1>
+    <format>Item Tile</format>
+    <rotation>0</rotation>
+  </file>
+  <file name="lode-runner-disk-version-broderbund_archive.torrent" source="metadata">
+    <btih>475c0d3bf8f7f0f6960890eab8736566f104d085</btih>
+    <mtime>1768908325</mtime>
+    <size>3832</size>
+    <md5>26ca84aab906cf01ad45000d647d01e7</md5>
+    <crc32>3ca1341f</crc32>
+    <sha1>191357928cbccb4ca82bb9ed968d35da6d7693a9</sha1>
+    <format>Archive BitTorrent</format>
+  </file>
+  <file name="lode-runner-disk-version-broderbund_files.xml" source="original">
+    <format>Metadata</format>
+    <md5>af626e3c1d38f5da882ecc40fb6f707c</md5>
+    <summation>md5</summation>
+  </file>
+  <file name="lode-runner-disk-version-broderbund_meta.sqlite" source="original">
+    <mtime>1587941658</mtime>
+    <size>12288</size>
+    <format>Metadata</format>
+    <md5>1229bf154abf4ae0e4714d2b9b18aed0</md5>
+    <crc32>cf07a995</crc32>
+    <sha1>45402f9c06dac7b92a6dc4cfe64954a59cc435a1</sha1>
+  </file>
+  <file name="lode-runner-disk-version-broderbund_meta.xml" source="original">
+    <mtime>1768908321</mtime>
+    <size>1722</size>
+    <format>Metadata</format>
+    <md5>a5bf5266070f47bfbfdc37edbfaf6501</md5>
+    <crc32>90ced363</crc32>
+    <sha1>2f8e7d5e8464fe112542ec31aa2cbdb94e072d07</sha1>
+  </file>
+</files>

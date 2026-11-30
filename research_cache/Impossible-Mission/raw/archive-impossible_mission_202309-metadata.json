@@ -1,0 +1,167 @@
+{
+  "alternate_locations": {
+    "servers": [
+      {
+        "server": "dn721805.ca.archive.org",
+        "dir": "/0/items/impossible_mission_202309"
+      }
+    ],
+    "workable": [
+      {
+        "server": "dn721805.ca.archive.org",
+        "dir": "/0/items/impossible_mission_202309"
+      }
+    ]
+  },
+  "created": 1795826414,
+  "d1": "ia600504.us.archive.org",
+  "d2": "ia800504.us.archive.org",
+  "dir": "/15/items/impossible_mission_202309",
+  "files": [
+    {
+      "name": "__ia_thumb.jpg",
+      "source": "original",
+      "mtime": "1694069307",
+      "size": "9322",
+      "md5": "c672a5d07eb454ec9d07b552ac673200",
+      "crc32": "a0be48bd",
+      "sha1": "e28ed821f81baf2122340c680c069f426c0ece87",
+      "format": "Item Tile",
+      "rotation": "0"
+    },
+    {
+      "name": "impossible_mission.d64",
+      "source": "original",
+      "mtime": "1694069039",
+      "size": "174848",
+      "md5": "33969ccf820748a4f2ebe734a8c46045",
+      "crc32": "cc478742",
+      "sha1": "1dc5a288118ba0245c5faf23cf69c9689a0b5c63",
+      "format": "Unknown",
+      "viruscheck": "1694069358"
+    },
+    {
+      "name": "impossible_mission_202309_archive.torrent",
+      "source": "metadata",
+      "btih": "c96872f4ca6a117c354d3aea90a076b41b50ca07",
+      "mtime": "1755464702",
+      "size": "2336",
+      "md5": "1dc65a6355cc20ec1803692879395e5a",
+      "crc32": "fdb09727",
+      "sha1": "a6395a166342926b4120719484ed593a027e8ce7",
+      "format": "Archive BitTorrent"
+    },
+    {
+      "name": "impossible_mission_202309_files.xml",
+      "source": "original",
+      "format": "Metadata",
+      "md5": "992a90f54b9ba10c805e4a30465e3d2c",
+      "summation": "md5"
+    },
+    {
+      "name": "impossible_mission_202309_meta.sqlite",
+      "source": "original",
+      "mtime": "1694069559",
+      "size": "28672",
+      "md5": "0deb5d226006dcad9436d110657fd834",
+      "crc32": "c8d19636",
+      "sha1": "ea78abf29b50d0c13654a06d6e8b82bb14f85f00",
+      "format": "Metadata"
+    },
+    {
+      "name": "impossible_mission_202309_meta.xml",
+      "source": "original",
+      "mtime": "1755464701",
+      "size": "3249",
+      "md5": "9990ad1f19b54362521b2c227ab7817f",
+      "crc32": "a2c21a48",
+      "sha1": "1e1f90d726af13ccbadfdd846266fc967fe19495",
+      "format": "Metadata"
+    },
+    {
+      "name": "impossible_mission_202309_reviews.xml",
+      "source": "original",
+      "mtime": "1755464700",
+      "size": "674",
+      "md5": "481332185a590e0198f106e8ca8f2018",
+      "crc32": "6cde5202",
+      "sha1": "1a58b3efcbd8c0d48c83d83b22a8d4ca0b8504fe",
+      "format": "Metadata"
+    },
+    {
+      "name": "impossible_mission_itemimage.jpg",
+      "source": "original",
+      "mtime": "1694069194",
+      "size": "173088",
+      "md5": "e3e7e595afe146e45c27afbfd0f82d43",
+      "crc32": "2f897cb4",
+      "sha1": "48b959b101115d46e837bd2c21e76d049d13e359",
+      "format": "Item Image",
+      "rotation": "0"
+    },
+    {
+      "name": "impossible_mission_screenshot.jpg",
+      "source": "original",
+      "mtime": "1694069542",
+      "size": "173058",
+      "md5": "9f397041bc4b98e3b1652015fb15bde2",
+      "crc32": "9c99a24e",
+      "sha1": "e4b19bb1359fc3636c967cd8e856264c06f3f5b1",
+      "format": "Emulator Screenshot",
+      "rotation": "0"
+    }
+  ],
+  "files_count": 9,
+  "item_last_updated": 1755464703,
+  "item_size": 565247,
+  "metadata": {
+    "identifier": "impossible_mission_202309",
+    "mediatype": "software",
+    "collection": [
+      "softwarelibrary_c64_games",
+      "softwarelibrary_c64",
+      "softwarelibrary",
+      "emulation"
+    ],
+    "creator": "Epyx",
+    "date": "1984",
+    "description": "<b><a href=\"https://web.archive.org/web/20230907062312/https://www.lemon64.com/game/impossible-mission\" rel=\"ugc nofollow\">Impossible Mission</a> was published by\u00a0<a href=\"https://web.archive.org/web/20230902194037/https://en.wikipedia.org/wiki/Epyx\" rel=\"ugc nofollow\">Epyx</a>\u00a0in 1984.\u00a0</b><div><b><br /></b></div><div><b><a href=\"https://archive.org/details/Impossible_Mission_1984_Epyx_a/mode/2up\" rel=\"ugc nofollow\">Manual</a></b></div><div><b><a href=\"https://web.archive.org/web/20230907064159/https://www.youtube.com/watch?v=ivHFP3dJAkM\" rel=\"ugc nofollow\">Video Longplay</a><br /></b><div><div><b><br /></b></div><div><div><b>This is a clean copy of this software. There are no cracks, hacks or modifications.\u00a0</b></div><div><b><br /></b></div><div><b>NOTE: The emulator defaults to PAL and this may cause games to run poorly. To run these programs properly you need to set the emulator to C64C NTSC.\u00a0</b></div><div><div><b><br /></b></div><div><b>Access this menu:</b></div><div><b>\u00a0 \u00a0 \u00a01) Press F12 while the emulator is running.</b></div><div><b>\u00a0 \u00a0 \u00a02) Choose \"machine settings\".</b></div><div><b>\u00a0 \u00a0 \u00a03) Choose \"model settings\".</b></div><div><b>\u00a0 \u00a0 \u00a04) Choose \"C64 Model\".\u00a0</b></div><div><b>\u00a0 \u00a0 \u00a05) Arrow key down to C64C NTSC and press Enter.</b></div><div><b>\u00a0 \u00a0 \u00a06) Press ESC to reset the emulator and start the C64.</b></div><div><b><br /></b></div><div><b>To start the game:</b></div><div><b>\u00a0 \u00a0 \u00a01) Type LOAD\"*\",8,1 then hit ENTER.</b></div></div></div></div></div>",
+    "language": "eng",
+    "scanner": "Internet Archive HTML5 Uploader 1.7.0",
+    "subject": [
+      "C64",
+      "Commodore 64",
+      "Video Games",
+      "1980s",
+      "MKM",
+      "Epyx",
+      "Impossible Mission"
+    ],
+    "title": "Commodore 64: Impossible Mission (Clean)",
+    "uploader": "mkmfeatures@proton.me",
+    "publicdate": "2023-09-07 06:44:28",
+    "addeddate": "2023-09-07 06:44:28",
+    "year": "1984",
+    "emulator": "vice-resid",
+    "emulator_ext": "d64",
+    "emulator_start": "impossible_mission.d64",
+    "curation": "[curator]validator@archive.org[/curator][date]20230907064918[/date][comment]checked for malware[/comment]"
+  },
+  "reviews": [
+    {
+      "reviewtitle": "Great copy.",
+      "reviewbody": "Great copy of one of the greatest games in C64 history.  For those playing it here, you *must* change your emulation to NTSC or else your hit box will be inaccurate, sometimes wildly.",
+      "stars": "5",
+      "reviewer": "DrQuuxum",
+      "reviewdate": "2025-08-17 21:04:56",
+      "createdate": "2025-08-17 21:04:56",
+      "reviewer_itemname": "@drquuxum"
+    }
+  ],
+  "server": "ia800504.us.archive.org",
+  "uniq": 444842046,
+  "workable_servers": [
+    "ia800504.us.archive.org",
+    "ia600504.us.archive.org"
+  ]
+}

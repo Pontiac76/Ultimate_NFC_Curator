@@ -1,0 +1,220 @@
+{
+  "created": 1795831916,
+  "d1": "ia903203.us.archive.org",
+  "d2": "ia803203.us.archive.org",
+  "dir": "/21/items/championship-lode-runner-broderbund-software",
+  "files": [
+    {
+      "name": "Championship_Lode_Runner_Broderbund_Software.pdf",
+      "source": "original",
+      "mtime": "1597876870",
+      "size": "10982261",
+      "md5": "463448356a24ffafad0774885cf7b1d2",
+      "crc32": "c8b9ca1b",
+      "sha1": "6ad281493f5b72297041eaf061f75cfaa061a790",
+      "format": "Image Container PDF"
+    },
+    {
+      "name": "Championship_Lode_Runner_Broderbund_Software_abbyy.gz",
+      "source": "derivative",
+      "format": "Abbyy GZ",
+      "original": "Championship_Lode_Runner_Broderbund_Software_jp2.zip",
+      "mtime": "1597877396",
+      "size": "341916",
+      "md5": "37f38df4382b1f16f2b5b4d04a697135",
+      "crc32": "50cbb749",
+      "sha1": "1e9b4e463dbfeba0bdab66e4700de76e761f0004"
+    },
+    {
+      "name": "Championship_Lode_Runner_Broderbund_Software_djvu.txt",
+      "source": "derivative",
+      "format": "DjVuTXT",
+      "original": "Championship_Lode_Runner_Broderbund_Software_djvu.xml",
+      "mtime": "1597877414",
+      "size": "23148",
+      "md5": "bb8b3b39d6146074d8e9558f6cc3ffa9",
+      "crc32": "6ec22bab",
+      "sha1": "839ede200d6e15eb2a9d3f42f91bc61d4fb8570e"
+    },
+    {
+      "name": "Championship_Lode_Runner_Broderbund_Software_djvu.xml",
+      "source": "derivative",
+      "format": "Djvu XML",
+      "original": "Championship_Lode_Runner_Broderbund_Software_abbyy.gz",
+      "mtime": "1597877410",
+      "size": "253304",
+      "md5": "fd237339d994f13049997c0e7c161e25",
+      "crc32": "e58dbedd",
+      "sha1": "7765524d9240a8ccfa68b971d04d04005e471876"
+    },
+    {
+      "name": "Championship_Lode_Runner_Broderbund_Software_jp2.zip",
+      "source": "derivative",
+      "format": "Single Page Processed JP2 ZIP",
+      "original": "Championship_Lode_Runner_Broderbund_Software.pdf",
+      "mtime": "1597877294",
+      "size": "12455032",
+      "md5": "9cdc4295701bee9432a7471b0fb1df37",
+      "crc32": "3c61d91f",
+      "sha1": "4a166a3c419e130baae7c0cd46ae05b5676bf66d",
+      "filecount": "16"
+    },
+    {
+      "name": "Championship_Lode_Runner_Broderbund_Software_page_numbers.json",
+      "source": "derivative",
+      "format": "Page Numbers JSON",
+      "original": "Championship_Lode_Runner_Broderbund_Software_djvu.xml",
+      "mtime": "1597877527",
+      "size": "2975",
+      "md5": "f6f4b7c3ce75f0bc25862c54169350f2",
+      "crc32": "187a89ed",
+      "sha1": "3d431156fffa180c09764fbc69516dd39b0e16c6"
+    },
+    {
+      "name": "Championship_Lode_Runner_Broderbund_Software_scandata.xml",
+      "source": "original",
+      "mtime": "1602397275",
+      "size": "5463",
+      "md5": "c59d63ca65824bffb019564c20fe68ab",
+      "crc32": "a6bb49d9",
+      "sha1": "5cd34ed1f7b1d87952e794c5bf3af6ca06b3fe6a",
+      "format": "Scandata"
+    },
+    {
+      "name": "Championship_Lode_Runner_Broderbund_Software_text.pdf",
+      "source": "derivative",
+      "format": "Additional Text PDF",
+      "original": "Championship_Lode_Runner_Broderbund_Software_abbyy.gz",
+      "mtime": "1597877524",
+      "size": "525666",
+      "md5": "5435ccf913fc9a2958cbdbb0958612c2",
+      "crc32": "76afcafb",
+      "sha1": "d610ba237b38906899b6c10c66f67a150cebdae6"
+    },
+    {
+      "name": "__ia_thumb.jpg",
+      "source": "original",
+      "mtime": "1728306325",
+      "size": "16097",
+      "md5": "0a41ae756913eba816c5dbb750119caf",
+      "crc32": "3f62210d",
+      "sha1": "7b1c8d8d87066146239d422d176c6c1530857b39",
+      "format": "Item Tile",
+      "rotation": "0"
+    },
+    {
+      "name": "championship-lode-runner-broderbund-software_archive.torrent",
+      "source": "metadata",
+      "btih": "9ab4ded25e360ba7a2201c1b10c23b4383969100",
+      "mtime": "1767328218",
+      "size": "4757",
+      "md5": "8758a1c34f6d1ef7b543f99a99f15214",
+      "crc32": "112cccb8",
+      "sha1": "1e12ecb7a0e2c03a7893594b01ea9780fdaaeb7f",
+      "format": "Archive BitTorrent"
+    },
+    {
+      "name": "championship-lode-runner-broderbund-software_files.xml",
+      "source": "original",
+      "format": "Metadata",
+      "md5": "da13e61c40e3670d221b900e336ec8a3",
+      "summation": "md5"
+    },
+    {
+      "name": "championship-lode-runner-broderbund-software_meta.sqlite",
+      "source": "original",
+      "mtime": "1602397898",
+      "size": "14336",
+      "md5": "305d618501b2da31c4119fada27cd46a",
+      "crc32": "4bcd38c1",
+      "sha1": "980d2139c980f7ddb269b79678e8859d56a1c004",
+      "format": "Metadata"
+    },
+    {
+      "name": "championship-lode-runner-broderbund-software_meta.xml",
+      "source": "original",
+      "mtime": "1767328216",
+      "size": "2002",
+      "md5": "9b114aeb7be76b377aaea9d1c57b5874",
+      "crc32": "6c969d3d",
+      "sha1": "0484ebc1fa39377c6ea823c4cd25ee7203d043cf",
+      "format": "Metadata"
+    },
+    {
+      "name": "history/files/Championship_Lode_Runner_Broderbund_Software_scandata.xml.~1~",
+      "source": "derivative",
+      "format": "Scandata",
+      "original": "Championship_Lode_Runner_Broderbund_Software_djvu.xml",
+      "mtime": "1597877527",
+      "size": "5463",
+      "md5": "37802a46a53d659ef5495c71b4171148",
+      "crc32": "e8cf11fb",
+      "sha1": "c8e50b646a3e0f82c06136169d281d67219c7aed",
+      "old_version": "true"
+    }
+  ],
+  "files_count": 14,
+  "item_last_updated": 1767328218,
+  "item_size": 24632420,
+  "metadata": {
+    "identifier": "championship-lode-runner-broderbund-software",
+    "mediatype": "texts",
+    "collection": [
+      "gamemanuals",
+      "manuals"
+    ],
+    "creator": "Doug Smith, Dane Bigham, Doug Green",
+    "date": "1985",
+    "description": "Broderbund Software's Championship Lode Runner manual for the Apple II, Commodore 64, IBM PC and Atari 8-bit computers.",
+    "scanner": "Internet Archive HTML5 Uploader 1.6.4",
+    "subject": [
+      "Broderbund",
+      "Software",
+      "Championship",
+      "Lode",
+      "Runner",
+      "manual",
+      "Apple II",
+      "IIc",
+      "IIe",
+      "IIgs",
+      "Commodore 64",
+      "C64",
+      "IBM",
+      "PC",
+      "Atari",
+      "400",
+      "800",
+      "1200XL",
+      "XL",
+      "XE",
+      "8-bit",
+      "800XL",
+      "130XE",
+      "65XE",
+      "XEGS"
+    ],
+    "title": "Broderbund Software's Championship Lode Runner manual",
+    "uploader": "atari_5200@sbcglobal.net",
+    "publicdate": "2020-08-19 22:41:48",
+    "addeddate": "2020-08-19 22:41:48",
+    "curation": "[curator]validator@archive.org[/curator][date]20200819224720[/date][comment]checked for malware[/comment]",
+    "language": "English",
+    "identifier-access": "http://archive.org/details/championship-lode-runner-broderbund-software",
+    "identifier-ark": "ark:/13960/t26b67n9p",
+    "ppi": "600",
+    "ocr": "ABBYY FineReader 11.0 (Extended OCR)",
+    "page_number_confidence": "86.67",
+    "coverleaf": "0",
+    "collection_added": [
+      "manuals",
+      "additional_collections"
+    ]
+  },
+  "server": "ia803203.us.archive.org",
+  "uniq": 84631798,
+  "workable_servers": [
+    "ia803203.us.archive.org",
+    "ia903203.us.archive.org"
+  ]
+}

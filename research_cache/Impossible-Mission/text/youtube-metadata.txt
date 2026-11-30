@@ -1,0 +1,47 @@
+ivHFP3dJAkM | C64 Longplay - Impossible Mission (complete) | MontyMole1976 | 20101215\nComplete walkthrough from the C64 game "Impossible Mission"
+The full video is downloadable at Archive.org (no 50)
+http://www.archive.org/details/C64Videoarchive200-50longplays_part1\n---
+m0Nm8WYcvus | Impossible Mission Longplay (C64) [QHD] | AL82 Retrogaming Longplays | 20210316\nDeveloped by Dennis Caswell and published by Epyx in 1984
+
+Despite being released in 1984, Impossible Mission was one of the few C64 titles whose appeal largely persisted throughout the entire commercial lifespan of the machine.
+
+The player is despatched to the lair of Elvin Atombender, evil genius at large, and assigned the task of defeating him and his army of robots. The dastardly prof is tucked safe and sound in his panic room, and you'll need to search the lair for pieces of the code that will eventually unlock the door.
+
+The base is is organised into a series of elevators and link corridors, each leading to rooms in which to search. Your secret agent must rifle through cupboards, desks and even refrigerators in search of code pieces, as well passwords that let you disable the robotic sentries patrolling the area. It's pretty nail-biting stuff, requiring precision jumping skills and a good sense of timing to navigate about the place, and staying out of range of droids and there zapper beams is a real challenge.
+
+Once you've collected all 36 puzzle pieces, it's time to set about cracking the code that will ultimately unlock the door to Atombender's lair.
+
+Solving the puzzle involves assembling a series of punch cards, overlaying pieces on top of each other to form a valid piece. Only pieces of the same colour can be overlayed, and you'll need to rotate them to find the correct orientation. This whole process is arguably as difficult, if not more so than collecting the damned pieces to begin with, thanks to the fact the punch cards and pieces are chosen at random at the start of each game.
+
+Should you actually succeed in solving the puzzle, you'll need to retrace your steps to the vault room and accost the dastardly Atombender before time runs out.
+
+Impossible Mission is a difficult game, but the gameplay is compelling, and it's one of the most technically accomplished for the time. A lot of folks coo over the character in Prince of Persia, but the running and somersaulting routines in IM are remarkably life-like, as was the synthesised speech.
+
+All these elements helped create a game that was pretty darn innovative at the time, and helped establish IM as something of a classic to this day.
+
+Credits
+Coding: Dennis Caswell
+
+#impossiblemission
+#c64
+#retrogames\n---
+cPWIQYb-9eE | Impossible Mission - Commodore 64 - One of the Best C64 Games of All Time - Synopsis & Review | C64 Appreciation Society | 20250616\nImpossible Mission is a bona fide classic game for the Commodore 64. Released in 1984 by the legendary Epyx, it broke new ground with its brilliant gameplay, amazing graphics, buttery-smooth animations and atmospheric soundscape.
+
+In the game, the evil professor, Elvin Atombender, has cracked the computers of the world's superpowers, and is threatening to engulf the earth in nuclear fire in 6 hours. Your task, as Special Agent 4125, is to infiltrate Elvin’s underground fortress, get past his army of murderous robots, and crack the secret code to his lair where you can stop him.
+
+Along the way, you'll need to search through 32 different rooms, looking for 36 puzzle pieces that you can then use to crack his secret passcode. All the while, you'll be working to master perilous jumps while avoiding robots who are trying to electrocute you. It's delightfully fun and has very high replay value.
+
+The Commodore 64 Appreciation Society absolutely adores Impossible Mission! If you haven't had the chance to play this amazing piece of gaming history, or are looking to re-visit some of your own gaming memories, you can give it a try, online, for free, at:
+https://c64online.com/c64-games/impossible-mission/
+
+Video Content:
+0:00 - Introduction
+0:15 - Plot Overview
+0:51 - Game History
+1:12 - Gameplay
+2:06 - Robot Types
+2:51 - Platform Rests and Robot Snoozes
+3:36 - Sound Design
+4:12 - Replayability
+4:37 - Critical Reception
+5:27 - Outro\n---

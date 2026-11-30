@@ -1,0 +1,224 @@
+{
+  "alternate_locations": {
+    "servers": [
+      {
+        "server": "dn721801.ca.archive.org",
+        "dir": "/0/items/lode-runner-disk-version-broderbund"
+      },
+      {
+        "server": "dn760009.eu.archive.org",
+        "dir": "/0/items/lode-runner-disk-version-broderbund"
+      }
+    ],
+    "workable": [
+      {
+        "server": "dn721801.ca.archive.org",
+        "dir": "/0/items/lode-runner-disk-version-broderbund"
+      },
+      {
+        "server": "dn760009.eu.archive.org",
+        "dir": "/0/items/lode-runner-disk-version-broderbund"
+      }
+    ]
+  },
+  "created": 1795821593,
+  "d1": "ia601407.us.archive.org",
+  "d2": "ia801407.us.archive.org",
+  "dir": "/29/items/lode-runner-disk-version-broderbund",
+  "files": [
+    {
+      "name": "Lode_Runner_disk_version_Broderbund.pdf",
+      "source": "original",
+      "mtime": "1587941517",
+      "size": "4450357",
+      "md5": "72e8627642f9ef54c8c1e9cd2b6ea7be",
+      "crc32": "6a5347cc",
+      "sha1": "fdc247c6abdff41e101caea53fc9bfd797b6f1e4",
+      "format": "Image Container PDF"
+    },
+    {
+      "name": "Lode_Runner_disk_version_Broderbund_abbyy.gz",
+      "source": "derivative",
+      "format": "Abbyy GZ",
+      "original": "Lode_Runner_disk_version_Broderbund_jp2.zip",
+      "mtime": "1587942230",
+      "size": "252396",
+      "md5": "a33fe059b0556791846d3fc642d083ed",
+      "crc32": "277bebee",
+      "sha1": "986e8d3a3272bd29438845074aaf0a1921d4f317"
+    },
+    {
+      "name": "Lode_Runner_disk_version_Broderbund_djvu.txt",
+      "source": "derivative",
+      "format": "DjVuTXT",
+      "original": "Lode_Runner_disk_version_Broderbund_djvu.xml",
+      "mtime": "1587942246",
+      "size": "17542",
+      "md5": "d9c62d174485736ef4f8aad253b8adfd",
+      "crc32": "e97e862a",
+      "sha1": "3e7a6941457ecb8e91f719ca2da6fd921da67c3e"
+    },
+    {
+      "name": "Lode_Runner_disk_version_Broderbund_djvu.xml",
+      "source": "derivative",
+      "format": "Djvu XML",
+      "original": "Lode_Runner_disk_version_Broderbund_abbyy.gz",
+      "mtime": "1587942239",
+      "size": "194285",
+      "md5": "9204a5fc31fae8a601b3b0387edc5bcc",
+      "crc32": "74ddc00b",
+      "sha1": "f042ceb4fbc74f1a43a01d28146e6791b78d005b"
+    },
+    {
+      "name": "Lode_Runner_disk_version_Broderbund_jp2.zip",
+      "source": "derivative",
+      "format": "Single Page Processed JP2 ZIP",
+      "original": "Lode_Runner_disk_version_Broderbund.pdf",
+      "mtime": "1587942200",
+      "size": "4883602",
+      "md5": "5dcae26d149839156b5bfc495f9c6169",
+      "crc32": "2ce0bd56",
+      "sha1": "97e8574d68ec76b7b3e326ba1dc327af6b6c9867",
+      "filecount": "16"
+    },
+    {
+      "name": "Lode_Runner_disk_version_Broderbund_page_numbers.json",
+      "source": "derivative",
+      "format": "Page Numbers JSON",
+      "original": "Lode_Runner_disk_version_Broderbund_djvu.xml",
+      "mtime": "1587942317",
+      "size": "2928",
+      "md5": "4501bdca6071409c9d1f16c97c3d2bb8",
+      "crc32": "5360b703",
+      "sha1": "24b8467cbf172b41862b5e2ae4391f566c3a21c2"
+    },
+    {
+      "name": "Lode_Runner_disk_version_Broderbund_scandata.xml",
+      "source": "derivative",
+      "format": "Scandata",
+      "original": "Lode_Runner_disk_version_Broderbund_djvu.xml",
+      "mtime": "1587942317",
+      "size": "5488",
+      "md5": "b4e275c584d44e81ccb004e5a6081f01",
+      "crc32": "a9be5307",
+      "sha1": "d1448f18f37c7497f10ca24a5536f40a8722923e"
+    },
+    {
+      "name": "Lode_Runner_disk_version_Broderbund_text.pdf",
+      "source": "derivative",
+      "format": "Additional Text PDF",
+      "original": "Lode_Runner_disk_version_Broderbund_abbyy.gz",
+      "mtime": "1587942314",
+      "size": "273224",
+      "md5": "90366efa5c291635324fe5382d408d80",
+      "crc32": "1441dfbb",
+      "sha1": "81b6287817d244866ca60cf9d0c2b14c68369244"
+    },
+    {
+      "name": "__ia_thumb.jpg",
+      "source": "original",
+      "mtime": "1751241098",
+      "size": "14971",
+      "md5": "a9175b489b8ad464450a734a98556141",
+      "crc32": "5291e992",
+      "sha1": "99b5a308bfe3c74474c2173161c10d35ee06177a",
+      "format": "Item Tile",
+      "rotation": "0"
+    },
+    {
+      "name": "lode-runner-disk-version-broderbund_archive.torrent",
+      "source": "metadata",
+      "btih": "475c0d3bf8f7f0f6960890eab8736566f104d085",
+      "mtime": "1768908325",
+      "size": "3832",
+      "md5": "26ca84aab906cf01ad45000d647d01e7",
+      "crc32": "3ca1341f",
+      "sha1": "191357928cbccb4ca82bb9ed968d35da6d7693a9",
+      "format": "Archive BitTorrent"
+    },
+    {
+      "name": "lode-runner-disk-version-broderbund_files.xml",
+      "source": "original",
+      "format": "Metadata",
+      "md5": "af626e3c1d38f5da882ecc40fb6f707c",
+      "summation": "md5"
+    },
+    {
+      "name": "lode-runner-disk-version-broderbund_meta.sqlite",
+      "source": "original",
+      "mtime": "1587941658",
+      "size": "12288",
+      "format": "Metadata",
+      "md5": "1229bf154abf4ae0e4714d2b9b18aed0",
+      "crc32": "cf07a995",
+      "sha1": "45402f9c06dac7b92a6dc4cfe64954a59cc435a1"
+    },
+    {
+      "name": "lode-runner-disk-version-broderbund_meta.xml",
+      "source": "original",
+      "mtime": "1768908321",
+      "size": "1722",
+      "format": "Metadata",
+      "md5": "a5bf5266070f47bfbfdc37edbfaf6501",
+      "crc32": "90ced363",
+      "sha1": "2f8e7d5e8464fe112542ec31aa2cbdb94e072d07"
+    }
+  ],
+  "files_count": 13,
+  "item_last_updated": 1768908325,
+  "item_size": 10112635,
+  "metadata": {
+    "identifier": "lode-runner-disk-version-broderbund",
+    "mediatype": "texts",
+    "collection": [
+      "gamemanuals",
+      "manuals"
+    ],
+    "creator": "Doug Smith & Dane Bigham",
+    "date": "1987",
+    "description": "Broderbund's Lode Runner manual, disk version, for the Commodore 64 and Atari 8-bit computers.",
+    "scanner": "Internet Archive HTML5 Uploader 1.6.4",
+    "subject": [
+      "Broderbund",
+      "Lode",
+      "Runner",
+      "manual",
+      "disk",
+      "version",
+      "Commodore 64",
+      "C64",
+      "Atari",
+      "game",
+      "400",
+      "800",
+      "1200XL",
+      "XL",
+      "XE",
+      "8-bit",
+      "800XL",
+      "130XE",
+      "65XE",
+      "XEGS"
+    ],
+    "title": "Broderbund's Lode Runner manual, disk version",
+    "uploader": "atari_5200@sbcglobal.net",
+    "publicdate": "2020-04-26 22:53:28",
+    "addeddate": "2020-04-26 22:53:28",
+    "curation": "[curator]validator@archive.org[/curator][date]20200426230025[/date][comment]checked for malware[/comment]",
+    "language": "English",
+    "identifier-access": "http://archive.org/details/lode-runner-disk-version-broderbund",
+    "identifier-ark": "ark:/13960/t5gc0t749",
+    "ppi": "300",
+    "ocr": "ABBYY FineReader 11.0 (Extended OCR)",
+    "collection_added": [
+      "manuals",
+      "additional_collections"
+    ]
+  },
+  "server": "ia801407.us.archive.org",
+  "uniq": 1892140202,
+  "workable_servers": [
+    "ia801407.us.archive.org",
+    "ia601407.us.archive.org"
+  ]
+}

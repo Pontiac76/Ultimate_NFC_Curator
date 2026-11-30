@@ -1,0 +1,34 @@
+# Wizard of Wor — English translation of C64-Wiki article
+Source: https://www.c64-wiki.de/wiki/Wizard_of_Wor
+
+## Description
+The player fights as a “Worrior” in various dungeons, using magical projectiles against the monsters that live there. The first monsters (Burwors) are fairly slow. New enemies appear suddenly, become faster, and some can turn invisible (though they remain visible on the radar). In later levels the player faces the wizard Worluk and finally the Wizard of Wor. Two players can also compete against each other and the monsters.
+
+Creatures and points: Burwor, 100 (lion-like creature); Garwor, 200 (dinosaur, can become invisible and then is visible only on radar); Thorwor, 500 (scorpion-like, can become invisible and then is visible only on radar); player 1 and player 2 Worriors, 1,000 each; Worluk, 1,000 (hornet; defeating him doubles points for monsters in the following dungeon); Wizard of Wor, 2,500 (can teleport).
+
+## Controls
+RESTORE restarts the game without resetting the high-score table. RUN/STOP pauses; move the joystick or press fire to resume. The game uses the joystick in Port 1. In two-player mode, each player uses a joystick in the corresponding port (player 2 uses Port 2). Activate two-player mode by pressing fire on the Port 2 joystick. Move the joystick in a direction to move the Worrior that way; press fire to shoot.
+
+## Enemies and scoring rules
+When a Burwor is defeated, a Garwor appears; when a Garwor is defeated, a Thorwor appears. In the first six levels, the number of new Garwors (and thus Thorwors) corresponds to the level number.
+
+The player who defeats Worluk and/or the Wizard of Wor receives “Double Score”: in the next dungeon, each monster is worth double, except the Wizard of Wor. These special enemies appear after all other monsters in the dungeon have been eliminated. Worluk escapes through one of the side exits if not shot first. The Wizard of Wor can appear from level two onward; a random generator determines whether he appears, on average in one eighth of eligible cases. He escapes if he shoots or touches the player. Whether defeating the Wizard earns double points depends on whether Worluk was defeated earlier, not on the current dungeon's Double Score state.
+
+A player can avoid an enemy shot by dodging, letting the shot hit another enemy, or shooting the attacker before its shot reaches the player.
+
+## Dungeons
+There are 25 different dungeons: 15 of low difficulty, 8 of high difficulty, plus “The Arena” and “The Pit.” Levels 1–7 randomly select from the 15 easier dungeons; from level 8 onward, a dungeon is selected from the 8 harder ones. The same dungeon is never selected twice consecutively, except for the special Arena and Pit.
+
+The Arena always appears on level 4. The Pit appears on levels 13, 19, 25, 31, then every sixth level. From level 97, every second level is the Pit because the counter returns from 98 to 97. The Pit has no interior walls, leaving the player without cover and reliant on speed. An extra life is awarded before the fourth dungeon (Arena) and the thirteenth (Pit).
+
+## Cheats
+Remember's version includes the manual, a saveable high-score table, and two cheat modes: unlimited lives and disabled countdown. The article also lists untested POKEs: POKE 10430,nn and POKE 10435,nn (nn is the number of lives); POKE 16017,44 (invincibility).
+
+## PETSCII version
+Since 1 July 2024, a PETSCII version has also been available for C64 and Commodore Plus/4, created by Ko-Ko. Besides the visual difference, it offers a gameplay change: a co-op mode can be enabled to turn off friendly fire. The article links to https://ko-ko74.itch.io/petscii-wizard-of-wor-c64-version.
+
+## Other article notes
+The game was selected by the authors of the Game Art Beyond graphics collection as a major 1980s classic and received a high-resolution NUFLI title image. The article also discusses development, speech output, another Wizard of Wor, and pop-culture references.
+
+## Ratings, records, and links
+The article includes user ratings, reviews, high-score tables, and links to Wikipedia, C64Games, Lemon64, Gamebase64, C64.com, ready64, Killer List of Videogames, Kultboy, CSDb, MobyGames, UVList, and other resources. It links to an itch.io PC remake by bluekysoft as well as the PETSCII C64 version. High-score entries and review quotations are omitted here as not useful for gameplay help.
