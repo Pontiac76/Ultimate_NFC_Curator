@@ -1,0 +1,20 @@
+[Unit]
+Description=Ultimate NFC Monitor
+Wants=network-online.target pi-display.service
+After=network-online.target pi-display.service
+
+[Service]
+Type=simple
+User=rpilcd
+SupplementaryGroups=dialout
+WorkingDirectory=/home/rpilcd/Ultimate_NFC_Curator
+ExecStart=/usr/bin/python3 /home/rpilcd/Ultimate_NFC_Curator/u2_tag_monitor.py
+Restart=on-failure
+RestartSec=3
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=u2-tag-monitor
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target
